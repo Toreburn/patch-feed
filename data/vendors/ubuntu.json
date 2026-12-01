@@ -1,16 +1,106 @@
 {
   "vendor": "ubuntu",
-  "lastUpdated": "2026-11-30T07:25:38.413Z",
+  "lastUpdated": "2026-12-01T01:34:49.005Z",
   "health": {
-    "lastFetchAttempt": "2026-11-30T07:25:38.413Z",
+    "lastFetchAttempt": "2026-12-01T01:34:49.005Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 10,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-11-30T07:25:38.413Z",
+    "lastFetchNewPatches": 10,
+    "lastSuccessWithData": "2026-12-01T01:34:49.005Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "USN-8228-2: Exim regression",
+      "date": "2026-12-01",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Exim regression",
+      "description": "USN-8228-1 fixed vulnerabilities in Exim. Unfortunately, the fix for\nCVE-2026-40684 introduced an out-of-bounds read when Exim processed certain\nDNS data. This issue only affected Ubuntu 20.04 LTS, Ub...",
+      "link": "https://ubuntu.com/security/notices/USN-8228-2"
+    },
+    {
+      "title": "USN-9277-1: Firebird vulnerability",
+      "date": "2026-12-01",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Firebird",
+      "description": "It was discovered that Firebird incorrectly handled certain XDR messages\nfrom clients, which could lead to a NULL pointer dereference. A remote\nattacker could possibly use this issue to cause Firebird...",
+      "link": "https://ubuntu.com/security/notices/USN-9277-1"
+    },
+    {
+      "title": "USN-9274-1: Apache Log4j 2 vulnerabilities",
+      "date": "2026-12-01",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Apache Log4j 2 vulnerabilities",
+      "description": "It was discovered that Apache Log4j 2 was vulnerable to a remote code\nexecution attack when configured to use a JDBC Appender with a JNDI\nLDAP data source URI. A remote attacker could possibly use thi...",
+      "link": "https://ubuntu.com/security/notices/USN-9274-1"
+    },
+    {
+      "title": "USN-9278-1: LibEtPan vulnerability",
+      "date": "2026-12-01",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "LibEtPan",
+      "description": "It was discovered that LibEtPan incorrectly handled STARTTLS when using\nIMAP, SMTP and POP3. A remote attacker could possibly use this issue to\nperform a response injection attack....",
+      "link": "https://ubuntu.com/security/notices/USN-9278-1"
+    },
+    {
+      "title": "USN-9276-1: Expat vulnerability",
+      "date": "2026-12-01",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Expat",
+      "description": "It was discovered that Expat did not properly detect certain duplicate\nattribute declarations in XML documents. An attacker could possibly use\nthis issue to cause Expat to consume excessive resources,...",
+      "link": "https://ubuntu.com/security/notices/USN-9276-1"
+    },
+    {
+      "title": "USN-9275-1: Cyrus SASL vulnerability",
+      "date": "2026-12-01",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Cyrus SASL",
+      "description": "It was discovered that the DIGEST-MD5 plugin in Cyrus SASL incorrectly\ncalculated the size of certain challenge and response fields when quoting\nspecial characters, which could lead to a heap-based bu...",
+      "link": "https://ubuntu.com/security/notices/USN-9275-1"
+    },
+    {
+      "title": "USN-9273-1: OpenStack Zaqar vulnerabilities",
+      "date": "2026-11-30",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "OpenStack Zaqar vulnerabilities",
+      "description": "It was discovered that OpenStack Zaqar did not require authentication for\nrequests that included the EXTRA-SPEC header. A remote attacker who knew\nthe UUID of a project could possibly use this issue t...",
+      "link": "https://ubuntu.com/security/notices/USN-9273-1"
+    },
+    {
+      "title": "USN-9272-1: VLC vulnerabilities",
+      "date": "2026-11-30",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "VLC vulnerabilities",
+      "description": "It was discovered that the VLC MP4 demuxer incorrectly handled certain\nfiles, leading to an invalid free. If a user were tricked into opening a\nspecially crafted MP4 file, an attacker could possibly u...",
+      "link": "https://ubuntu.com/security/notices/USN-9272-1"
+    },
+    {
+      "title": "USN-9271-1: tcpflow vulnerability",
+      "date": "2026-11-30",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "tcpflow",
+      "description": "It was discovered that tcpflow checked the wrong length field when parsing\nTIM elements in 802.11 management frames, leading to an out-of-bounds\nwrite. A remote attacker could possibly use this issue ...",
+      "link": "https://ubuntu.com/security/notices/USN-9271-1"
+    },
+    {
+      "title": "USN-9270-1: Sphinx vulnerability",
+      "date": "2026-11-30",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Sphinx",
+      "description": "It was discovered that Sphinx did not properly restrict the paths of files\nloaded by the snippets feature. A remote attacker could possibly use this\nissue to read arbitrary files....",
+      "link": "https://ubuntu.com/security/notices/USN-9270-1"
+    },
     {
       "title": "USN-9214-1: GNU binutils vulnerabilities",
       "date": "2026-11-26",
