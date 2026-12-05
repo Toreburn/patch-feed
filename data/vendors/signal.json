@@ -1,16 +1,46 @@
 {
   "vendor": "signal",
-  "lastUpdated": "2026-12-05T06:59:57.819Z",
+  "lastUpdated": "2026-12-05T20:10:33.341Z",
   "health": {
-    "lastFetchAttempt": "2026-12-05T06:59:57.819Z",
-    "lastFetchResult": "empty",
-    "lastFetchParsedItems": 0,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-12-04T07:40:11.625Z",
-    "consecutiveEmptyFetches": 2,
+    "lastFetchAttempt": "2026-12-05T20:10:33.341Z",
+    "lastFetchResult": "ok",
+    "lastFetchParsedItems": 4,
+    "lastFetchNewPatches": 2,
+    "lastSuccessWithData": "2026-12-05T20:10:33.341Z",
+    "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+      "date": "2026-12-05",
+      "severity": "HIGH",
+      "vendor": "signal",
+      "component": "Signal",
+      "description": "### Summary\n\nThe `maxDecompressionRatio` guard `tar` added for GHSA-23hp-3jrh-7fpw is evaluated *after* node zlib has already materialized the inflated output, so it observes an allocation rather than",
+      "link": "https://github.com/advisories/GHSA-9239-v992-p74f",
+      "cves": [
+        "CVE-2026-140229"
+      ],
+      "platform": [
+        "All Platforms"
+      ]
+    },
+    {
+      "title": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "signal",
+      "component": "Signal",
+      "description": "## Summary\n\nOn builds where `size_t` is 32 bits, `argon2i_32()` computes the size of the Argon2 work area as `nb_blocks * 1024` in `size_t`, and the product wraps for `nb_blocks >= 2**22`. `malloc` is",
+      "link": "https://github.com/advisories/GHSA-q7gf-2v9f-xq2p",
+      "cves": [
+        "CVE-2026-141548"
+      ],
+      "platform": [
+        "All Platforms"
+      ]
+    },
     {
       "title": "Signal Desktop v8.38.0-beta.1",
       "date": "2026-12-03",
