@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-05T02:19:09.990Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-05T07:01:00.661Z",
+  "newPatches": 96,
   "patches": [
+    {
+      "title": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+      "date": "2026-12-05",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "tar",
+      "description": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+      "link": "https://github.com/advisories/GHSA-9239-v992-p74f",
+      "cve": "CVE-2026-140229",
+      "cvss": null
+    },
     {
       "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
       "date": "2026-12-04",
@@ -11,6 +22,16 @@
       "description": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For mor...",
       "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA",
       "cve": "CVE-2026-76411"
+    },
+    {
+      "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
+      "date": "2026-12-04",
+      "severity": "UNKNOWN",
+      "vendor": "cisco",
+      "component": "Cisco Products",
+      "description": "Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by&nbsp; eMudhra was uncovered.&nbsp; A security researcher demonstrated that...",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r",
+      "cve": ""
     },
     {
       "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
@@ -30,6 +51,17 @@
       "component": "openssl",
       "description": "Several vulnerabilities have been discovered in OpenSSL, a Secure Sockets Layer toolkit, which could result in denial of service or information disclosure. Additional details can be found in the upstr...",
       "link": "https://lists.debian.org/debian-security-announce/2026/msg00604.html",
+      "cve": "",
+      "cves": []
+    },
+    {
+      "title": "DSA-6683-1 rtpengine - security update",
+      "date": "2026-12-04",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "rtpengine",
+      "description": "It was discovered that incorrect origin validation in the rtpengine RTP/media proxy could result in the interception of RTP streams. https://security-tracker.debian.org/tracker/DSA-6683-1",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00605.html",
       "cve": "",
       "cves": []
     },
@@ -87,6 +119,534 @@
       "link": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
       "cve": "CVE-2026-137197",
       "cvss": 8.1
+    },
+    {
+      "title": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
+      "link": "https://github.com/advisories/GHSA-jjv7-h974-mjch",
+      "cve": "CVE-2026-145366",
+      "cvss": 8.2
+    },
+    {
+      "title": "Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
+      "link": "https://github.com/advisories/GHSA-2crx-44xc-8wq7",
+      "cve": "CVE-2026-145367",
+      "cvss": 6.8
+    },
+    {
+      "title": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
+      "link": "https://github.com/advisories/GHSA-g435-phf9-7g5m",
+      "cve": "CVE-2026-145371",
+      "cvss": 7.7
+    },
+    {
+      "title": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
+      "link": "https://github.com/advisories/GHSA-r567-vfff-9c27",
+      "cve": "CVE-2026-145368",
+      "cvss": 8.6
+    },
+    {
+      "title": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
+      "link": "https://github.com/advisories/GHSA-vwc3-94w5-r373",
+      "cve": "CVE-2026-145372",
+      "cvss": 7.7
+    },
+    {
+      "title": "Istio Gateway can bypass strict gateway merging via internal annotations",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "Istio Gateway can bypass strict gateway merging via internal annotations",
+      "link": "https://github.com/advisories/GHSA-94hp-7c48-x2x3",
+      "cve": "CVE-2026-145369",
+      "cvss": 6.4
+    },
+    {
+      "title": "Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
+      "link": "https://github.com/advisories/GHSA-7vw6-2xxx-fch6",
+      "cve": "CVE-2026-145370",
+      "cvss": 7.7
+    },
+    {
+      "title": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+      "link": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
+      "cve": "CVE-2026-144342",
+      "cvss": 2.5
+    },
+    {
+      "title": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+      "link": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
+      "cve": "CVE-2026-144338",
+      "cvss": 3.3
+    },
+    {
+      "title": "filelock: Planted Windows path prevents private soft-lock recovery",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Planted Windows path prevents private soft-lock recovery",
+      "link": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
+      "cve": "CVE-2026-144334",
+      "cvss": 4.7
+    },
+    {
+      "title": "filelock: Readable database oplock delays async cancellation on Windows",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Readable database oplock delays async cancellation on Windows",
+      "link": "https://github.com/advisories/GHSA-x9cq-qqfm-8972",
+      "cve": "CVE-2026-144341",
+      "cvss": 2.5
+    },
+    {
+      "title": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+      "link": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
+      "cve": "CVE-2026-144382",
+      "cvss": 3.6
+    },
+    {
+      "title": "filelock: Strict soft lock can chmod unrelated directory",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Strict soft lock can chmod unrelated directory",
+      "link": "https://github.com/advisories/GHSA-gqj6-5294-r46r",
+      "cve": "CVE-2026-144381",
+      "cvss": 3.6
+    },
+    {
+      "title": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+      "link": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
+      "cve": "CVE-2026-144353",
+      "cvss": 3.3
+    },
+    {
+      "title": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+      "link": "https://github.com/advisories/GHSA-x3f4-g3q6-f985",
+      "cve": "CVE-2026-144386",
+      "cvss": 2.5
+    },
+    {
+      "title": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+      "link": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh",
+      "cve": "CVE-2026-144351",
+      "cvss": 3.6
+    },
+    {
+      "title": "filelock: SoftFileLock recovery can admit two holders through a live break name",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: SoftFileLock recovery can admit two holders through a live break name",
+      "link": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq",
+      "cve": "CVE-2026-144350",
+      "cvss": 3.6
+    },
+    {
+      "title": "filelock: ReadWriteLock write holds overlap after WAL header race",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: ReadWriteLock write holds overlap after WAL header race",
+      "link": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
+      "cve": "CVE-2026-144385",
+      "cvss": 3.6
+    },
+    {
+      "title": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+      "link": "https://github.com/advisories/GHSA-j77v-qg7h-37qr",
+      "cve": "CVE-2026-144387",
+      "cvss": 3.3
+    },
+    {
+      "title": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+      "link": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
+      "cve": "CVE-2026-144352",
+      "cvss": 3.6
+    },
+    {
+      "title": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+      "link": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
+      "cve": "CVE-2026-144384",
+      "cvss": 2.5
+    },
+    {
+      "title": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+      "link": "https://github.com/advisories/GHSA-6hxh-7x44-pwfg",
+      "cve": "CVE-2026-144389",
+      "cvss": 2.5
+    },
+    {
+      "title": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+      "link": "https://github.com/advisories/GHSA-8f2v-28m2-26xx",
+      "cve": "CVE-2026-144388",
+      "cvss": 2.5
+    },
+    {
+      "title": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+      "link": "https://github.com/advisories/GHSA-f37p-fqrx-f498",
+      "cve": "CVE-2026-144392",
+      "cvss": 3.3
+    },
+    {
+      "title": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+      "link": "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf",
+      "cve": "CVE-2026-144391",
+      "cvss": 3.6
+    },
+    {
+      "title": "filelock: Failed async release can unlock under a later holder",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Failed async release can unlock under a later holder",
+      "link": "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4",
+      "cve": "CVE-2026-144383",
+      "cvss": 3.6
+    },
+    {
+      "title": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+      "link": "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v",
+      "cve": "CVE-2026-144393",
+      "cvss": 2.5
+    },
+    {
+      "title": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+      "link": "https://github.com/advisories/GHSA-6w8w-m5rc-xhvp",
+      "cve": "CVE-2026-144403",
+      "cvss": 2.5
+    },
+    {
+      "title": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+      "link": "https://github.com/advisories/GHSA-fff3-xpx8-wvvv",
+      "cve": "CVE-2026-144394",
+      "cvss": 2.2
+    },
+    {
+      "title": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+      "link": "https://github.com/advisories/GHSA-22wc-j8c9-7gxg",
+      "cve": "CVE-2026-144395",
+      "cvss": 4.4
+    },
+    {
+      "title": "filelock: Read-only handles can strand strict lock claims on Windows",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "filelock: Read-only handles can strand strict lock claims on Windows",
+      "link": "https://github.com/advisories/GHSA-qhq2-c99f-cqjv",
+      "cve": "CVE-2026-144404",
+      "cvss": 3.3
+    },
+    {
+      "title": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "filelock",
+      "description": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
+      "link": "https://github.com/advisories/GHSA-386w-3w6q-9c53",
+      "cve": "CVE-2026-144405",
+      "cvss": 2.5
+    },
+    {
+      "title": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "vue-i18n, vue-i18n, vue-i18n",
+      "description": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+      "link": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+      "cve": "CVE-2026-144406",
+      "cvss": 5.4
+    },
+    {
+      "title": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "vue-i18n, vue-i18n, vue-i18n",
+      "description": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
+      "link": "https://github.com/advisories/GHSA-9qc3-h48f-7h96",
+      "cve": "CVE-2026-144408",
+      "cvss": 7.2
+    },
+    {
+      "title": "Istio: AuthorizationPolicy ipBlocks, notIpBlocks and source.ip not enforced on waypoints and sidecar HBONE inbound",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "Istio: AuthorizationPolicy ipBlocks, notIpBlocks and source.ip not enforced on waypoints and sidecar HBONE inbound",
+      "link": "https://github.com/advisories/GHSA-9gqj-583v-mpqp",
+      "cve": "CVE-2026-145239",
+      "cvss": 5.6
+    },
+    {
+      "title": "Istio: AuthorizationPolicy conditions on request.headers[:authority] are bypassed by changing the host case",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "Istio: AuthorizationPolicy conditions on request.headers[:authority] are bypassed by changing the host case",
+      "link": "https://github.com/advisories/GHSA-7m6f-j3gp-2r53",
+      "cve": "CVE-2026-145236",
+      "cvss": 6.5
+    },
+    {
+      "title": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
+      "link": "https://github.com/advisories/GHSA-cxwg-46mx-q8hf",
+      "cve": "CVE-2026-145240",
+      "cvss": 7.4
+    },
+    {
+      "title": "Istio: istiod crash (DoS) via istio.io/debug XDS request with a malformed resource name",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "Istio: istiod crash (DoS) via istio.io/debug XDS request with a malformed resource name",
+      "link": "https://github.com/advisories/GHSA-635j-qv98-9275",
+      "cve": "CVE-2026-145238",
+      "cvss": 7.7
+    },
+    {
+      "title": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "gotatun",
+      "description": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
+      "link": "https://github.com/advisories/GHSA-fc57-wfhg-7c2w",
+      "cve": "CVE-2026-144412",
+      "cvss": 7.5
+    },
+    {
+      "title": "JimuReport password-less shares expose unauthenticated SQL injection in /jmreport/qurestSql",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "org.jeecgframework.jimureport:jimureport-spring-boot4-starter",
+      "description": "JimuReport password-less shares expose unauthenticated SQL injection in /jmreport/qurestSql",
+      "link": "https://github.com/advisories/GHSA-cxjx-4v5m-2vfx",
+      "cve": "CVE-2026-144417",
+      "cvss": null
+    },
+    {
+      "title": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "istio.io/istio",
+      "description": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug",
+      "link": "https://github.com/advisories/GHSA-rr2c-p22p-6r9r",
+      "cve": "CVE-2026-145364",
+      "cvss": 8.2
+    },
+    {
+      "title": "websocket-driver: Excessive memory use caused by draft-75/76 buffering",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "websocket-driver",
+      "description": "websocket-driver: Excessive memory use caused by draft-75/76 buffering",
+      "link": "https://github.com/advisories/GHSA-q3c8-h5pg-2836",
+      "cve": "CVE-2026-144293",
+      "cvss": 7.5
+    },
+    {
+      "title": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "websocket-driver",
+      "description": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+      "link": "https://github.com/advisories/GHSA-xr87-hm5c-qpwp",
+      "cve": "CVE-2026-144294",
+      "cvss": 7.5
+    },
+    {
+      "title": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "websocket-driver",
+      "description": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+      "link": "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c",
+      "cve": "CVE-2026-144303",
+      "cvss": 7.5
+    },
+    {
+      "title": "Socket.IO: Engine.IO DoS via memory exhaustion",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "engine.io",
+      "description": "Socket.IO: Engine.IO DoS via memory exhaustion",
+      "link": "https://github.com/advisories/GHSA-c8pq-854x-25q2",
+      "cve": "CVE-2026-144306",
+      "cvss": 7.5
+    },
+    {
+      "title": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "minimatch",
+      "description": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+      "link": "https://github.com/advisories/GHSA-3924-r96c-gp9w",
+      "cve": "CVE-2026-141514",
+      "cvss": 3.7
+    },
+    {
+      "title": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
+      "date": "2026-12-04",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "pymonocypher",
+      "description": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
+      "link": "https://github.com/advisories/GHSA-q7gf-2v9f-xq2p",
+      "cve": "CVE-2026-141548",
+      "cvss": 3.3
+    },
+    {
+      "title": "Potato: SSRF protection in /api/web_agent/proxy can be bypassed with a redirect or a backslash in the URL",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "potato-annotation",
+      "description": "Potato: SSRF protection in /api/web_agent/proxy can be bypassed with a redirect or a backslash in the URL",
+      "link": "https://github.com/advisories/GHSA-hh7f-fmp2-c679",
+      "cve": "CVE-2026-141557",
+      "cvss": 4.3
     },
     {
       "title": "CVE-2026-103657: Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service",
@@ -611,6 +1171,127 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144662.json",
       "cve": "CVE-2026-144662",
       "cvss": 4.4
+    },
+    {
+      "title": "CVE-2026-133516: openshift-clients: openshift-clients: oc rsync pod-to-local copy can write outside the intended local destination direct",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "OpenShift",
+      "description": "openshift-clients: openshift-clients: oc rsync pod-to-local copy can write outside the intended local destination directory",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-133516.json",
+      "cve": "CVE-2026-133516",
+      "cvss": 6.3
+    },
+    {
+      "title": "CVE-2026-144776: es-toolkit: es-toolkit: Code injection via crafted string template input",
+      "date": "2026-12-04",
+      "severity": "CRITICAL",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "es-toolkit: es-toolkit: Code injection via crafted string template input",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144776.json",
+      "cve": "CVE-2026-144776",
+      "cvss": 9.8
+    },
+    {
+      "title": "CVE-2026-144963: docutils: docutils: Information disclosure via TeX macro injection in LaTeX writer",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "docutils: docutils: Information disclosure via TeX macro injection in LaTeX writer",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144963.json",
+      "cve": "CVE-2026-144963",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-119101: CVE-2026-119101",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-119101.json",
+      "cve": "CVE-2026-119101",
+      "cvss": 7.9
+    },
+    {
+      "title": "CVE-2026-119614: criu: criu: external mount key delimiter injection allows host path bind-mount on restore",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "criu: criu: external mount key delimiter injection allows host path bind-mount on restore",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-119614.json",
+      "cve": "CVE-2026-119614",
+      "cvss": 7.9
+    },
+    {
+      "title": "CVE-2026-132651: httpx2: httpx2: Denial of Service via inefficient WebSocket message reassembly",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "httpx2: httpx2: Denial of Service via inefficient WebSocket message reassembly",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-132651.json",
+      "cve": "CVE-2026-132651",
+      "cvss": 5.3
+    },
+    {
+      "title": "CVE-2026-144600: github.com/tektoncd/pipeline: Tekton Pipelines: Denial of Service via unbounded OCI layer processing",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/tektoncd/pipeline: Tekton Pipelines: Denial of Service via unbounded OCI layer processing",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144600.json",
+      "cve": "CVE-2026-144600",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-144602: pgrouting: pgRouting: Denial of Service via NULL pointer dereference in pgr_turnRestrictedPath",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "pgrouting: pgRouting: Denial of Service via NULL pointer dereference in pgr_turnRestrictedPath",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144602.json",
+      "cve": "CVE-2026-144602",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-144604: postgis: postgis: Denial of service via malformed reclass expression",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "postgis: postgis: Denial of service via malformed reclass expression",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144604.json",
+      "cve": "CVE-2026-144604",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-144605: postgis: PostGIS: Denial of Service via out-of-bounds read in ST_Reclass",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "postgis: PostGIS: Denial of Service via out-of-bounds read in ST_Reclass",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144605.json",
+      "cve": "CVE-2026-144605",
+      "cvss": 4.3
+    },
+    {
+      "title": "CVE-2026-92728: grub2: Heap out-of-bounds write in grub2 DNS response parsing due to reparse accumulation in recv_hook",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "grub2: Heap out-of-bounds write in grub2 DNS response parsing due to reparse accumulation in recv_hook",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-92728.json",
+      "cve": "CVE-2026-92728",
+      "cvss": 8.1
     },
     {
       "title": "USN-9527-1: rsyslog vulnerabilities",
@@ -8477,6 +9158,270 @@
       "cvss": 9.1
     },
     {
+      "title": "CVE-2026-144906: keycloak-services: keycloak-services: UMA permission grant issues RPTs for disabled users or expired sessions",
+      "date": "2026-12-03",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "keycloak-services: keycloak-services: UMA permission grant issues RPTs for disabled users or expired sessions",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144906.json",
+      "cve": "CVE-2026-144906",
+      "cvss": 5.4
+    },
+    {
+      "title": "CVE-2026-144408: vue-i18n: vue-i18n: Cross-Site Scripting via improper HTML attribute sanitization during server-side rendering",
+      "date": "2026-12-03",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "vue-i18n: vue-i18n: Cross-Site Scripting via improper HTML attribute sanitization during server-side rendering",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144408.json",
+      "cve": "CVE-2026-144408",
+      "cvss": 6.1
+    },
+    {
+      "title": "CVE-2026-144407: vue-i18n: vue-i18n: Cross-site scripting via HTML sanitizer parsing mismatch",
+      "date": "2026-12-03",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "vue-i18n: vue-i18n: Cross-site scripting via HTML sanitizer parsing mismatch",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144407.json",
+      "cve": "CVE-2026-144407",
+      "cvss": 6.1
+    },
+    {
+      "title": "CVE-2026-144406: vue-i18n: vue-i18n: Cross-Site Scripting via improper HTML sanitization during server-side rendering",
+      "date": "2026-12-03",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "vue-i18n: vue-i18n: Cross-Site Scripting via improper HTML sanitization during server-side rendering",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144406.json",
+      "cve": "CVE-2026-144406",
+      "cvss": 4.7
+    },
+    {
+      "title": "CVE-2026-144388: filelock: filelock: Unauthorized file access via temporary directory manipulation",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Unauthorized file access via temporary directory manipulation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144388.json",
+      "cve": "CVE-2026-144388",
+      "cvss": 2.5
+    },
+    {
+      "title": "CVE-2026-144387: filelock: filelock: Denial of Service via uncontrolled CPU consumption during lock acquisition",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Denial of Service via uncontrolled CPU consumption during lock acquisition",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144387.json",
+      "cve": "CVE-2026-144387",
+      "cvss": 3.3
+    },
+    {
+      "title": "CVE-2026-144386: filelock: filelock: File corruption via SoftReadWriteLock heartbeat overwrite",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: File corruption via SoftReadWriteLock heartbeat overwrite",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144386.json",
+      "cve": "CVE-2026-144386",
+      "cvss": 2.5
+    },
+    {
+      "title": "CVE-2026-144385: filelock: filelock: Mutual exclusion bypass via SQLite WAL mode transition",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Mutual exclusion bypass via SQLite WAL mode transition",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144385.json",
+      "cve": "CVE-2026-144385",
+      "cvss": 3.6
+    },
+    {
+      "title": "CVE-2026-144384: filelock: filelock: Concurrent access vulnerability via improper soft lock handling across PID namespaces",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Concurrent access vulnerability via improper soft lock handling across PID namespaces",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144384.json",
+      "cve": "CVE-2026-144384",
+      "cvss": 2.5
+    },
+    {
+      "title": "CVE-2026-144383: filelock: filelock: Loss of mutual exclusion via executor submission errors during lock release",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Loss of mutual exclusion via executor submission errors during lock release",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144383.json",
+      "cve": "CVE-2026-144383",
+      "cvss": 3.6
+    },
+    {
+      "title": "CVE-2026-144382: filelock: filelock: Lock bypass via user ID collision in Linux user namespaces",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Lock bypass via user ID collision in Linux user namespaces",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144382.json",
+      "cve": "CVE-2026-144382",
+      "cvss": 3.6
+    },
+    {
+      "title": "CVE-2026-144381: filelock: filelock: Denial of Service via improper directory validation in group-writable folders",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Denial of Service via improper directory validation in group-writable folders",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144381.json",
+      "cve": "CVE-2026-144381",
+      "cvss": 3.6
+    },
+    {
+      "title": "CVE-2026-144353: filelock: filelock: Arbitrary file deletion via untrusted database transaction logs",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Arbitrary file deletion via untrusted database transaction logs",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144353.json",
+      "cve": "CVE-2026-144353",
+      "cvss": 3.6
+    },
+    {
+      "title": "CVE-2026-144352: filelock: filelock: Mutual exclusion bypass via SQLite lock database manipulation",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Mutual exclusion bypass via SQLite lock database manipulation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144352.json",
+      "cve": "CVE-2026-144352",
+      "cvss": 3.6
+    },
+    {
+      "title": "CVE-2026-144351: filelock: filelock: Mutual exclusion bypass via improper stale lock recovery",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Mutual exclusion bypass via improper stale lock recovery",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144351.json",
+      "cve": "CVE-2026-144351",
+      "cvss": 3.6
+    },
+    {
+      "title": "CVE-2026-144350: filelock: filelock: Unauthorized concurrent access via lock recovery race condition",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Unauthorized concurrent access via lock recovery race condition",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144350.json",
+      "cve": "CVE-2026-144350",
+      "cvss": 3.6
+    },
+    {
+      "title": "CVE-2026-144349: filelock: filelock: Unauthorized directory deletion via directory manipulation in shared folders",
+      "date": "2026-12-03",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Unauthorized directory deletion via directory manipulation in shared folders",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144349.json",
+      "cve": "CVE-2026-144349",
+      "cvss": 4.4
+    },
+    {
+      "title": "CVE-2026-144338: filelock: filelock: Denial of Service via shared directory manipulation",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Denial of Service via shared directory manipulation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144338.json",
+      "cve": "CVE-2026-144338",
+      "cvss": 3.3
+    },
+    {
+      "title": "CVE-2026-144336: filelock: filelock: Denial of Service via excessive CPU consumption during lock database schema loading",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Denial of Service via excessive CPU consumption during lock database schema loading",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144336.json",
+      "cve": "CVE-2026-144336",
+      "cvss": 3.3
+    },
+    {
+      "title": "CVE-2026-144333: filelock: filelock: Denial of Service via excessive files in shared claims directory",
+      "date": "2026-12-03",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "filelock: filelock: Denial of Service via excessive files in shared claims directory",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144333.json",
+      "cve": "CVE-2026-144333",
+      "cvss": 3.3
+    },
+    {
+      "title": "CVE-2026-144235: rabbitmq-server: rabbitmq-server: Topic authorization bypass via dead-letter queue routing",
+      "date": "2026-12-03",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rabbitmq-server: rabbitmq-server: Topic authorization bypass via dead-letter queue routing",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144235.json",
+      "cve": "CVE-2026-144235",
+      "cvss": 4.3
+    },
+    {
+      "title": "CVE-2026-112253: org.apache.camel/camel-xslt-saxon: camel-xslt-saxon: Information disclosure via XML external entity resolution",
+      "date": "2026-12-03",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "org.apache.camel/camel-xslt-saxon: camel-xslt-saxon: Information disclosure via XML external entity resolution",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-112253.json",
+      "cve": "CVE-2026-112253",
+      "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-144907: keycloak-services: keycloak-services: Padding oracle on encrypted SAML assertions in identity brokering",
+      "date": "2026-12-03",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "keycloak-services: keycloak-services: Padding oracle on encrypted SAML assertions in identity brokering",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-144907.json",
+      "cve": "CVE-2026-144907",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-142694: feedparser: feedparser: Cross-site scripting via improper URL scheme sanitization",
+      "date": "2026-12-03",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "feedparser: feedparser: Cross-site scripting via improper URL scheme sanitization",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-142694.json",
+      "cve": "CVE-2026-142694",
+      "cvss": 6.1
+    },
+    {
       "title": "Signal Desktop v8.38.0-beta.1",
       "date": "2026-12-03",
       "severity": "UNKNOWN",
@@ -9412,6 +10357,116 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-120376.json",
       "cve": "CVE-2026-120376",
       "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-142541: add-and-commit: add-and-commit: Unauthorized repository modification via command argument injection",
+      "date": "2026-12-02",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "add-and-commit: add-and-commit: Unauthorized repository modification via command argument injection",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-142541.json",
+      "cve": "CVE-2026-142541",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-142525: add-and-commit: add-and-commit: Workflow command injection via unescaped log output",
+      "date": "2026-12-02",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "add-and-commit: add-and-commit: Workflow command injection via unescaped log output",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-142525.json",
+      "cve": "CVE-2026-142525",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-142209: sabre/dav: sabre/dav: Arbitrary file read and write via path traversal",
+      "date": "2026-12-02",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "sabre/dav: sabre/dav: Arbitrary file read and write via path traversal",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-142209.json",
+      "cve": "CVE-2026-142209",
+      "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-142210: tecnickcom/tcpdf: TCPDF: Information disclosure via CSS URL allowlist bypass",
+      "date": "2026-12-02",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "tecnickcom/tcpdf: TCPDF: Information disclosure via CSS URL allowlist bypass",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-142210.json",
+      "cve": "CVE-2026-142210",
+      "cvss": 5.3
+    },
+    {
+      "title": "CVE-2026-59429: org.springframework/spring-web: spring-web: Denial of Service via regular expression backtracking in PathPattern",
+      "date": "2026-12-02",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "org.springframework/spring-web: spring-web: Denial of Service via regular expression backtracking in PathPattern",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-59429.json",
+      "cve": "CVE-2026-59429",
+      "cvss": 3.7
+    },
+    {
+      "title": "CVE-2026-59419: org.springframework/spring-web: Spring Framework: Denial of Service via memory exhaustion from non-standard HTTP methods",
+      "date": "2026-12-02",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "org.springframework/spring-web: Spring Framework: Denial of Service via memory exhaustion from non-standard HTTP methods",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-59419.json",
+      "cve": "CVE-2026-59419",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-59404: org.springframework.amqp/spring-rabbit: Spring AMQP: Denial of Service via deeply nested message headers",
+      "date": "2026-12-02",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "org.springframework.amqp/spring-rabbit: Spring AMQP: Denial of Service via deeply nested message headers",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-59404.json",
+      "cve": "CVE-2026-59404",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-59398: org.springframework/spring-webmvc: org.springframework/spring-webflux: org.springframework/spring-web: Spring Framework:",
+      "date": "2026-12-02",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "org.springframework/spring-webmvc: org.springframework/spring-webflux: org.springframework/spring-web: Spring Framework: Denial of service via parameter-based content negotiation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-59398.json",
+      "cve": "CVE-2026-59398",
+      "cvss": 5.3
+    },
+    {
+      "title": "CVE-2026-59395: org.springframework.amqp/spring-amqp: Spring AMQP: Authorization bypass via message header override",
+      "date": "2026-12-02",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "org.springframework.amqp/spring-amqp: Spring AMQP: Authorization bypass via message header override",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-59395.json",
+      "cve": "CVE-2026-59395",
+      "cvss": 4.2
+    },
+    {
+      "title": "CVE-2026-41698: org.springframework.vault/spring-vault-core: Spring Vault: unauthorized access or overwrite of secrets via path traversa",
+      "date": "2026-12-02",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "org.springframework.vault/spring-vault-core: Spring Vault: unauthorized access or overwrite of secrets via path traversal",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-41698.json",
+      "cve": "CVE-2026-41698",
+      "cvss": 7.4
     },
     {
       "title": "USN-9465-1: spice-gtk vulnerabilities",
@@ -25183,6 +26238,625 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-05T07:01:00.661Z",
+      "logs": [
+        "[INFO] aws - 8 patches, no changes",
+        "[INFO] chrome - 4 patches, no changes",
+        "[SUCCESS] cisco - 10 patches (1 new)",
+        "[INFO] cloudflare - 2 patches, no changes",
+        "[INFO] crowdstrike - 1 patches, no changes",
+        "[SUCCESS] debian - 16 patches (1 new)",
+        "[INFO] edge - 2 patches, no changes",
+        "[SUCCESS] github - 191 patches (49 new)",
+        "[INFO] microsoft - 117 patches, no changes",
+        "[INFO] nodejs - 1 patches, no changes",
+        "[INFO] paloalto - 1 patches, no changes",
+        "[INFO] postgresql - 3 patches, no changes",
+        "[SUCCESS] redhat - 2019 patches (45 new)",
+        "[INFO] signal - 2 patches, no changes",
+        "[INFO] ubuntu - 40 patches, no changes"
+      ],
+      "newPatchCount": 96,
+      "totalPatches": 2417,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 15,
+      "vendors": [
+        "github",
+        "cisco",
+        "crowdstrike",
+        "debian",
+        "microsoft",
+        "postgresql",
+        "redhat",
+        "ubuntu",
+        "aws",
+        "cloudflare",
+        "edge",
+        "signal",
+        "chrome",
+        "nodejs",
+        "paloalto"
+      ],
+      "newPatches": [
+        {
+          "vendor": "cisco",
+          "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
+          "date": "2026-12-04",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "debian",
+          "title": "DSA-6683-1 rtpengine - security update",
+          "date": "2026-12-04",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "github",
+          "title": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+          "date": "2026-12-05",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Istio Gateway can bypass strict gateway merging via internal annotations",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Planted Windows path prevents private soft-lock recovery",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Readable database oplock delays async cancellation on Windows",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Strict soft lock can chmod unrelated directory",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: SoftFileLock recovery can admit two holders through a live break name",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: ReadWriteLock write holds overlap after WAL header race",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Failed async release can unlock under a later holder",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "filelock: Read-only handles can strand strict lock claims on Windows",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Istio: AuthorizationPolicy ipBlocks, notIpBlocks and source.ip not enforced on waypoints and sidecar HBONE inbound",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Istio: AuthorizationPolicy conditions on request.headers[:authority] are bypassed by changing the host case",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Istio: istiod crash (DoS) via istio.io/debug XDS request with a malformed resource name",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "JimuReport password-less shares expose unauthenticated SQL injection in /jmreport/qurestSql",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "websocket-driver: Excessive memory use caused by draft-75/76 buffering",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Socket.IO: Engine.IO DoS via memory exhaustion",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
+          "date": "2026-12-04",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "Potato: SSRF protection in /api/web_agent/proxy can be bypassed with a redirect or a backslash in the URL",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-133516: openshift-clients: openshift-clients: oc rsync pod-to-local copy can write outside the intended local destination direct",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144776: es-toolkit: es-toolkit: Code injection via crafted string template input",
+          "date": "2026-12-04",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144963: docutils: docutils: Information disclosure via TeX macro injection in LaTeX writer",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-119101: CVE-2026-119101",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-119614: criu: criu: external mount key delimiter injection allows host path bind-mount on restore",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-132651: httpx2: httpx2: Denial of Service via inefficient WebSocket message reassembly",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144600: github.com/tektoncd/pipeline: Tekton Pipelines: Denial of Service via unbounded OCI layer processing",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144602: pgrouting: pgRouting: Denial of Service via NULL pointer dereference in pgr_turnRestrictedPath",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144604: postgis: postgis: Denial of service via malformed reclass expression",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144605: postgis: PostGIS: Denial of Service via out-of-bounds read in ST_Reclass",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-92728: grub2: Heap out-of-bounds write in grub2 DNS response parsing due to reparse accumulation in recv_hook",
+          "date": "2026-12-04",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144906: keycloak-services: keycloak-services: UMA permission grant issues RPTs for disabled users or expired sessions",
+          "date": "2026-12-03",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144408: vue-i18n: vue-i18n: Cross-Site Scripting via improper HTML attribute sanitization during server-side rendering",
+          "date": "2026-12-03",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144407: vue-i18n: vue-i18n: Cross-site scripting via HTML sanitizer parsing mismatch",
+          "date": "2026-12-03",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144406: vue-i18n: vue-i18n: Cross-Site Scripting via improper HTML sanitization during server-side rendering",
+          "date": "2026-12-03",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144388: filelock: filelock: Unauthorized file access via temporary directory manipulation",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144387: filelock: filelock: Denial of Service via uncontrolled CPU consumption during lock acquisition",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144386: filelock: filelock: File corruption via SoftReadWriteLock heartbeat overwrite",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144385: filelock: filelock: Mutual exclusion bypass via SQLite WAL mode transition",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144384: filelock: filelock: Concurrent access vulnerability via improper soft lock handling across PID namespaces",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144383: filelock: filelock: Loss of mutual exclusion via executor submission errors during lock release",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144382: filelock: filelock: Lock bypass via user ID collision in Linux user namespaces",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144381: filelock: filelock: Denial of Service via improper directory validation in group-writable folders",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144353: filelock: filelock: Arbitrary file deletion via untrusted database transaction logs",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144352: filelock: filelock: Mutual exclusion bypass via SQLite lock database manipulation",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144351: filelock: filelock: Mutual exclusion bypass via improper stale lock recovery",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144350: filelock: filelock: Unauthorized concurrent access via lock recovery race condition",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144349: filelock: filelock: Unauthorized directory deletion via directory manipulation in shared folders",
+          "date": "2026-12-03",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144338: filelock: filelock: Denial of Service via shared directory manipulation",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144336: filelock: filelock: Denial of Service via excessive CPU consumption during lock database schema loading",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144333: filelock: filelock: Denial of Service via excessive files in shared claims directory",
+          "date": "2026-12-03",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144235: rabbitmq-server: rabbitmq-server: Topic authorization bypass via dead-letter queue routing",
+          "date": "2026-12-03",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-112253: org.apache.camel/camel-xslt-saxon: camel-xslt-saxon: Information disclosure via XML external entity resolution",
+          "date": "2026-12-03",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-144907: keycloak-services: keycloak-services: Padding oracle on encrypted SAML assertions in identity brokering",
+          "date": "2026-12-03",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-142694: feedparser: feedparser: Cross-site scripting via improper URL scheme sanitization",
+          "date": "2026-12-03",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-142541: add-and-commit: add-and-commit: Unauthorized repository modification via command argument injection",
+          "date": "2026-12-02",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-142525: add-and-commit: add-and-commit: Workflow command injection via unescaped log output",
+          "date": "2026-12-02",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-142209: sabre/dav: sabre/dav: Arbitrary file read and write via path traversal",
+          "date": "2026-12-02",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-142210: tecnickcom/tcpdf: TCPDF: Information disclosure via CSS URL allowlist bypass",
+          "date": "2026-12-02",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-59429: org.springframework/spring-web: spring-web: Denial of Service via regular expression backtracking in PathPattern",
+          "date": "2026-12-02",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-59419: org.springframework/spring-web: Spring Framework: Denial of Service via memory exhaustion from non-standard HTTP methods",
+          "date": "2026-12-02",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-59404: org.springframework.amqp/spring-rabbit: Spring AMQP: Denial of Service via deeply nested message headers",
+          "date": "2026-12-02",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-59398: org.springframework/spring-webmvc: org.springframework/spring-webflux: org.springframework/spring-web: Spring Framework:",
+          "date": "2026-12-02",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-59395: org.springframework.amqp/spring-amqp: Spring AMQP: Authorization bypass via message header override",
+          "date": "2026-12-02",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-41698: org.springframework.vault/spring-vault-core: Spring Vault: unauthorized access or overwrite of secrets via path traversa",
+          "date": "2026-12-02",
+          "severity": "HIGH"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-05T02:19:09.989Z",
       "logs": [
@@ -45523,91 +47197,6 @@
         "oracle-db"
       ],
       "newPatches": []
-    },
-    {
-      "timestamp": "2026-11-22T14:29:47.493Z",
-      "logs": [
-        "[INFO] aws - 13 patches, no changes",
-        "[INFO] chrome - 3 patches, no changes",
-        "[INFO] cisco - 9 patches, no changes",
-        "[INFO] cloudflare - 5 patches, no changes",
-        "[INFO] crowdstrike - 3 patches, no changes",
-        "[INFO] debian - 16 patches, no changes",
-        "[INFO] edge - 2 patches, no changes",
-        "[INFO] fortinet - 2 patches, no changes",
-        "[INFO] gcp - 1 patches, no changes",
-        "[INFO] github - 158 patches, no changes",
-        "[INFO] gitlab - 2 patches, no changes",
-        "[INFO] microsoft - 452 patches, no changes",
-        "[INFO] oracle-db - 1 patches, no changes",
-        "[INFO] paloalto - 3 patches, no changes",
-        "[INFO] postgresql - 4 patches, no changes",
-        "[SUCCESS] redhat - 985 patches (6 new)",
-        "[INFO] signal - 5 patches, no changes",
-        "[INFO] ubuntu - 63 patches, no changes"
-      ],
-      "newPatchCount": 6,
-      "totalPatches": 1727,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 18,
-      "vendors": [
-        "cisco",
-        "microsoft",
-        "redhat",
-        "aws",
-        "cloudflare",
-        "debian",
-        "fortinet",
-        "github",
-        "gitlab",
-        "paloalto",
-        "signal",
-        "ubuntu",
-        "chrome",
-        "crowdstrike",
-        "edge",
-        "gcp",
-        "postgresql",
-        "oracle-db"
-      ],
-      "newPatches": [
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-134352: github.com/rclone/rclone: rclone: Authentication bypass via serve sftp Auth-Proxy cache key",
-          "date": "2026-11-21",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-134364: pypdf: pypdf: Information disclosure via file identifiers in encrypted documents",
-          "date": "2026-11-21",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-134366: pypdf: pypdf: Denial of Service via crafted PDF cross-reference streams",
-          "date": "2026-11-21",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-134367: pypdf: pypdf: Denial of Service via crafted XFA forms",
-          "date": "2026-11-21",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-134651: quay: quay: registry JWT accepted as robot password enables privilege elevation",
-          "date": "2026-11-21",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-133949: python-pip: python-pip: pip bundles compromised eMudhra certificates via certifi",
-          "date": "2026-11-20",
-          "severity": "MEDIUM"
-        }
-      ]
     }
   ]
 }
