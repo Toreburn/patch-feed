@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T03:03:04.085Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-06T06:51:37.182Z",
+  "newPatches": 1,
   "patches": [
     {
       "title": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
@@ -1229,6 +1229,17 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-143402.json",
       "cve": "CVE-2026-143402",
       "cvss": 5.5
+    },
+    {
+      "title": "CVE-2026-145564: io.github.classgraph/classgraph: ClassGraph: Denial of Service via unbounded archive decompression",
+      "date": "2026-12-05",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "io.github.classgraph/classgraph: ClassGraph: Denial of Service via unbounded archive decompression",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145564.json",
+      "cve": "CVE-2026-145564",
+      "cvss": 5.9
     },
     {
       "title": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
@@ -27014,6 +27025,55 @@
   ],
   "fetchLogs": [
     {
+      "timestamp": "2026-12-06T06:51:37.182Z",
+      "logs": [
+        "[INFO] aws - 8 patches, no changes",
+        "[INFO] chrome - 4 patches, no changes",
+        "[INFO] cisco - 10 patches, no changes",
+        "[INFO] cloudflare - 2 patches, no changes",
+        "[INFO] crowdstrike - 1 patches, no changes",
+        "[INFO] debian - 14 patches, no changes",
+        "[INFO] edge - 2 patches, no changes",
+        "[INFO] github - 191 patches, no changes",
+        "[INFO] microsoft - 117 patches, no changes",
+        "[INFO] nodejs - 1 patches, no changes",
+        "[INFO] paloalto - 1 patches, no changes",
+        "[INFO] postgresql - 6 patches, no changes",
+        "[SUCCESS] redhat - 2087 patches (1 new)",
+        "[INFO] signal - 4 patches, no changes",
+        "[INFO] ubuntu - 40 patches, no changes"
+      ],
+      "newPatchCount": 1,
+      "totalPatches": 2488,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 15,
+      "vendors": [
+        "github",
+        "microsoft",
+        "postgresql",
+        "redhat",
+        "signal",
+        "cisco",
+        "crowdstrike",
+        "debian",
+        "ubuntu",
+        "aws",
+        "cloudflare",
+        "edge",
+        "chrome",
+        "nodejs",
+        "paloalto"
+      ],
+      "newPatches": [
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-145564: io.github.classgraph/classgraph: ClassGraph: Denial of Service via unbounded archive decompression",
+          "date": "2026-12-05",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-06T03:03:04.084Z",
       "logs": [
         "[INFO] aws - 8 patches, no changes",
@@ -48607,85 +48667,6 @@
         "oracle-db"
       ],
       "newPatches": []
-    },
-    {
-      "timestamp": "2026-11-23T06:53:39.695Z",
-      "logs": [
-        "[INFO] aws - 10 patches, no changes",
-        "[INFO] chrome - 3 patches, no changes",
-        "[INFO] cisco - 8 patches, no changes",
-        "[INFO] cloudflare - 5 patches, no changes",
-        "[INFO] crowdstrike - 3 patches, no changes",
-        "[SUCCESS] debian - 21 patches (4 new)",
-        "[INFO] edge - 2 patches, no changes",
-        "[INFO] fortinet - 2 patches, no changes",
-        "[INFO] gcp - 1 patches, no changes",
-        "[INFO] github - 117 patches, no changes",
-        "[INFO] gitlab - 1 patches, no changes",
-        "[INFO] microsoft - 352 patches, no changes",
-        "[INFO] oracle-db - 1 patches, no changes",
-        "[INFO] paloalto - 3 patches, no changes",
-        "[INFO] postgresql - 4 patches, no changes",
-        "[SUCCESS] redhat - 944 patches (1 new)",
-        "[INFO] signal - 3 patches, no changes",
-        "[INFO] ubuntu - 59 patches, no changes"
-      ],
-      "newPatchCount": 5,
-      "totalPatches": 1539,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 18,
-      "vendors": [
-        "debian",
-        "redhat",
-        "cisco",
-        "microsoft",
-        "aws",
-        "cloudflare",
-        "fortinet",
-        "github",
-        "gitlab",
-        "paloalto",
-        "signal",
-        "ubuntu",
-        "chrome",
-        "crowdstrike",
-        "edge",
-        "gcp",
-        "postgresql",
-        "oracle-db"
-      ],
-      "newPatches": [
-        {
-          "vendor": "debian",
-          "title": "DSA-6652-1 linux - security update",
-          "date": "2026-11-22",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "debian",
-          "title": "DSA-6651-1 libeot - security update",
-          "date": "2026-11-22",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "debian",
-          "title": "DSA-6650-1 krb5 - security update",
-          "date": "2026-11-22",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "debian",
-          "title": "DSA-6649-1 anope - security update",
-          "date": "2026-11-22",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-134832: vim: vim: Information disclosure via escaped URL in tags file",
-          "date": "2026-11-22",
-          "severity": "LOW"
-        }
-      ]
     }
   ]
 }
