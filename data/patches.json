@@ -1,7 +1,132 @@
 {
-  "lastUpdated": "2026-12-08T17:52:23.608Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-08T17:58:59.379Z",
+  "newPatches": 186,
   "patches": [
+    {
+      "title": "GKE: GCP-2026-094",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "gcp",
+      "component": "GKE",
+      "description": "Security bulletin for GKE: CVE-2026-124275, CVE-2026-124275, CVE-2026-124275",
+      "link": "https://docs.cloud.google.com/kubernetes-engine/security-bulletins#gcp-2026-094",
+      "cves": [
+        "CVE-2026-124275",
+        "CVE-2026-124275",
+        "CVE-2026-124275",
+        "CVE-2026-124275"
+      ]
+    },
+    {
+      "title": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api, @wbce-d9/directus9",
+      "description": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+      "link": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38",
+      "cve": "",
+      "cvss": 4.6
+    },
+    {
+      "title": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed requests (confused deputy / SSRF)",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "github.com/gruntwork-io/terragrunt",
+      "description": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed requests (confused deputy / SSRF)",
+      "link": "https://github.com/advisories/GHSA-hcvx-6gpv-2x44",
+      "cve": "CVE-2026-115761",
+      "cvss": 2.8
+    },
+    {
+      "title": "d9: Directus incorrectly handles `_in` filter",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/utils, @wbce-d9/api, @wbce-d9/directus9",
+      "description": "d9: Directus incorrectly handles `_in` filter",
+      "link": "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9",
+      "cve": "",
+      "cvss": 6.3
+    },
+    {
+      "title": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+      "link": "https://github.com/advisories/GHSA-qmqf-6vxq-c7f4",
+      "cve": "",
+      "cvss": 4.3
+    },
+    {
+      "title": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "@mobilenext/mobile-mcp",
+      "description": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+      "link": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw",
+      "cve": "CVE-2026-108391",
+      "cvss": null
+    },
+    {
+      "title": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
+      "link": "https://github.com/advisories/GHSA-xhgj-x4mj-6c93",
+      "cve": "",
+      "cvss": 6.5
+    },
+    {
+      "title": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check",
+      "link": "https://github.com/advisories/GHSA-f42p-ffpq-jh5c",
+      "cve": "",
+      "cvss": 4.3
+    },
+    {
+      "title": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+      "link": "https://github.com/advisories/GHSA-qvr7-q37g-v896",
+      "cve": "",
+      "cvss": 8.7
+    },
+    {
+      "title": "d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_challenge`",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_challenge`",
+      "link": "https://github.com/advisories/GHSA-qchf-7rv9-8wmm",
+      "cve": "CVE-2026-145478",
+      "cvss": 5.3
+    },
+    {
+      "title": "d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses",
+      "link": "https://github.com/advisories/GHSA-2mh4-2jfx-3h7r",
+      "cve": "",
+      "cvss": 5.9
+    },
     {
       "title": "CVE-2026-118743: Microsoft Copilot Elevation of Privilege Vulnerability",
       "date": "2026-12-08",
@@ -451,6 +576,1488 @@
       "component": "Multiple Microsoft Products",
       "description": "Security update for CVE-2026-140240",
       "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-140240"
+    },
+    {
+      "title": "CVE-2026-103566: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-103566",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-103566"
+    },
+    {
+      "title": "CVE-2026-105019: Microsoft Windows Codecs Library Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-105019",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-105019"
+    },
+    {
+      "title": "CVE-2026-105550: Windows Maps Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-105550",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-105550"
+    },
+    {
+      "title": "CVE-2026-105555: Windows Maps Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-105555",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-105555"
+    },
+    {
+      "title": "CVE-2026-105576: Windows CNG Key Isolation Service Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-105576",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-105576"
+    },
+    {
+      "title": "CVE-2026-105730: Windows Subsystem for Linux Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-105730",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-105730"
+    },
+    {
+      "title": "CVE-2026-109458: Windows Parental Controls Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-109458",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-109458"
+    },
+    {
+      "title": "CVE-2026-109470: Remote Desktop Client Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-109470",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-109470"
+    },
+    {
+      "title": "CVE-2026-116709: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-116709",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116709"
+    },
+    {
+      "title": "CVE-2026-116711: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-116711",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116711"
+    },
+    {
+      "title": "CVE-2026-116713: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-116713",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116713"
+    },
+    {
+      "title": "CVE-2026-118121: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118121",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118121"
+    },
+    {
+      "title": "CVE-2026-118155: Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118155",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118155"
+    },
+    {
+      "title": "CVE-2026-118158: Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118158",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118158"
+    },
+    {
+      "title": "CVE-2026-118281: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118281",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118281"
+    },
+    {
+      "title": "CVE-2026-118284: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118284",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118284"
+    },
+    {
+      "title": "CVE-2026-118738: .NET Spoofing Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118738",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118738"
+    },
+    {
+      "title": "CVE-2026-119915: Windows Input System Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119915",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119915"
+    },
+    {
+      "title": "CVE-2026-119926: Windows Kerberos Denial of Service Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119926",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119926"
+    },
+    {
+      "title": "CVE-2026-119973: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119973",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119973"
+    },
+    {
+      "title": "CVE-2026-120781: Azure CycleCloud Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-120781",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-120781"
+    },
+    {
+      "title": "CVE-2026-121666: Azure CycleCloud Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-121666",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-121666"
+    },
+    {
+      "title": "CVE-2026-122185: Microsoft QUIC Spoofing Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122185",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122185"
+    },
+    {
+      "title": "CVE-2026-122187: Microsoft QUIC Spoofing Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122187",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122187"
+    },
+    {
+      "title": "CVE-2026-122195: Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122195",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122195"
+    },
+    {
+      "title": "CVE-2026-122199: Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122199",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122199"
+    },
+    {
+      "title": "CVE-2026-122200: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122200",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122200"
+    },
+    {
+      "title": "CVE-2026-122201: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122201",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122201"
+    },
+    {
+      "title": "CVE-2026-122202: Windows Local Security Authority (LSA) Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122202",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122202"
+    },
+    {
+      "title": "CVE-2026-122203: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122203",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122203"
+    },
+    {
+      "title": "CVE-2026-122205: Microsoft Windows Codecs Library Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122205",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122205"
+    },
+    {
+      "title": "CVE-2026-122206: Windows DNS Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122206",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122206"
+    },
+    {
+      "title": "CVE-2026-122207: Windows DNS Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122207",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122207"
+    },
+    {
+      "title": "CVE-2026-122208: Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122208",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122208"
+    },
+    {
+      "title": "CVE-2026-122209: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122209",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122209"
+    },
+    {
+      "title": "CVE-2026-122212: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122212",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122212"
+    },
+    {
+      "title": "CVE-2026-122213: Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122213",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122213"
+    },
+    {
+      "title": "CVE-2026-122214: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122214",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122214"
+    },
+    {
+      "title": "CVE-2026-122215: Windows Cryptographic Services Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122215",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122215"
+    },
+    {
+      "title": "CVE-2026-122216: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122216",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122216"
+    },
+    {
+      "title": "CVE-2026-122217: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122217",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122217"
+    },
+    {
+      "title": "CVE-2026-122218: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122218",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122218"
+    },
+    {
+      "title": "CVE-2026-122219: Windows GDI+ Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122219",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122219"
+    },
+    {
+      "title": "CVE-2026-122272: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122272",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122272"
+    },
+    {
+      "title": "CVE-2026-122273: Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122273",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122273"
+    },
+    {
+      "title": "CVE-2026-122275: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122275",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122275"
+    },
+    {
+      "title": "CVE-2026-122277: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122277",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122277"
+    },
+    {
+      "title": "CVE-2026-122278: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122278",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122278"
+    },
+    {
+      "title": "CVE-2026-122280: Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122280",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122280"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-58648 Microsoft SQL Server Denial of Service Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Uncontrolled resource consumption in SQL Server allows an authorized attacker to deny service over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142732 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142732"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142733 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper input validation in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142733"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142744 SQL Server ODBC driver Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Untrusted pointer dereference in SQL Server ODBC driver allows an unauthorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142744"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142755 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142755"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142756 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142756"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142757 Microsoft SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142757"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142758 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142758"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142759 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142759"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142762 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Untrusted search path in SQL Server allows an unauthorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142762"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142761 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142761"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142763 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper input validation in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142763"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-142764 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142764"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-144354 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144354"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-144355 Microsoft SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Exposure of sensitive system information to an unauthorized control sphere in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144355"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-144356 Microsoft SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144356"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-144357 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144357"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-144358 Microsoft SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Incorrect authorization in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144358"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124234 Microsoft SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124234"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124235 Microsoft SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Insufficiently protected credentials in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124235"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124236 Microsoft SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124236"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124237 Microsoft SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Out-of-bounds write in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124237"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124238 Microsoft SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124238"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124239 Microsoft SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Insufficiently protected credentials in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124239"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124240 Microsoft SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Use after free in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124240"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124241 Microsoft SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124241"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124242 Microsoft SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Missing authentication for critical function in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124242"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124243 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124243"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124244 Microsoft SQL Server Denial of Service Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to deny service over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124244"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124245 Microsoft SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124245"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124246 Microsoft SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124246"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-124247 Microsoft SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124247"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133377 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133377"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133378 SQL Server Tampering Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements in output used by a downstream component ('injection') in SQL Server allows an authorized attacker to perform tampering over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133378"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133379 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133379"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133380 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133380"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133381 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133381"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133382 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133382"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133383 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133383"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133384 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133384"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133385 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133385"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133386 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133386"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133387 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Integer overflow or wraparound in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133387"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133388 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133388"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133389 SQL Server Denial of Service Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Integer overflow or wraparound in SQL Server allows an authorized attacker to deny service over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133389"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133390 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper resolution of path equivalence in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133390"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133391 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133391"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133392 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Integer overflow or wraparound in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133392"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133393 SQL Server Denial of Service Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Access of resource using incompatible type ('type confusion') in SQL Server allows an authorized attacker to deny service over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133393"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133394 SQL Server Denial of Service Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Access of resource using incompatible type ('type confusion') in SQL Server allows an unauthorized attacker to deny service over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133394"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133395 SQL Server Denial of Service Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Unchecked input for loop condition in SQL Server allows an authorized attacker to deny service over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133395"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134071 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134071"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134072 Microsoft SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper access control in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134072"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134073 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134073"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134074 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134074"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134075 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134075"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134076 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134076"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134077 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134077"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134078 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134078"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134079 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134079"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134080 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134080"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134081 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134081"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134083 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Concurrent execution using shared resource with improper synchronization ('race condition') in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134083"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134084 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Reliance on untrusted inputs in a security decision in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134084"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134085 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper authorization in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134085"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134087 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134087"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134088 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134088"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134089 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Insufficiently protected credentials in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134089"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134090 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134090"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134091 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Creation of temporary file in directory with insecure permissions in SQL Server allows an authorized attacker to elevate privileges locally.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134091"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134092 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134092"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134093 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134093"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134095 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134095"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134096 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134096"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134097 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper check for certificate revocation in SQL Server allows an unauthorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134097"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134099 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Buffer over-read in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134099"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134100 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134100"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134101 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper authorization in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134101"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134102 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134102"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134103 Microsoft SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134103"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134104 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134104"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134105 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Deserialization of untrusted data in SQL Server allows an authorized attacker to elevate privileges locally.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134105"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134107 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Use after free in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134107"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134108 Microsoft SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper restriction of xml external entity reference ('xxe') in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134108"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134109 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134109"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134110 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134110"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134111 Azure SQL Database Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Exposure of sensitive information to an unauthorized actor in Azure SQL Database allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134111"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134112 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Insertion of sensitive information into log file in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134112"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134113 Microsoft SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Use after free in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134113"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134114 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134114"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134115 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Use after free in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134115"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134116 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper access control in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134116"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134117 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Generation of error message containing sensitive information in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134117"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134118 SQL Server Tampering Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper limitation of a pathname to a restricted directory ('path traversal') in SQL Server allows an unauthorized attacker to perform tampering over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134118"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134119 Azure SQL Database Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Use of uninitialized resource in Azure SQL Database allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134119"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134120 Azure SQL Database Denial of Service Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Operation on a resource after expiration or release in Azure SQL Database allows an authorized attacker to deny service over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134120"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-133283 SQL Server Denial of Service Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Untrusted pointer dereference in SQL Server allows an unauthorized attacker to deny service over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133283"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134121 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134121"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134137 SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Access of resource using incompatible type ('type confusion') in SQL Server allows an unauthorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134137"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134139 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges locally.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134139"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134140 SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134140"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-134141 SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134141"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-66823 Microsoft SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Privilege chaining in SQL Server allows an authorized attacker to elevate privileges over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-66823"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-67634 Microsoft SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67634"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-67640 Microsoft SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67640"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-67647 Microsoft SQL Server Remote Code Execution Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67647"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-67649 Microsoft SQL Server Information Disclosure Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67649"
+    },
+    {
+      "title": "SQL Server Security Update: CVE-2026-126521 Azure Arc SQL Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "mssql",
+      "component": "Microsoft SQL Server",
+      "description": "<p>Uncontrolled search path element in Azure Arc SQL Server allows an authorized attacker to elevate privileges locally.</p>...",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126521"
+    },
+    {
+      "title": "CVE-2026-133166: mod_auth_mellon: Open redirect via leading whitespace in ReturnTo validation",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "mod_auth_mellon: Open redirect via leading whitespace in ReturnTo validation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-133166.json",
+      "cve": "CVE-2026-133166",
+      "cvss": 6.1
+    },
+    {
+      "title": "CVE-2026-133354: openshift4/ose-operator-lifecycle-manager-rhel9: OLMv0 role aggregation allows namespace-scoped users to escalate privil",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "OpenShift",
+      "description": "openshift4/ose-operator-lifecycle-manager-rhel9: OLMv0 role aggregation allows namespace-scoped users to escalate privileges through operator custom resources",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-133354.json",
+      "cve": "CVE-2026-133354",
+      "cvss": 9.9
+    },
+    {
+      "title": "CVE-2026-146938: rubygem-katello: katello: katello: content view publish with environment_ids bypasses promote RBAC",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rubygem-katello: katello: katello: content view publish with environment_ids bypasses promote RBAC",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-146938.json",
+      "cve": "CVE-2026-146938",
+      "cvss": 6.5
+    },
+    {
+      "title": "USN-9727-1: TinyXML2 vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "TinyXML2 vulnerabilities",
+      "description": "It was discovered that TinyXML2 incorrectly handled certain character\nreferences in XML files. If a user or automated system were tricked into\nprocessing a specially crafted XML file, an attacker coul...",
+      "link": "https://ubuntu.com/security/notices/USN-9727-1"
+    },
+    {
+      "title": "USN-9726-1: Manila vulnerability",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Manila",
+      "description": "It was discovered that Manila incorrectly applied policy controls when\nhandling operations on public shares. An authenticated user could\npossibly use this issue to perform unauthorized operations on a...",
+      "link": "https://ubuntu.com/security/notices/USN-9726-1"
+    },
+    {
+      "title": "USN-9725-1: SSSD vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "SSSD vulnerabilities",
+      "description": "It was discovered that SSSD searched the entire LDAP directory tree for\nsudoRole objects when ldap_sudo_search_base was not configured. An\nattacker could possibly use this issue to inject sudo rules g...",
+      "link": "https://ubuntu.com/security/notices/USN-9725-1"
+    },
+    {
+      "title": "USN-9220-1: libsndfile vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "libsndfile vulnerabilities",
+      "description": "It was discovered that libsndfile did not properly sanitize floating-point\naudio samples before passing them to the LAME MP3 encoder. An attacker\ncould possibly use this issue to cause libsndfile to c...",
+      "link": "https://ubuntu.com/security/notices/USN-9220-1"
     },
     {
       "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
@@ -4827,6 +6434,83 @@
       "cvss": 5.5
     },
     {
+      "title": "CVE-2026-146823: medusa: Medusa: Arbitrary script execution via unencoded payment webhook parameter",
+      "date": "2026-12-07",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "medusa: Medusa: Arbitrary script execution via unencoded payment webhook parameter",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-146823.json",
+      "cve": "CVE-2026-146823",
+      "cvss": 6.1
+    },
+    {
+      "title": "CVE-2026-142597: mongoose: Mongoose: Information disclosure via improper query projection sanitization",
+      "date": "2026-12-07",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "mongoose: Mongoose: Information disclosure via improper query projection sanitization",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-142597.json",
+      "cve": "CVE-2026-142597",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-123980: hplip: HP Linux Imaging and Printing (HPLIP) Software - Multiple Vulnerabilities",
+      "date": "2026-12-07",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "hplip: HP Linux Imaging and Printing (HPLIP) Software - Multiple Vulnerabilities",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-123980.json",
+      "cve": "CVE-2026-123980",
+      "cvss": 6.8
+    },
+    {
+      "title": "CVE-2026-123978: hplip: HP Linux Imaging and Printing (HPLIP) Software - Multiple Vulnerabilities",
+      "date": "2026-12-07",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "hplip: HP Linux Imaging and Printing (HPLIP) Software - Multiple Vulnerabilities",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-123978.json",
+      "cve": "CVE-2026-123978",
+      "cvss": 5.3
+    },
+    {
+      "title": "CVE-2026-119327: uv: uv: Man-in-the-middle attacks via compromised root certificate trust",
+      "date": "2026-12-07",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "uv: uv: Man-in-the-middle attacks via compromised root certificate trust",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-119327.json",
+      "cve": "CVE-2026-119327",
+      "cvss": 7.4
+    },
+    {
+      "title": "CVE-2026-146756: ser2net: ser2net: Arbitrary code execution via format string flaw in admin interface",
+      "date": "2026-12-07",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "ser2net: ser2net: Arbitrary code execution via format string flaw in admin interface",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-146756.json",
+      "cve": "CVE-2026-146756",
+      "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-104088: github.com/openbao/openbao: github.com/openbao/openbao/v2: OpenBao: Privilege escalation via improper validation of non-",
+      "date": "2026-12-07",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/openbao/openbao: github.com/openbao/openbao/v2: OpenBao: Privilege escalation via improper validation of non-HTTP requests",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-104088.json",
+      "cve": "CVE-2026-104088",
+      "cvss": 7.4
+    },
+    {
       "title": "USN-9528-1: Redis vulnerabilities",
       "date": "2026-12-07",
       "severity": "UNKNOWN",
@@ -5462,6 +7146,39 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145672.json",
       "cve": "CVE-2026-145672",
       "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-145798: djvulibre: djvulibre: Denial of Service via uncontrolled recursion in thumbnail processing",
+      "date": "2026-12-06",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "djvulibre: djvulibre: Denial of Service via uncontrolled recursion in thumbnail processing",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145798.json",
+      "cve": "CVE-2026-145798",
+      "cvss": 5.5
+    },
+    {
+      "title": "CVE-2026-145799: djvulibre: djvulibre: Denial of Service via infinite loop in message parsing",
+      "date": "2026-12-06",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "djvulibre: djvulibre: Denial of Service via infinite loop in message parsing",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145799.json",
+      "cve": "CVE-2026-145799",
+      "cvss": 5.5
+    },
+    {
+      "title": "CVE-2026-145675: litellm: LiteLLM: Information disclosure via authorization flaw in key info endpoint",
+      "date": "2026-12-06",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "litellm: LiteLLM: Information disclosure via authorization flaw in key info endpoint",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145675.json",
+      "cve": "CVE-2026-145675",
+      "cvss": 4.3
     },
     {
       "title": "DSA-6684-1 ffmpeg - security update",
@@ -8150,6 +9867,17 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145090.json",
       "cve": "CVE-2026-145090",
       "cvss": 4.3
+    },
+    {
+      "title": "CVE-2026-142020: httpx2: httpx2: Denial of Service via unbounded line buffering during response streaming",
+      "date": "2026-12-04",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "httpx2: httpx2: Denial of Service via unbounded line buffering during response streaming",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-142020.json",
+      "cve": "CVE-2026-142020",
+      "cvss": 5.9
     },
     {
       "title": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
@@ -17470,6 +19198,1167 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-08T17:58:59.379Z",
+      "logs": [
+        "[INFO] aws - 5 patches, no changes",
+        "[INFO] chrome - 2 patches, no changes",
+        "[INFO] cisco - 6 patches, no changes",
+        "[INFO] cloudflare - 2 patches, no changes",
+        "[INFO] crowdstrike - 2 patches, no changes",
+        "[INFO] debian - 15 patches, no changes",
+        "[INFO] edge - 3 patches, no changes",
+        "[SUCCESS] gcp - 1 patches (1 new)",
+        "[SUCCESS] github - 148 patches (10 new)",
+        "[SUCCESS] microsoft - 266 patches (49 new)",
+        "[SUCCESS] mssql - 108 patches (108 new)",
+        "[INFO] nodejs - 1 patches, no changes",
+        "[INFO] postgresql - 7 patches, no changes",
+        "[SUCCESS] redhat - 1215 patches (14 new)",
+        "[INFO] signal - 4 patches, no changes",
+        "[SUCCESS] ubuntu - 35 patches (4 new)"
+      ],
+      "newPatchCount": 186,
+      "totalPatches": 1820,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 16,
+      "vendors": [
+        "gcp",
+        "github",
+        "microsoft",
+        "mssql",
+        "redhat",
+        "ubuntu",
+        "crowdstrike",
+        "debian",
+        "edge",
+        "postgresql",
+        "signal",
+        "cisco",
+        "aws",
+        "cloudflare",
+        "chrome",
+        "nodejs"
+      ],
+      "newPatches": [
+        {
+          "vendor": "gcp",
+          "title": "GKE: GCP-2026-094",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "github",
+          "title": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+          "date": "2026-12-08",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed requests (confused deputy / SSRF)",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "d9: Directus incorrectly handles `_in` filter",
+          "date": "2026-12-08",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+          "date": "2026-12-08",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
+          "date": "2026-12-08",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check",
+          "date": "2026-12-08",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_challenge`",
+          "date": "2026-12-08",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses",
+          "date": "2026-12-08",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-103566: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-105019: Microsoft Windows Codecs Library Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-105550: Windows Maps Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-105555: Windows Maps Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-105576: Windows CNG Key Isolation Service Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-105730: Windows Subsystem for Linux Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-109458: Windows Parental Controls Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-109470: Remote Desktop Client Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-116709: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-116711: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-116713: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118121: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118155: Microsoft Exchange Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118158: Microsoft Exchange Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118281: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118284: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118738: .NET Spoofing Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119915: Windows Input System Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119926: Windows Kerberos Denial of Service Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119973: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-120781: Azure CycleCloud Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-121666: Azure CycleCloud Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122185: Microsoft QUIC Spoofing Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122187: Microsoft QUIC Spoofing Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122195: Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122199: Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122200: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122201: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122202: Windows Local Security Authority (LSA) Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122203: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122205: Microsoft Windows Codecs Library Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122206: Windows DNS Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122207: Windows DNS Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122208: Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122209: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122212: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122213: Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122214: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122215: Windows Cryptographic Services Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122216: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122217: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122218: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122219: Windows GDI+ Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122272: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122273: Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122275: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122277: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122278: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122280: Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-58648 Microsoft SQL Server Denial of Service Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142732 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142733 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142744 SQL Server ODBC driver Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142755 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142756 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142757 Microsoft SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142758 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142759 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142762 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142761 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142763 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-142764 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-144354 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-144355 Microsoft SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-144356 Microsoft SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-144357 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-144358 Microsoft SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124234 Microsoft SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124235 Microsoft SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124236 Microsoft SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124237 Microsoft SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124238 Microsoft SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124239 Microsoft SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124240 Microsoft SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124241 Microsoft SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124242 Microsoft SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124243 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124244 Microsoft SQL Server Denial of Service Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124245 Microsoft SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124246 Microsoft SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-124247 Microsoft SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133377 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133378 SQL Server Tampering Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133379 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133380 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133381 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133382 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133383 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133384 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133385 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133386 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133387 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133388 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133389 SQL Server Denial of Service Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133390 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133391 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133392 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133393 SQL Server Denial of Service Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133394 SQL Server Denial of Service Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133395 SQL Server Denial of Service Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134071 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134072 Microsoft SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134073 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134074 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134075 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134076 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134077 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134078 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134079 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134080 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134081 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134083 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134084 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134085 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134087 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134088 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134089 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134090 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134091 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134092 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134093 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134095 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134096 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134097 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134099 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134100 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134101 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134102 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134103 Microsoft SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134104 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134105 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134107 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134108 Microsoft SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134109 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134110 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134111 Azure SQL Database Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134112 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134113 Microsoft SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134114 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134115 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134116 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134117 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134118 SQL Server Tampering Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134119 Azure SQL Database Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134120 Azure SQL Database Denial of Service Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-133283 SQL Server Denial of Service Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134121 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134137 SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134139 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134140 SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-134141 SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-66823 Microsoft SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-67634 Microsoft SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-67640 Microsoft SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-67647 Microsoft SQL Server Remote Code Execution Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-67649 Microsoft SQL Server Information Disclosure Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "mssql",
+          "title": "SQL Server Security Update: CVE-2026-126521 Azure Arc SQL Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-133166: mod_auth_mellon: Open redirect via leading whitespace in ReturnTo validation",
+          "date": "2026-12-08",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-133354: openshift4/ose-operator-lifecycle-manager-rhel9: OLMv0 role aggregation allows namespace-scoped users to escalate privil",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-146938: rubygem-katello: katello: katello: content view publish with environment_ids bypasses promote RBAC",
+          "date": "2026-12-08",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-146823: medusa: Medusa: Arbitrary script execution via unencoded payment webhook parameter",
+          "date": "2026-12-07",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-142597: mongoose: Mongoose: Information disclosure via improper query projection sanitization",
+          "date": "2026-12-07",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-123980: hplip: HP Linux Imaging and Printing (HPLIP) Software - Multiple Vulnerabilities",
+          "date": "2026-12-07",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-123978: hplip: HP Linux Imaging and Printing (HPLIP) Software - Multiple Vulnerabilities",
+          "date": "2026-12-07",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-119327: uv: uv: Man-in-the-middle attacks via compromised root certificate trust",
+          "date": "2026-12-07",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-146756: ser2net: ser2net: Arbitrary code execution via format string flaw in admin interface",
+          "date": "2026-12-07",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-104088: github.com/openbao/openbao: github.com/openbao/openbao/v2: OpenBao: Privilege escalation via improper validation of non-",
+          "date": "2026-12-07",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-145798: djvulibre: djvulibre: Denial of Service via uncontrolled recursion in thumbnail processing",
+          "date": "2026-12-06",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-145799: djvulibre: djvulibre: Denial of Service via infinite loop in message parsing",
+          "date": "2026-12-06",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-145675: litellm: LiteLLM: Information disclosure via authorization flaw in key info endpoint",
+          "date": "2026-12-06",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-142020: httpx2: httpx2: Denial of Service via unbounded line buffering during response streaming",
+          "date": "2026-12-04",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9727-1: TinyXML2 vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9726-1: Manila vulnerability",
+          "date": "2026-12-08",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9725-1: SSSD vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9220-1: libsndfile vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "UNKNOWN"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-08T17:52:23.608Z",
       "logs": [
@@ -39831,565 +42720,6 @@
         "gcp"
       ],
       "newPatches": []
-    },
-    {
-      "timestamp": "2026-11-25T21:28:48.460Z",
-      "logs": [
-        "[SUCCESS] aws - 15 patches (2 new)",
-        "[INFO] chrome - 5 patches, no changes",
-        "[SUCCESS] cisco - 15 patches (2 new)",
-        "[INFO] cloudflare - 4 patches, no changes",
-        "[INFO] crowdstrike - 2 patches, no changes",
-        "[SUCCESS] debian - 24 patches (4 new)",
-        "[INFO] edge - 2 patches, no changes",
-        "[INFO] fortinet - 1 patches, no changes",
-        "[INFO] gcp - 1 patches, no changes",
-        "[SUCCESS] github - 112 patches (4 new)",
-        "[SUCCESS] gitlab - 2 patches (1 new)",
-        "[INFO] jetbrains - 1 patches, no changes",
-        "[SUCCESS] microsoft - 400 patches (50 new)",
-        "[INFO] paloalto - 6 patches, no changes",
-        "[INFO] postgresql - 2 patches, no changes",
-        "[SUCCESS] redhat - 727 patches (14 new)",
-        "[INFO] signal - 2 patches, no changes",
-        "[SUCCESS] ubuntu - 51 patches (8 new)"
-      ],
-      "newPatchCount": 85,
-      "totalPatches": 1372,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 18,
-      "vendors": [
-        "aws",
-        "cisco",
-        "debian",
-        "github",
-        "gitlab",
-        "microsoft",
-        "redhat",
-        "ubuntu",
-        "chrome",
-        "jetbrains",
-        "paloalto",
-        "edge",
-        "postgresql",
-        "cloudflare",
-        "fortinet",
-        "signal",
-        "crowdstrike",
-        "gcp"
-      ],
-      "newPatches": [
-        {
-          "vendor": "aws",
-          "title": "CVE-2026-136267 - Improper neutralization of special elements used in an OS command in Kiro Web",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "aws",
-          "title": "CVE-2026-134070 - Improper input sanitization in the AWS Config remediation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3",
-          "date": "2026-11-25",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "cisco",
-          "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "cisco",
-          "title": "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "debian",
-          "title": "DSA-6661-1 shadow - security update",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "debian",
-          "title": "DSA-6660-1 roundcube - security update",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "debian",
-          "title": "DSA-6659-1 exim4 - security update",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "debian",
-          "title": "DSA-6658-1 request-tracker5 - security update",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "github",
-          "title": "fulgur allows Unbounded string-set value accumulation causes memory/CPU exhaustion (denial of service)",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "github",
-          "title": "livewire-powergrid: SQL injection via sortDirection in naturalSort queries",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "github",
-          "title": "laradocs  Command injection via unescaped Node.js binary path in KaTeX SSR",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "github",
-          "title": "@waline/client vulnerable to stored XSS through unsanitized comment edit previews",
-          "date": "2026-11-25",
-          "severity": "CRITICAL"
-        },
-        {
-          "vendor": "gitlab",
-          "title": "GitLab Patch Release: 19.6.2, 19.5.9, 19.4.11, 19.3.10, 19.2.11, 19.1.11, 19.0.12, 18.11.15",
-          "date": "2026-11-25",
-          "severity": "CRITICAL"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2024-38445: CVE-2024-38445",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2024-58407: Microsoft jxrlib through 1.1 Global Buffer Over-read via DecodeSignificantRun",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2024-58408: Microsoft jxrlib through 1.1 Global Buffer Over-Read via initLookupTables",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-65586: CVE-2025-65586",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71450: inih before r63 Stack Buffer Under-Read in ini_parse_stream Discard Loop",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-100080: xen-netback: Fix UAF when reading statistics data",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-100081: xen-netback: defer xenvif_mcast_addr_list_free()",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-100082: xen-blkback: Avoid UAF when reading I/O statistics",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-100290: Double free after allocation failure in regcomp and regexec",
-          "date": "2026-11-25",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-103022: Urwid: handle_short_request() crashes on non-ASCII POST body (UnicodeEncodeError DoS)",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-103645: Integer overflow vulnerability in QTextCodec fromUnicode() and toUnicode() impacts Qt",
-          "date": "2026-11-25",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-104357: Libtirpc: libtirpc: sunrpc udp datagram-boundary violation (stale buffer bytes decoded as current request)",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-105437: Heap-based Buffer Overflow in Git",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-105802: Git LFS may execute arbitrary commands via crafted Git configurations",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-105803: Git LFS may execute arbitrary commands via crafted Git LFS configurations",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-105929: Ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-106023: Apache HTTP Server: mod_md NULL pointer dereference leads to child process crash",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-107493: Use-After-Free in PEM_X509_INFO_read_bio_ex() when appending to a caller-supplied stack fails",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-107494: The QUIC stack queues a RETIRE_CONNECTION_ID frame also for retransmitted NEW_CONNECTION_ID frames. This allows a remote malicious QUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames.",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-107496: Infinite Loop in CMS_encrypt() With an EC Group Order of 1",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-108147: Potential memory exhaustion in MultiPartParser via base64-encoded file upload",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-108472: Xfsprogs: xfsprogs: local privilege escalation via command injection in xfs_admin",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109091: X.Org Server EDID DS_RANGES Out-Of-Bounds Write",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109092: X.Org Server XvShmPutImage Shared-Memory Bounds Overflow",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109093: X.Org Server XTestFakeInput Valuator Stack Out-Of-Bounds Write",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109094: X.Org Server XRes QueryResourceBytes Swap Path Size Overflow",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109095: X.Org Server glamor Xv Image Size Integer Overflow",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109096: X.Org Server XvPutImage Negative Image Size Length Bypass",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109518: APT RCE via hard link reuse",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109903: X.Org Server XvQueryImageAttributes Negative Size Reply",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109904: X.Org Server XRes QueryClientIds Request Size Overflow",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109908: X.Org libfontenc File Parsing Validation Failure",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109909: libXfont2 PCF Font Parsing Negative Skip Out-Of-Bounds Read",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109920: libXfont2 FreeType backend uninitialised strike_index out-of-bounds read",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-110339: x509 NULL pointer dereference on empty PKCS#7 payload",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111211: Potential log injection via unescaped geometry form values",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111253: Dnf5daemon-server: dnf5: dnf5daemon-server: missing session-owner check allows foreign d-bus callers to replace another client's resolved transaction",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111362: Server-side request forgery via crs member of GeoJSON geometries",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111760: Git: Recursive clones are susceptible to Remote Code Execution",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112314: Krb5: mit krb5 gss-rpc client memory leak on xid mismatch retries",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112315: Krb5: mit krb5 kadmind unauthenticated memory leak dos in rpcsec_gss buffer decode failure",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112316: Krb5: mit krb5 kadmind authenticated memory leak dos in xdr_krb5_tl_data() decode failure",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112317: Krb5: mit krb5 kdc unauthenticated memory leak dos in kdb keytab key decryption error path",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112318: Krb5: mit krb5 kadmind authenticated dos exploiting dereference of null policy name pointers",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112319: Krb5: mit krb5 kadmind authenticated memory exhaustion dos via unbounded rpc xdr allocation",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112320: Krb5: mit krb5 kadmind unauthenticated memory leak dos via gss-rpc auth flavor switching",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112321: Krb5: mit krb5 kadmind unauthenticated memory leak dos via auth_gssapi_init error paths",
-          "date": "2026-11-25",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112322: Krb5: mit krb5 kadmind unauthenticated cpu dos via auth_gssapi client states cleanup",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112323: Krb5: mit krb5 kadmind unauthenticated memory exhaustion via failed auth_gssapi_init requests",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-113408: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in Git",
-          "date": "2026-11-25",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-132145: rsyslog: rsyslog: omdtls name and fingerprint modes do not verify the DTLS server identity",
-          "date": "2026-11-25",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-136703: keycloak-services: keycloak-services: Admin API v2 client PUT reveals client-ID existence to unauthorized callers",
-          "date": "2026-11-24",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-136410: thymeleaf: thymeleaf: Restricted expression mode bypass via expression objects (SSTI escalation)",
-          "date": "2026-11-24",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-134019: python-tables: python-tables: Remote code execution via auto-unpickled HDF5 attributes",
-          "date": "2026-11-24",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-135388: github.com/pion/dtls: golang-github-pion-dtls: DTLS handshake signature scheme confusion allows peer impersonation",
-          "date": "2026-11-24",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-124286: erlang: erlang: TLS 1.2/DTLS client completes handshake without a server certificate",
-          "date": "2026-11-24",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-136126: c-icap: c-icap-server through 0.5.15 and 0.6.5 Double Free via process_encapsulated()",
-          "date": "2026-11-24",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-110780: netatalk: netatalk: Denial of Service via crafted Spotlight RPC request",
-          "date": "2026-11-20",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-110779: netatalk: Netatalk: Denial of Service via out-of-bounds read in Spotlight query handling",
-          "date": "2026-11-20",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-62321: netatalk: Netatalk: Arbitrary code execution via heap-based buffer overflow in afpd",
-          "date": "2026-11-20",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-49388: netatalk: Netatalk: Denial of Service via out-of-bounds heap read in Spotlight RPC",
-          "date": "2026-11-20",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-49389: netatalk: netatalk: Out-of-bounds read via unvalidated CatSearch request length",
-          "date": "2026-11-20",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-49387: netatalk: Netatalk: Denial of Service via out-of-bounds heap read in Spotlight RPC handling",
-          "date": "2026-11-20",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-49390: netatalk: netatalk: Denial of Service via out-of-range server quantum configuration",
-          "date": "2026-11-20",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9202-1: Kerberos vulnerabilities",
-          "date": "2026-11-25",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9200-1: elfutils vulnerabilities",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9199-1: authd vulnerability",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9197-1: Speex vulnerability",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9196-1: Expat vulnerabilities",
-          "date": "2026-11-25",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9194-1: libxrender vulnerabilities",
-          "date": "2026-11-25",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9193-1: PCRE vulnerability",
-          "date": "2026-11-24",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "ubuntu",
-          "title": "USN-8846-2: libheif vulnerabilities",
-          "date": "2026-11-24",
-          "severity": "UNKNOWN"
-        }
-      ]
     }
   ]
 }

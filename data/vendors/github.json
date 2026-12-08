@@ -1,16 +1,126 @@
 {
   "vendor": "github",
-  "lastUpdated": "2026-12-08T02:14:55.694Z",
+  "lastUpdated": "2026-12-08T17:57:12.732Z",
   "health": {
-    "lastFetchAttempt": "2026-12-08T02:14:55.694Z",
+    "lastFetchAttempt": "2026-12-08T17:57:12.732Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 50,
-    "lastFetchNewPatches": 18,
-    "lastSuccessWithData": "2026-12-08T02:14:55.694Z",
+    "lastFetchNewPatches": 10,
+    "lastSuccessWithData": "2026-12-08T17:57:12.732Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api, @wbce-d9/directus9",
+      "description": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+      "link": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38",
+      "cve": "",
+      "cvss": 4.6
+    },
+    {
+      "title": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed requests (confused deputy / SSRF)",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "github.com/gruntwork-io/terragrunt",
+      "description": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed requests (confused deputy / SSRF)",
+      "link": "https://github.com/advisories/GHSA-hcvx-6gpv-2x44",
+      "cve": "CVE-2026-115761",
+      "cvss": 2.8
+    },
+    {
+      "title": "d9: Directus incorrectly handles `_in` filter",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/utils, @wbce-d9/api, @wbce-d9/directus9",
+      "description": "d9: Directus incorrectly handles `_in` filter",
+      "link": "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9",
+      "cve": "",
+      "cvss": 6.3
+    },
+    {
+      "title": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+      "link": "https://github.com/advisories/GHSA-qmqf-6vxq-c7f4",
+      "cve": "",
+      "cvss": 4.3
+    },
+    {
+      "title": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "@mobilenext/mobile-mcp",
+      "description": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+      "link": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw",
+      "cve": "CVE-2026-108391",
+      "cvss": null
+    },
+    {
+      "title": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
+      "link": "https://github.com/advisories/GHSA-xhgj-x4mj-6c93",
+      "cve": "",
+      "cvss": 6.5
+    },
+    {
+      "title": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check",
+      "link": "https://github.com/advisories/GHSA-f42p-ffpq-jh5c",
+      "cve": "",
+      "cvss": 4.3
+    },
+    {
+      "title": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+      "link": "https://github.com/advisories/GHSA-qvr7-q37g-v896",
+      "cve": "",
+      "cvss": 8.7
+    },
+    {
+      "title": "d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_challenge`",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_challenge`",
+      "link": "https://github.com/advisories/GHSA-qchf-7rv9-8wmm",
+      "cve": "CVE-2026-145478",
+      "cvss": 5.3
+    },
+    {
+      "title": "d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses",
+      "date": "2026-12-08",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@wbce-d9/api",
+      "description": "d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses",
+      "link": "https://github.com/advisories/GHSA-2mh4-2jfx-3h7r",
+      "cve": "",
+      "cvss": 5.9
+    },
     {
       "title": "Dragonfly: Content-Disposition CRLF Header Injection",
       "date": "2026-12-07",
