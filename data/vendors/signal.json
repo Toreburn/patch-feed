@@ -1,16 +1,29 @@
 {
   "vendor": "signal",
-  "lastUpdated": "2026-12-08T17:57:48.576Z",
+  "lastUpdated": "2026-12-09T03:34:21.044Z",
   "health": {
-    "lastFetchAttempt": "2026-12-08T17:57:48.576Z",
+    "lastFetchAttempt": "2026-12-09T03:34:21.044Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 3,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-12-08T17:57:48.576Z",
+    "lastFetchNewPatches": 1,
+    "lastSuccessWithData": "2026-12-09T03:34:21.044Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "django-cms privilege escalation via global page permissions",
+      "date": "2026-12-09",
+      "severity": "MEDIUM",
+      "vendor": "signal",
+      "component": "Signal",
+      "description": "## Summary\n\nOn installations running with `CMS_PERMISSION = True`, a non-superuser delegate whose\nonly elevated right is `can_change_permissions` can use the *Page global permissions*\nadmin to grant t",
+      "link": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
+      "cves": [],
+      "platform": [
+        "All Platforms"
+      ]
+    },
     {
       "title": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
       "date": "2026-12-05",

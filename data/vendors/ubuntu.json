@@ -1,12 +1,12 @@
 {
   "vendor": "ubuntu",
-  "lastUpdated": "2026-12-08T17:58:00.137Z",
+  "lastUpdated": "2026-12-09T03:34:34.553Z",
   "health": {
-    "lastFetchAttempt": "2026-12-08T17:58:00.136Z",
+    "lastFetchAttempt": "2026-12-09T03:34:34.553Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 10,
-    "lastFetchNewPatches": 4,
-    "lastSuccessWithData": "2026-12-08T17:58:00.136Z",
+    "lastFetchNewPatches": 10,
+    "lastSuccessWithData": "2026-12-09T03:34:34.553Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
@@ -46,6 +46,96 @@
       "component": "libsndfile vulnerabilities",
       "description": "It was discovered that libsndfile did not properly sanitize floating-point\naudio samples before passing them to the LAME MP3 encoder. An attacker\ncould possibly use this issue to cause libsndfile to c...",
       "link": "https://ubuntu.com/security/notices/USN-9220-1"
+    },
+    {
+      "title": "USN-9751-1: GDCM vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "GDCM vulnerabilities",
+      "description": "Emmanuel Tacheau discovered that GDCM did not correctly handle parsing\ncertain DICOM files. If a user or automated system were tricked into\nopening a specially crafted file, an attacker could possibly...",
+      "link": "https://ubuntu.com/security/notices/USN-9751-1"
+    },
+    {
+      "title": "USN-9750-1: GLib vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "GLib vulnerabilities",
+      "description": "Krzesimir Nowak discovered that GLib incorrectly handled certain large\nbuffers. A remote attacker could possibly use this issue to cause\napplications linked to GLib to crash, resulting in a denial of ...",
+      "link": "https://ubuntu.com/security/notices/USN-9750-1"
+    },
+    {
+      "title": "USN-9748-1: strongSwan vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "strongSwan vulnerabilities",
+      "description": "Xu Biang discovered that the strongSwan client incorrectly handled\nEAP-MSCHAPv2 failure requests. If a user or automated system were tricked\ninto connecting to a malicious server, a remote attacker co...",
+      "link": "https://ubuntu.com/security/notices/USN-9748-1"
+    },
+    {
+      "title": "USN-9738-1: EDK II vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "EDK II vulnerabilities",
+      "description": "Marc Beatove discovered that EDK II did not properly validate GPT partition\ntables when performing measured boot with a TPM 2.0 device, which could\nlead to a heap-based buffer overflow. An attacker co...",
+      "link": "https://ubuntu.com/security/notices/USN-9738-1"
+    },
+    {
+      "title": "USN-9737-1: Drupal vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Drupal vulnerabilities",
+      "description": "Daniel F. Kudwien, Rodionov Igor, Ryan Szrama, and Roman Zimmermann\ndiscovered that Drupal did not properly isolate the cached form data of\ndifferent anonymous users. A remote attacker could possibly ...",
+      "link": "https://ubuntu.com/security/notices/USN-9737-1"
+    },
+    {
+      "title": "USN-9736-1: Docker vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Docker vulnerabilities",
+      "description": "It was discovered that Docker did not prevent containers from sending IPv6\nrouter advertisements to the host. An attacker in a container with the\nCAP_NET_RAW capability could possibly use this issue t...",
+      "link": "https://ubuntu.com/security/notices/USN-9736-1"
+    },
+    {
+      "title": "USN-9749-1: Suricata vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Suricata vulnerabilities",
+      "description": "It was discovered that Suricata incorrectly handled ICMPv4 error packets\nreceived as the first packet of a flow. A remote attacker could possibly\nuse this issue to bypass detection. This issue only af...",
+      "link": "https://ubuntu.com/security/notices/USN-9749-1"
+    },
+    {
+      "title": "USN-9744-1: Prosody vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Prosody vulnerabilities",
+      "description": "It was discovered that Prosody incorrectly handled certain stream errors\nthat contained text nodes. A remote attacker could possibly use this issue\nto cause Prosody to crash, resulting in a denial of ...",
+      "link": "https://ubuntu.com/security/notices/USN-9744-1"
+    },
+    {
+      "title": "USN-9740-1: GStreamer Bad Plugins vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "GStreamer Bad Plugins vulnerabilities",
+      "description": "Hanno Böck discovered that GStreamer Bad Plugins incorrectly handled the\ncodec data of certain H.264 and H.265 video streams, which could lead to an\nout-of-bounds read. An attacker could possibly use ...",
+      "link": "https://ubuntu.com/security/notices/USN-9740-1"
+    },
+    {
+      "title": "USN-9742-1: mod_auth_openidc vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "mod_auth_openidc vulnerabilities",
+      "description": "It was discovered that mod_auth_openidc did not properly validate\npost-logout redirect URLs. A remote attacker could possibly use this issue\nto redirect users to malicious websites. This issue only af...",
+      "link": "https://ubuntu.com/security/notices/USN-9742-1"
     },
     {
       "title": "USN-9528-1: Redis vulnerabilities",

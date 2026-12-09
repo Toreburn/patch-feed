@@ -1,7 +1,112 @@
 {
-  "lastUpdated": "2026-12-09T03:26:13.799Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-09T03:35:29.955Z",
+  "newPatches": 24,
   "patches": [
+    {
+      "title": "Chrome for Android Update",
+      "date": "2026-12-09",
+      "severity": "UNKNOWN",
+      "vendor": "chrome",
+      "component": "Chrome Browser",
+      "description": "Hi, everyone! We've just released Chrome 159 (159.0.8154.58) for Android. It'll become available on Google Play over the next few days.This release includes stability and performance improvements. You...",
+      "link": "https://chromereleases.googleblog.com/feeds/2282197894493891210/comments/default"
+    },
+    {
+      "title": "django-cms privilege escalation via global page permissions",
+      "date": "2026-12-09",
+      "severity": "MEDIUM",
+      "vendor": "signal",
+      "component": "Signal",
+      "description": "## Summary\n\nOn installations running with `CMS_PERMISSION = True`, a non-superuser delegate whose\nonly elevated right is `can_change_permissions` can use the *Page global permissions*\nadmin to grant t",
+      "link": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
+      "cves": [],
+      "platform": [
+        "All Platforms"
+      ]
+    },
+    {
+      "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "aws",
+      "component": "CVE-2026-146623",
+      "description": "<p><b>Bulletin ID:</b> 2026-210-AWS<br> <b>Publication Date:</b> 12/08/2026 11:30 AM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-146623, an issue in the AWS CDK stack provisioning o...",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/"
+    },
+    {
+      "title": "Stable Channel Update for Desktop",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "chrome",
+      "component": "Chrome Browser",
+      "description": "The Chrome team is delighted to announce the promotion of Chrome 159 to the stable channel for Windows, Mac and Linux. This will roll out over the coming days/weeks.Chrome 159.0.8154.58 (Linux)&nbsp;1...",
+      "link": "https://chromereleases.googleblog.com/feeds/8331902029459751314/comments/default"
+    },
+    {
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "cisco",
+      "component": "Cisco Products",
+      "description": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9...",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
+      "cve": "CVE-2026-113425"
+    },
+    {
+      "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "CRITICAL",
+      "vendor": "crowdstrike",
+      "component": "CrowdStrike Falcon",
+      "description": "",
+      "link": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
+      "cve": ""
+    },
+    {
+      "title": "DSA-6693-1 glibc - security update",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "glibc",
+      "description": "Several vulnerabilities were discovered in the GNU C library, which could result in denial of service, execution of arbitrary code or local privilege escalation to root. https://security-tracker.debia...",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00616.html",
+      "cve": "",
+      "cves": []
+    },
+    {
+      "title": "DSA-6692-1 dbus - security update",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "dbus",
+      "description": "Several vulnerabilities were discovered in dbus, an asynchronous inter-process communication system, which could result in denial of service or privilege escalation to root. https://security-tracker.d...",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00614.html",
+      "cve": "",
+      "cves": []
+    },
+    {
+      "title": "DSA-6689-2 strongswan - incomplete fix",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "strongswan",
+      "description": "One vulnerability in strongSwan, an IKE/IPsec suite, was missing from DSA-6689-1. CVE-2026-132821 Unprotected Notifies Processed Before IKEv1 SA Establishment A vulnerability in libcharon related to t...",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00615.html",
+      "cve": "CVE-2026-132821",
+      "cves": [
+        "CVE-2026-132821"
+      ]
+    },
+    {
+      "title": "Microsoft Edge Security Update - December 08, 2026",
+      "link": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnotes-security",
+      "date": "2026-12-08",
+      "description": "Security fixes for 0 vulnerabilities: ",
+      "severity": "HIGH",
+      "vendor": "edge",
+      "component": "Microsoft Edge",
+      "cves": []
+    },
     {
       "title": "GKE: GCP-2026-094",
       "date": "2026-12-08",
@@ -126,6 +231,19 @@
       "link": "https://github.com/advisories/GHSA-2mh4-2jfx-3h7r",
       "cve": "",
       "cvss": 5.9
+    },
+    {
+      "title": "",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "kubernetes",
+      "component": "kube-apiserver",
+      "description": "A security issue was discovered in Kubernetes where an authenticated user who can create resources and control Services, Pods, or Nodes may be able to obtain the kube-controller-manager garbage collec...",
+      "link": "https://github.com/kubernetes/kubernetes/issues/144790",
+      "cve": "CVE-2026-126533",
+      "cves": [
+        "CVE-2026-126533"
+      ]
     },
     {
       "title": "CVE-2026-118743: Microsoft Copilot Elevation of Privilege Vulnerability",
@@ -2024,6 +2142,39 @@
       "cvss": 6.5
     },
     {
+      "title": "CVE-2026-124275: k8s.io/client-go/util/jsonpath: kube-apiserver: kube-apiserver remote code execution via data race in jsonpath",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "k8s.io/client-go/util/jsonpath: kube-apiserver: kube-apiserver remote code execution via data race in jsonpath",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-124275.json",
+      "cve": "CVE-2026-124275",
+      "cvss": 7.6
+    },
+    {
+      "title": "CVE-2026-126533: kubernetes: k8s.io/client-go: kubernetes: kube-controller-manager service account token disclosure via crafted owner ref",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "kubernetes: k8s.io/client-go: kubernetes: kube-controller-manager service account token disclosure via crafted owner references",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-126533.json",
+      "cve": "CVE-2026-126533",
+      "cvss": 9.9
+    },
+    {
+      "title": "CVE-2026-141373: operator-framework-olm, k8s.io/client-go: operator-framework-olm: catalog-operator service account token disclosure via ",
+      "date": "2026-12-08",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "operator-framework-olm, k8s.io/client-go: operator-framework-olm: catalog-operator service account token disclosure via crafted owner references",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-141373.json",
+      "cve": "CVE-2026-141373",
+      "cvss": 9.9
+    },
+    {
       "title": "USN-9727-1: TinyXML2 vulnerabilities",
       "date": "2026-12-08",
       "severity": "UNKNOWN",
@@ -2058,6 +2209,96 @@
       "component": "libsndfile vulnerabilities",
       "description": "It was discovered that libsndfile did not properly sanitize floating-point\naudio samples before passing them to the LAME MP3 encoder. An attacker\ncould possibly use this issue to cause libsndfile to c...",
       "link": "https://ubuntu.com/security/notices/USN-9220-1"
+    },
+    {
+      "title": "USN-9751-1: GDCM vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "GDCM vulnerabilities",
+      "description": "Emmanuel Tacheau discovered that GDCM did not correctly handle parsing\ncertain DICOM files. If a user or automated system were tricked into\nopening a specially crafted file, an attacker could possibly...",
+      "link": "https://ubuntu.com/security/notices/USN-9751-1"
+    },
+    {
+      "title": "USN-9750-1: GLib vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "GLib vulnerabilities",
+      "description": "Krzesimir Nowak discovered that GLib incorrectly handled certain large\nbuffers. A remote attacker could possibly use this issue to cause\napplications linked to GLib to crash, resulting in a denial of ...",
+      "link": "https://ubuntu.com/security/notices/USN-9750-1"
+    },
+    {
+      "title": "USN-9748-1: strongSwan vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "strongSwan vulnerabilities",
+      "description": "Xu Biang discovered that the strongSwan client incorrectly handled\nEAP-MSCHAPv2 failure requests. If a user or automated system were tricked\ninto connecting to a malicious server, a remote attacker co...",
+      "link": "https://ubuntu.com/security/notices/USN-9748-1"
+    },
+    {
+      "title": "USN-9738-1: EDK II vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "EDK II vulnerabilities",
+      "description": "Marc Beatove discovered that EDK II did not properly validate GPT partition\ntables when performing measured boot with a TPM 2.0 device, which could\nlead to a heap-based buffer overflow. An attacker co...",
+      "link": "https://ubuntu.com/security/notices/USN-9738-1"
+    },
+    {
+      "title": "USN-9737-1: Drupal vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Drupal vulnerabilities",
+      "description": "Daniel F. Kudwien, Rodionov Igor, Ryan Szrama, and Roman Zimmermann\ndiscovered that Drupal did not properly isolate the cached form data of\ndifferent anonymous users. A remote attacker could possibly ...",
+      "link": "https://ubuntu.com/security/notices/USN-9737-1"
+    },
+    {
+      "title": "USN-9736-1: Docker vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Docker vulnerabilities",
+      "description": "It was discovered that Docker did not prevent containers from sending IPv6\nrouter advertisements to the host. An attacker in a container with the\nCAP_NET_RAW capability could possibly use this issue t...",
+      "link": "https://ubuntu.com/security/notices/USN-9736-1"
+    },
+    {
+      "title": "USN-9749-1: Suricata vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Suricata vulnerabilities",
+      "description": "It was discovered that Suricata incorrectly handled ICMPv4 error packets\nreceived as the first packet of a flow. A remote attacker could possibly\nuse this issue to bypass detection. This issue only af...",
+      "link": "https://ubuntu.com/security/notices/USN-9749-1"
+    },
+    {
+      "title": "USN-9744-1: Prosody vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Prosody vulnerabilities",
+      "description": "It was discovered that Prosody incorrectly handled certain stream errors\nthat contained text nodes. A remote attacker could possibly use this issue\nto cause Prosody to crash, resulting in a denial of ...",
+      "link": "https://ubuntu.com/security/notices/USN-9744-1"
+    },
+    {
+      "title": "USN-9740-1: GStreamer Bad Plugins vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "GStreamer Bad Plugins vulnerabilities",
+      "description": "Hanno Böck discovered that GStreamer Bad Plugins incorrectly handled the\ncodec data of certain H.264 and H.265 video streams, which could lead to an\nout-of-bounds read. An attacker could possibly use ...",
+      "link": "https://ubuntu.com/security/notices/USN-9740-1"
+    },
+    {
+      "title": "USN-9742-1: mod_auth_openidc vulnerabilities",
+      "date": "2026-12-08",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "mod_auth_openidc vulnerabilities",
+      "description": "It was discovered that mod_auth_openidc did not properly validate\npost-logout redirect URLs. A remote attacker could possibly use this issue\nto redirect users to malicious websites. This issue only af...",
+      "link": "https://ubuntu.com/security/notices/USN-9742-1"
     },
     {
       "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
@@ -18204,6 +18445,195 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-09T03:35:29.955Z",
+      "logs": [
+        "[SUCCESS] aws - 3 patches (1 new)",
+        "[SUCCESS] chrome - 2 patches (2 new)",
+        "[SUCCESS] cisco - 6 patches (1 new)",
+        "[INFO] cloudflare - 1 patches, no changes",
+        "[SUCCESS] crowdstrike - 3 patches (1 new)",
+        "[SUCCESS] debian - 16 patches (3 new)",
+        "[SUCCESS] edge - 3 patches (1 new)",
+        "[INFO] gcp - 1 patches, no changes",
+        "[INFO] github - 128 patches, no changes",
+        "[SUCCESS] kubernetes - 1 patches (1 new)",
+        "[INFO] microsoft - 266 patches, no changes",
+        "[INFO] mssql - 108 patches, no changes",
+        "[INFO] postgresql - 7 patches, no changes",
+        "[SUCCESS] redhat - 1164 patches (3 new)",
+        "[SUCCESS] signal - 5 patches (1 new)",
+        "[SUCCESS] ubuntu - 37 patches (10 new)"
+      ],
+      "newPatchCount": 24,
+      "totalPatches": 1751,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 16,
+      "vendors": [
+        "chrome",
+        "signal",
+        "aws",
+        "cisco",
+        "crowdstrike",
+        "debian",
+        "edge",
+        "gcp",
+        "github",
+        "kubernetes",
+        "microsoft",
+        "mssql",
+        "redhat",
+        "ubuntu",
+        "postgresql",
+        "cloudflare"
+      ],
+      "newPatches": [
+        {
+          "vendor": "aws",
+          "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "chrome",
+          "title": "Chrome for Android Update",
+          "date": "2026-12-09",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "chrome",
+          "title": "Stable Channel Update for Desktop",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "cisco",
+          "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "crowdstrike",
+          "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "debian",
+          "title": "DSA-6693-1 glibc - security update",
+          "date": "2026-12-08",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "debian",
+          "title": "DSA-6692-1 dbus - security update",
+          "date": "2026-12-08",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "debian",
+          "title": "DSA-6689-2 strongswan - incomplete fix",
+          "date": "2026-12-08",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "edge",
+          "title": "Microsoft Edge Security Update - December 08, 2026",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "kubernetes",
+          "title": "",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-124275: k8s.io/client-go/util/jsonpath: kube-apiserver: kube-apiserver remote code execution via data race in jsonpath",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-126533: kubernetes: k8s.io/client-go: kubernetes: kube-controller-manager service account token disclosure via crafted owner ref",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-141373: operator-framework-olm, k8s.io/client-go: operator-framework-olm: catalog-operator service account token disclosure via ",
+          "date": "2026-12-08",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "signal",
+          "title": "django-cms privilege escalation via global page permissions",
+          "date": "2026-12-09",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9751-1: GDCM vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9750-1: GLib vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9748-1: strongSwan vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9738-1: EDK II vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9737-1: Drupal vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9736-1: Docker vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9749-1: Suricata vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9744-1: Prosody vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9740-1: GStreamer Bad Plugins vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9742-1: mod_auth_openidc vulnerabilities",
+          "date": "2026-12-08",
+          "severity": "UNKNOWN"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-09T03:26:13.798Z",
       "logs": [
@@ -41674,50 +42104,6 @@
           "severity": "UNKNOWN"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-26T07:29:45.902Z",
-      "logs": [
-        "[INFO] aws - 10 patches, no changes",
-        "[INFO] chrome - 4 patches, no changes",
-        "[INFO] cisco - 14 patches, no changes",
-        "[INFO] cloudflare - 3 patches, no changes",
-        "[INFO] debian - 18 patches, no changes",
-        "[INFO] edge - 1 patches, no changes",
-        "[INFO] fortinet - 1 patches, no changes",
-        "[INFO] github - 87 patches, no changes",
-        "[INFO] gitlab - 2 patches, no changes",
-        "[INFO] jetbrains - 1 patches, no changes",
-        "[INFO] microsoft - 300 patches, no changes",
-        "[INFO] paloalto - 5 patches, no changes",
-        "[INFO] postgresql - 1 patches, no changes",
-        "[INFO] redhat - 403 patches, no changes",
-        "[INFO] signal - 1 patches, no changes",
-        "[INFO] ubuntu - 34 patches, no changes"
-      ],
-      "newPatchCount": 0,
-      "totalPatches": 885,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 16,
-      "vendors": [
-        "aws",
-        "cisco",
-        "debian",
-        "github",
-        "gitlab",
-        "microsoft",
-        "redhat",
-        "ubuntu",
-        "chrome",
-        "jetbrains",
-        "paloalto",
-        "edge",
-        "postgresql",
-        "cloudflare",
-        "fortinet",
-        "signal"
-      ],
-      "newPatches": []
     }
   ]
 }
