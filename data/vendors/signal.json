@@ -1,16 +1,46 @@
 {
   "vendor": "signal",
-  "lastUpdated": "2026-12-09T20:21:12.255Z",
+  "lastUpdated": "2026-12-10T13:56:56.139Z",
   "health": {
-    "lastFetchAttempt": "2026-12-09T20:21:12.255Z",
+    "lastFetchAttempt": "2026-12-10T13:56:56.139Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 3,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-12-09T20:21:12.255Z",
+    "lastFetchNewPatches": 3,
+    "lastSuccessWithData": "2026-12-10T13:56:56.139Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
+      "date": "2026-12-10",
+      "severity": "MEDIUM",
+      "vendor": "signal",
+      "component": "Signal",
+      "description": "## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and ",
+      "link": "https://github.com/advisories/GHSA-47mj-p88x-hjwc",
+      "cves": [
+        "CVE-2026-133299"
+      ],
+      "platform": [
+        "All Platforms"
+      ]
+    },
+    {
+      "title": "Microsoft Security Advisory CVE-2026-136580 - ASP.NET Core Denial of Service Vulnerability",
+      "date": "2026-12-10",
+      "severity": "HIGH",
+      "vendor": "signal",
+      "component": "Signal",
+      "description": "## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and ",
+      "link": "https://github.com/advisories/GHSA-7r29-2rcm-vc52",
+      "cves": [
+        "CVE-2026-136580"
+      ],
+      "platform": [
+        "All Platforms"
+      ]
+    },
     {
       "title": "django-cms privilege escalation via global page permissions",
       "date": "2026-12-09",
@@ -20,6 +50,21 @@
       "description": "## Summary\n\nOn installations running with `CMS_PERMISSION = True`, a non-superuser delegate whose\nonly elevated right is `can_change_permissions` can use the *Page global permissions*\nadmin to grant t",
       "link": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
       "cves": [],
+      "platform": [
+        "All Platforms"
+      ]
+    },
+    {
+      "title": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools",
+      "date": "2026-12-09",
+      "severity": "MEDIUM",
+      "vendor": "signal",
+      "component": "Signal",
+      "description": "### Summary\nThe MCP tools run_pipeline, rerun_workflow, and run_rollback_pipeline were not annotated with destructiveHint, meaning MCP clients and hosts had no machine-readable signal that invoking th",
+      "link": "https://github.com/advisories/GHSA-8xjg-jpfh-5257",
+      "cves": [
+        "CVE-2026-95854"
+      ],
       "platform": [
         "All Platforms"
       ]
