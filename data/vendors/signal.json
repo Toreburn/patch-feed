@@ -1,16 +1,31 @@
 {
   "vendor": "signal",
-  "lastUpdated": "2026-12-10T13:56:56.139Z",
+  "lastUpdated": "2026-12-11T09:02:29.670Z",
   "health": {
-    "lastFetchAttempt": "2026-12-10T13:56:56.139Z",
+    "lastFetchAttempt": "2026-12-11T09:02:29.670Z",
     "lastFetchResult": "ok",
-    "lastFetchParsedItems": 3,
+    "lastFetchParsedItems": 5,
     "lastFetchNewPatches": 3,
-    "lastSuccessWithData": "2026-12-10T13:56:56.139Z",
+    "lastSuccessWithData": "2026-12-11T09:02:29.670Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "signal",
+      "component": "Signal",
+      "description": "### Summary\nThe `runCommand` tRPC endpoint executes arbitrary shell commands with `shell: true`. The server does not validate the `Host` header, making it vulnerable to DNS rebinding. Using DNS rebind",
+      "link": "https://github.com/advisories/GHSA-33x2-jv8j-4cxv",
+      "cves": [
+        "CVE-2026-62678"
+      ],
+      "platform": [
+        "All Platforms"
+      ]
+    },
     {
       "title": "Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
       "date": "2026-12-10",
@@ -39,6 +54,32 @@
       ],
       "platform": [
         "All Platforms"
+      ]
+    },
+    {
+      "title": "Signal Desktop v8.39.0-beta.1",
+      "date": "2026-12-10",
+      "severity": "UNKNOWN",
+      "vendor": "signal",
+      "component": "Signal Desktop",
+      "description": "- Tweaks, bug fixes, and performance enhancements. Keep on texting, calling, and video chatting as usual.",
+      "link": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.39.0-beta.1",
+      "cves": [],
+      "platform": [
+        "Desktop"
+      ]
+    },
+    {
+      "title": "Signal Desktop v8.38.0",
+      "date": "2026-12-10",
+      "severity": "UNKNOWN",
+      "vendor": "signal",
+      "component": "Signal Desktop",
+      "description": "- Handful of bug fixes to keep your app running smoothly. More exciting changes on the horizon!",
+      "link": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.38.0",
+      "cves": [],
+      "platform": [
+        "Desktop"
       ]
     },
     {
