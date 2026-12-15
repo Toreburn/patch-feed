@@ -1,7 +1,674 @@
 {
-  "lastUpdated": "2026-12-15T04:40:55.084Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-15T09:53:43.891Z",
+  "newPatches": 180,
   "patches": [
+    {
+      "title": "CVE-2026-101291: Qemu-kvm: websocket server input can grow rawinput without bound, enabling remote dos under backpressure",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-101291",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-101291"
+    },
+    {
+      "title": "CVE-2026-103657: Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-103657",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-103657"
+    },
+    {
+      "title": "CVE-2026-103945: Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-103945",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-103945"
+    },
+    {
+      "title": "CVE-2026-10728: Incorrect Validation of X.509 Certificates in Mbed TLS",
+      "date": "2026-12-15",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-10728",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-10728"
+    },
+    {
+      "title": "CVE-2026-110538: Samba: samba ad low-privilege authenticated ldap access allows modification to internal ldb special dns, which permits a domain takeover",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-110538",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-110538"
+    },
+    {
+      "title": "CVE-2026-110783: SIPGO: Unauthenticated remote DoS: ackSend dereferences a nil Call-ID header on an ACK for a completed INVITE transaction",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-110783",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-110783"
+    },
+    {
+      "title": "CVE-2026-111361: Container-libs: digest and signature validation bypass",
+      "date": "2026-12-15",
+      "severity": "LOW",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-111361",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-111361"
+    },
+    {
+      "title": "CVE-2026-113747: Grub2: use-after-free write in grub2 ipv4 fragment reassembly due to dangling predecessor pointer after free_old_fragments()",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-113747",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-113747"
+    },
+    {
+      "title": "CVE-2026-115423: Freeipa: ipa: freeipa: unrestricted secret-attribute search grant permits authenticated value reconstruction",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-115423",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115423"
+    },
+    {
+      "title": "CVE-2026-115488: TLS 1.2 renegotiation can disclose memory during output buffer resize",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-115488",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115488"
+    },
+    {
+      "title": "CVE-2026-115489: Non-null-terminated output from `mbedtls_x509_dn_gets()`",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-115489",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115489"
+    },
+    {
+      "title": "CVE-2026-115490: TLS client completes a TLS 1.3 handshake without secret keying material",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-115490",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115490"
+    },
+    {
+      "title": "CVE-2026-115491: TLS 1.3 session ticket rejection resource leak",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-115491",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115491"
+    },
+    {
+      "title": "CVE-2026-115492: AES timing side channel through flash reads to ROM table",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-115492",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115492"
+    },
+    {
+      "title": "CVE-2026-115493: Spectre-PHT bypass of hardware AES and GCM",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-115493",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115493"
+    },
+    {
+      "title": "CVE-2026-115520: Github.com/containers/crun: crun: container image can bypass the read-only rootfs remount via a volume over /proc/1",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-115520",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115520"
+    },
+    {
+      "title": "CVE-2026-115838: Sequoia-openpgp: sequoia-openpgp: ed25519 identity and other low-order public keys are accepted for signature verification",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-115838",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115838"
+    },
+    {
+      "title": "CVE-2026-115868: Potential cross-site scripting vulnerability in truncatechars_html",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-115868",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115868"
+    },
+    {
+      "title": "CVE-2026-115872: Grub2: grub2: heap out-of-bounds in luks1 af split-key decrypt when keysize*stripes is not sector-aligned",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-115872",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115872"
+    },
+    {
+      "title": "CVE-2026-116375: TLS 1.3 HRR can bypass SNI-based client authentication",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-116375",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116375"
+    },
+    {
+      "title": "CVE-2026-116462: Strict name matching in certificate revocation",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-116462",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116462"
+    },
+    {
+      "title": "CVE-2026-116963: SFTP Root Confinement Bypass via Symlinked Path Components",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-116963",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116963"
+    },
+    {
+      "title": "CVE-2026-118469: 389-ds-base: 389-ds-base: vlv byindex request with negative beforecount triggers integer underflow and oversized memory allocation",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118469",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118469"
+    },
+    {
+      "title": "CVE-2026-118472: 389-ds-base: 389-ds-base: vlv byvalue request with incompatible sort ordering rule triggers null pointer dereference",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118472",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118472"
+    },
+    {
+      "title": "CVE-2026-118474: 389-ds-base: 389-ds-base: simple paged results control estimate discloses access-controlled and out-of-scope entry counts",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118474",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118474"
+    },
+    {
+      "title": "CVE-2026-119101: Runc: github.com/opencontainers/runc: runc: criu external mount key delimiter injection via symlink allows host path bind-mount on restore",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119101",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119101"
+    },
+    {
+      "title": "CVE-2026-119150: Uncontrolled Recursion in Elasticsearch Leading to Denial of Service",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119150",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119150"
+    },
+    {
+      "title": "CVE-2026-119327: uv: Removal of emSign root certificate",
+      "date": "2026-12-15",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119327",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119327"
+    },
+    {
+      "title": "CVE-2026-119584: 389-ds-base: 389-ds-base: memory leaks in get_substring_filter() substring-filter parsing lead to unauthenticated remote denial of service",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119584",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119584"
+    },
+    {
+      "title": "CVE-2026-119614: Criu: criu: external mount key delimiter injection allows host path bind-mount on restore",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119614",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119614"
+    },
+    {
+      "title": "CVE-2026-119642: Information leakage in admin changelist via \"pk\" alias for OneToOneField",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119642",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119642"
+    },
+    {
+      "title": "CVE-2026-120378: Samba: a domain controller can crash winbindd with an invalid domain index in a group member lookup",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-120378",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-120378"
+    },
+    {
+      "title": "CVE-2026-120666: AES-SIV Silently Ignores Additional Authenticated Data Supplied After Plaintext",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-120666",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-120666"
+    },
+    {
+      "title": "CVE-2026-120667: Heap Buffer Overflow When Re-Encoding Cached ASN.1 Items Above INT_MAX",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-120667",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-120667"
+    },
+    {
+      "title": "CVE-2026-120972: Samba: smb reauthentication can change the user of an existing session",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-120972",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-120972"
+    },
+    {
+      "title": "CVE-2026-120973: Security Issue CVE-2026-120973: NULL pointer dereference vulnerability in QNdefRecord of Qt NFC impacts Qt Framework",
+      "date": "2026-12-15",
+      "severity": "LOW",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-120973",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-120973"
+    },
+    {
+      "title": "CVE-2026-121476: Openpgp-cert-d: following symbolic links when updating certificates enables arbitrary file modification",
+      "date": "2026-12-15",
+      "severity": "LOW",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-121476",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-121476"
+    },
+    {
+      "title": "CVE-2026-121477: Openpgp-cert-d: following symbolic links when reading certificates enables information disclosure",
+      "date": "2026-12-15",
+      "severity": "LOW",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-121477",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-121477"
+    },
+    {
+      "title": "CVE-2026-121847: 389-ds-base: 389-ds-base: replication session grants unauthorized cn=config access",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-121847",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-121847"
+    },
+    {
+      "title": "CVE-2026-121991: Apache HTTP Server: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-121991",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-121991"
+    },
+    {
+      "title": "CVE-2026-122155: cloud-init: Administrator password disclosure in instance data on OpenStack config drive instances",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122155",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122155"
+    },
+    {
+      "title": "CVE-2026-123873: Node.js is vulnerable to a Permission Model bypass via v8.setHeapSnapshotNearHeapLimit() writing heap snapshots outside --allow-fs-write",
+      "date": "2026-12-15",
+      "severity": "UNKNOWN",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-123873",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-123873"
+    },
+    {
+      "title": "CVE-2026-124275: kube-apiserver remote code execution via data race",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-124275",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-124275"
+    },
+    {
+      "title": "CVE-2026-124827: Server-side file-write via RasterField assignment",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-124827",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-124827"
+    },
+    {
+      "title": "CVE-2026-125130: OFFIS DCMTK (DICOM Toolkit) Missing Authorization",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-125130",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-125130"
+    },
+    {
+      "title": "CVE-2026-125415: x86-64 JIT: variable-size binary skip with a huge size moves the match position backwards",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-125415",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-125415"
+    },
+    {
+      "title": "CVE-2026-125673: Potential cache poisoning via dot segments in request paths",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-125673",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-125673"
+    },
+    {
+      "title": "CVE-2026-12603: DoS vulnerability in JAXB-RI - unbounded recursion",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-12603",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-12603"
+    },
+    {
+      "title": "CVE-2026-126500: OFFIS DCMTK (DICOM Toolkit) Partial String Comparison",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-126500",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-126500"
+    },
+    {
+      "title": "CVE-2026-126533: crafted owner references can disclose the garbage collector's service account token",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-126533",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-126533"
+    },
+    {
+      "title": "macOS 27.3",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "apple",
+      "component": "macOS",
+      "description": "Security update with 0 CVEs fixed.",
+      "link": "https://support.apple.com/en-us/150143",
+      "cve": ""
+    },
+    {
+      "title": "macOS 26.7.4",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "apple",
+      "component": "macOS",
+      "description": "Security update with 0 CVEs fixed.",
+      "link": "https://support.apple.com/en-us/150144",
+      "cve": ""
+    },
+    {
+      "title": "macOS 15.8.4",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "apple",
+      "component": "macOS",
+      "description": "Security update with 0 CVEs fixed.",
+      "link": "https://support.apple.com/en-us/150145",
+      "cve": ""
+    },
+    {
+      "title": "iOS and iPadOS 27.3",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "apple",
+      "component": "iOS / iPadOS",
+      "description": "Security update with 0 CVEs fixed.",
+      "link": "https://support.apple.com/en-us/150141",
+      "cve": ""
+    },
+    {
+      "title": "iOS and iPadOS 26.7.4",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "apple",
+      "component": "iOS / iPadOS",
+      "description": "Security update with 0 CVEs fixed.",
+      "link": "https://support.apple.com/en-us/150142",
+      "cve": ""
+    },
+    {
+      "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
+      "date": "2026-12-14",
+      "severity": "LOW",
+      "vendor": "aws",
+      "component": "CVE-2026-150272",
+      "description": "<p><b>Bulletin ID:</b> 2026-215-AWS<br> <b>Publication Date:</b> 12/14/2026 09:30 AM PST</p> \n<p><b>Description:</b></p> \n<p>We are aware of CVE-2026-150272, an issue in the AWS-ApplyChefRecipes docum...",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/"
+    },
+    {
+      "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
+      "date": "2026-12-14",
+      "severity": "LOW",
+      "vendor": "aws",
+      "component": "Issue",
+      "description": "<p><b>Bulletin ID:</b> 2026-216-AWS<br> <b>Publication Date:</b> 12/14/2026 12:00 PM PST</p> \n<p><b>Description:</b></p> \n<p> We are aware of CVE-2026-150126, an issue in the Edge CV Portal in AWS Def...",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/"
+    },
+    {
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "date": "2026-12-14",
+      "severity": "HIGH",
+      "vendor": "cisco",
+      "component": "Cisco Products",
+      "description": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9...",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
+      "cve": "CVE-2026-113425"
+    },
+    {
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "date": "2026-12-14",
+      "severity": "CRITICAL",
+      "vendor": "cloudflare",
+      "component": "Workers",
+      "description": "Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and ex...",
+      "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "cve": ""
+    },
+    {
+      "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "crowdstrike",
+      "component": "Falcon Platform",
+      "description": "",
+      "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+      "cve": "CVE-2026-142748"
+    },
+    {
+      "title": "DSA-6713-1 gst-plugins-bad1.0 - security update",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "gst-plugins-bad1.0",
+      "description": "Multiple security vulnerabilities were discovered in plugins for the GStreamer media framework and its codecs and demuxers, which may result in denial of service or potentially the execution of arbitr...",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00636.html",
+      "cve": "",
+      "cves": []
+    },
+    {
+      "title": "DSA-6712-1 network-manager-sstp - security update",
+      "date": "2026-12-14",
+      "severity": "LOW",
+      "vendor": "debian",
+      "component": "network-manager-sstp",
+      "description": "Andres Berbescu discovered a vulnerability in the SSTP connection plugin of Network Manager which allows a local user permitted to create / activate personal VPN connections to escalate their privileg...",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00635.html",
+      "cve": "",
+      "cves": []
+    },
+    {
+      "title": "Microsoft Edge Security Update - December 14, 2026",
+      "link": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnotes-security",
+      "date": "2026-12-14",
+      "description": "Security fixes for 0 vulnerabilities: ",
+      "severity": "HIGH",
+      "vendor": "edge",
+      "component": "Microsoft Edge",
+      "cves": []
+    },
+    {
+      "title": "SSHole password authentication bypass (CVE-2026-123158)",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "fortinet",
+      "component": "Fortinet Products",
+      "description": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of wh...",
+      "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+      "cve": "CVE-2026-123158"
+    },
+    {
+      "title": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "date": "2026-12-14",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "tedious",
+      "description": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "link": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
+      "cve": "CVE-2026-150442",
+      "cvss": null
+    },
+    {
+      "title": "parse-nested-form-data vulnerable to denial of service via large array indices",
+      "date": "2026-12-14",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "parse-nested-form-data",
+      "description": "parse-nested-form-data vulnerable to denial of service via large array indices",
+      "link": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
+      "cve": "CVE-2026-150447",
+      "cvss": 7.5
+    },
+    {
+      "title": "Convex Auth v1: Account takeover with phone sign-in",
+      "date": "2026-12-14",
+      "severity": "CRITICAL",
+      "vendor": "github",
+      "component": "@convex-dev/auth",
+      "description": "Convex Auth v1: Account takeover with phone sign-in",
+      "link": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+      "cve": "",
+      "cvss": null
+    },
+    {
+      "title": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "date": "2026-12-14",
+      "severity": "CRITICAL",
+      "vendor": "github",
+      "component": "@convex-dev/auth",
+      "description": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "link": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+      "cve": "",
+      "cvss": null
+    },
+    {
+      "title": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+      "date": "2026-12-14",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "convex",
+      "description": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+      "link": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
+      "cve": "",
+      "cvss": null
+    },
+    {
+      "title": "Convex CLI improperly validates local deployment backend versions",
+      "date": "2026-12-14",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "convex",
+      "description": "Convex CLI improperly validates local deployment backend versions",
+      "link": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4",
+      "cve": "",
+      "cvss": null
+    },
+    {
+      "title": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+      "date": "2026-12-14",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "@convex-dev/auth",
+      "description": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+      "link": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
+      "cve": "",
+      "cvss": 7.5
+    },
     {
       "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
       "date": "2026-12-14",
@@ -21,6 +688,237 @@
       "description": "",
       "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
       "cve": "CVE-2026-0343"
+    },
+    {
+      "title": "Announcing pgEdge ColdFront 1.0: Keep Postgres Data Writable and Searchable in Open Iceberg Format",
+      "date": "2026-12-14",
+      "severity": "HIGH",
+      "vendor": "postgresql",
+      "component": "PostgreSQL",
+      "description": "ALEXANDRIA, Va. — Dec. 8, 2026 — pgEdge announced the general availability of pgEdge ColdFront 1.0 . ColdFront moves older Postgres data to Apache Iceberg on low-cost object storage. Teams can query a...",
+      "link": "https://www.postgresql.org/about/news/announcing-pgedge-coldfront-10-keep-postgres-data-writable-and-searchable-in-open-iceberg-format-3477/",
+      "cve": ""
+    },
+    {
+      "title": "Billing Watchdog 2.4.3 released for PostgreSQL billing migration and Row-Level Security auditing",
+      "date": "2026-12-14",
+      "severity": "LOW",
+      "vendor": "postgresql",
+      "component": "PostgreSQL",
+      "description": "Billing Watchdog 2.4.3 has been released under the MIT license. It is a static schema linter, CLI, and GitHub Action for engineering teams running Stripe subscriptions or credit ledgers on PostgreSQL,...",
+      "link": "https://www.postgresql.org/about/news/billing-watchdog-243-released-for-postgresql-billing-migration-and-row-level-security-auditing-3486/",
+      "cve": ""
+    },
+    {
+      "title": "CVE-2026-145352: grafana: grafana: package script follows symlinks when setting database file permissions",
+      "date": "2026-12-14",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "grafana: grafana: package script follows symlinks when setting database file permissions",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145352.json",
+      "cve": "CVE-2026-145352",
+      "cvss": 6.1
+    },
+    {
+      "title": "CVE-2021-48029: libcddb: libcddb: Arbitrary code execution via stack-based buffer overflow in cddb_write_data()",
+      "date": "2026-12-14",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "libcddb: libcddb: Arbitrary code execution via stack-based buffer overflow in cddb_write_data()",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2021-48029.json",
+      "cve": "CVE-2021-48029",
+      "cvss": 8.8
+    },
+    {
+      "title": "CVE-2026-125944: valkey: Valkey: Credential disclosure via spoofed Sentinel configuration messages",
+      "date": "2026-12-14",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "valkey: Valkey: Credential disclosure via spoofed Sentinel configuration messages",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-125944.json",
+      "cve": "CVE-2026-125944",
+      "cvss": 8.8
+    },
+    {
+      "title": "CVE-2026-151512: axios: axios: Response size limit bypass via crafted data URLs",
+      "date": "2026-12-14",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "axios: axios: Response size limit bypass via crafted data URLs",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151512.json",
+      "cve": "CVE-2026-151512",
+      "cvss": 5.3
+    },
+    {
+      "title": "CVE-2026-151514: axios: axios: Information disclosure via prototype pollution gadget in request routing",
+      "date": "2026-12-14",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "axios: axios: Information disclosure via prototype pollution gadget in request routing",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151514.json",
+      "cve": "CVE-2026-151514",
+      "cvss": 5.6
+    },
+    {
+      "title": "CVE-2026-151515: axios: Axios: Denial of service via large numeric array indices in FormData JSON conversion",
+      "date": "2026-12-14",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "axios: Axios: Denial of service via large numeric array indices in FormData JSON conversion",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151515.json",
+      "cve": "CVE-2026-151515",
+      "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-142094: openvpn: OpenVPN: Denial of Service via crafted UDP packet with improper source address",
+      "date": "2026-12-14",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "openvpn: OpenVPN: Denial of Service via crafted UDP packet with improper source address",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-142094.json",
+      "cve": "CVE-2026-142094",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-151407: observatorium-api: observatorium-api: LokiStack gateway authorization bypass",
+      "date": "2026-12-14",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "observatorium-api: observatorium-api: LokiStack gateway authorization bypass",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151407.json",
+      "cve": "CVE-2026-151407",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-101124: stackrox: stackrox: any secured cluster sensor certificate can delete or modify other clusters in Central",
+      "date": "2026-12-14",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "stackrox: stackrox: any secured cluster sensor certificate can delete or modify other clusters in Central",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-101124.json",
+      "cve": "CVE-2026-101124",
+      "cvss": 7.8
+    },
+    {
+      "title": "CVE-2026-150395: 389-ds-base: Out-of-bounds read in slapi_sdn_issuffix() via NUL in normalised DN",
+      "date": "2026-12-14",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "389-ds-base: Out-of-bounds read in slapi_sdn_issuffix() via NUL in normalised DN",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150395.json",
+      "cve": "CVE-2026-150395",
+      "cvss": 5.3
+    },
+    {
+      "title": "CVE-2026-151442: keycloak-services: keycloak-services: Approving or denying a device code makes its actionTokens entry never expire",
+      "date": "2026-12-14",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "keycloak-services: keycloak-services: Approving or denying a device code makes its actionTokens entry never expire",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151442.json",
+      "cve": "CVE-2026-151442",
+      "cvss": 4.3
+    },
+    {
+      "title": "USN-9800-1: uutils coreutils vulnerabilities",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "uutils coreutils vulnerabilities",
+      "description": "It was discovered that the id utility in uutils coreutils incorrectly\nreported group information when the real and effective group IDs differed.\nA local attacker could possibly use this issue to cause...",
+      "link": "https://ubuntu.com/security/notices/USN-9800-1"
+    },
+    {
+      "title": "USN-9799-1: OpenCV vulnerabilities",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "OpenCV vulnerabilities",
+      "description": "Pu Cheng discovered that OpenCV incorrectly handled certain malformed\nYAML files. An attacker could possibly use this issue to cause OpenCV to\nenter an infinite loop, resulting in a denial of service....",
+      "link": "https://ubuntu.com/security/notices/USN-9799-1"
+    },
+    {
+      "title": "USN-9792-1: Pango vulnerabilities",
+      "date": "2026-12-14",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Pango vulnerabilities",
+      "description": "It was discovered that Pango incorrectly handled attribute-based break\ntailoring in text layout. An attacker could possibly use this issue to\ncause an out-of-bounds write, resulting in a crash or memo...",
+      "link": "https://ubuntu.com/security/notices/USN-9792-1"
+    },
+    {
+      "title": "USN-9798-1: WavPack vulnerabilities",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "WavPack vulnerabilities",
+      "description": "It was discovered that WavPack did not correctly validate audio data\nlengths when encoding certain files. If a user were tricked into encoding a\nspecially crafted audio file, an attacker could possibl...",
+      "link": "https://ubuntu.com/security/notices/USN-9798-1"
+    },
+    {
+      "title": "USN-9796-1: nginx vulnerabilities",
+      "date": "2026-12-14",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "nginx vulnerabilities",
+      "description": "It was discovered that nginx could repeatedly retry a stalled write when\nTLS 1.3 early data was enabled. A remote attacker could possibly use this\nissue to make a worker process consume excessive CPU ...",
+      "link": "https://ubuntu.com/security/notices/USN-9796-1"
+    },
+    {
+      "title": "USN-9797-1: Puppet vulnerabilities",
+      "date": "2026-12-14",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Puppet vulnerabilities",
+      "description": "It was discovered that Puppet forwarded HTTP credentials when following\nredirects to a different host. An attacker could possibly use this issue to\nobtain credentials intended for another server. (CVE...",
+      "link": "https://ubuntu.com/security/notices/USN-9797-1"
+    },
+    {
+      "title": "USN-9794-1: GNU binutils vulnerability",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "GNU binutils",
+      "description": "It was discovered that the gprofng profiler in GNU binutils created\ntemporary directories insecurely. A local attacker could possibly use this\nissue to overwrite files that another user running the pr...",
+      "link": "https://ubuntu.com/security/notices/USN-9794-1"
+    },
+    {
+      "title": "USN-9795-1: Mbed TLS vulnerabilities",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Mbed TLS vulnerabilities",
+      "description": "Tanish Saxena and Hila Cohen discovered that Mbed TLS did not limit the\nwork required to read an encrypted private key. An attacker could possibly\nuse this issue to make an application consume excessi...",
+      "link": "https://ubuntu.com/security/notices/USN-9795-1"
+    },
+    {
+      "title": "USN-9793-1: GCC vulnerability",
+      "date": "2026-12-14",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "GCC",
+      "description": "It was discovered that GCC incorrectly handled integer overflow in the\naligned operator new implementation in libstdc++. An attacker could\npossibly use this issue to cause GCC to crash, resulting in a...",
+      "link": "https://ubuntu.com/security/notices/USN-9793-1"
+    },
+    {
+      "title": "USN-9791-1: Samba vulnerability",
+      "date": "2026-12-14",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Samba",
+      "description": "It was discovered that the Samba LDAP server incorrectly handled an\nextended response sent by an unauthenticated client as its first message. A\nremote attacker could possibly use this issue to cause S...",
+      "link": "https://ubuntu.com/security/notices/USN-9791-1"
     },
     {
       "title": "DSA-6711-1 jcodings - security update",
@@ -1110,6 +2008,83 @@
       "cvss": 9.9
     },
     {
+      "title": "CVE-2026-150727: ssldump: ssldump: sensitive credential disclosure via command-line process arguments",
+      "date": "2026-12-12",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "ssldump: ssldump: sensitive credential disclosure via command-line process arguments",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150727.json",
+      "cve": "CVE-2026-150727",
+      "cvss": 5.5
+    },
+    {
+      "title": "CVE-2026-150672: github.com/lxc/incus: incus: Incus: Denial of Service via missing authorization check",
+      "date": "2026-12-12",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: Incus: Denial of Service via missing authorization check",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150672.json",
+      "cve": "CVE-2026-150672",
+      "cvss": 3.1
+    },
+    {
+      "title": "CVE-2026-150681: github.com/lxc/incus: incus: Incus: Arbitrary code execution via profile renaming race condition",
+      "date": "2026-12-12",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: Incus: Arbitrary code execution via profile renaming race condition",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150681.json",
+      "cve": "CVE-2026-150681",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150682: github.com/lxc/incus/v7: incus: Incus: Privilege escalation via TLS certificate renewal race condition",
+      "date": "2026-12-12",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus/v7: incus: Incus: Privilege escalation via TLS certificate renewal race condition",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150682.json",
+      "cve": "CVE-2026-150682",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150683: incus: Incus: Privilege escalation via spoofed cluster forwarding headers",
+      "date": "2026-12-12",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: Incus: Privilege escalation via spoofed cluster forwarding headers",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150683.json",
+      "cve": "CVE-2026-150683",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150684: incus: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Privilege escalation via certificate authority trust restri",
+      "date": "2026-12-12",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Privilege escalation via certificate authority trust restriction bypass",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150684.json",
+      "cve": "CVE-2026-150684",
+      "cvss": 8.8
+    },
+    {
+      "title": "CVE-2026-150685: github.com/lxc/incus: incus: Incus: Unauthorized access via improper certificate revocation handling",
+      "date": "2026-12-12",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: Incus: Unauthorized access via improper certificate revocation handling",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150685.json",
+      "cve": "CVE-2026-150685",
+      "cvss": 7.5
+    },
+    {
       "title": "Microsoft Issues: CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519",
       "date": "2026-12-11",
       "severity": "UNKNOWN",
@@ -1606,6 +2581,28 @@
       "link": "https://github.com/advisories/GHSA-wwxm-35r5-c6vw",
       "cve": "CVE-2026-81513",
       "cvss": 4.9
+    },
+    {
+      "title": "Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "parse-nested-form-data",
+      "description": "Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
+      "link": "https://github.com/advisories/GHSA-rxmq-gmrf-5fpx",
+      "cve": "",
+      "cvss": 7.5
+    },
+    {
+      "title": "Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "tedious",
+      "description": "Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "link": "https://github.com/advisories/GHSA-667v-p4hv-c6vx",
+      "cve": "",
+      "cvss": 5.9
     },
     {
       "title": "CVE-2026-101291: Qemu-kvm: websocket server input can grow rawinput without bound, enabling remote dos under backpressure",
@@ -2701,6 +3698,501 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-132151.json",
       "cve": "CVE-2026-132151",
       "cvss": 9.9
+    },
+    {
+      "title": "CVE-2026-148716: glibc: glibc: Denial of Service via malformed DNS response handling",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "glibc: glibc: Denial of Service via malformed DNS response handling",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-148716.json",
+      "cve": "CVE-2026-148716",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150313: github.com/lxc/incus: Incus: Information disclosure via guest API process ID reuse",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: Incus: Information disclosure via guest API process ID reuse",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150313.json",
+      "cve": "CVE-2026-150313",
+      "cvss": 5.6
+    },
+    {
+      "title": "CVE-2026-150314: github.com/lxc/incus: Incus: Privilege escalation via environment variable injection in container start helper",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Containers",
+      "description": "github.com/lxc/incus: Incus: Privilege escalation via environment variable injection in container start helper",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150314.json",
+      "cve": "CVE-2026-150314",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150315: incus: github.com/lxc/incus/v6: Incus: Arbitrary code execution via configuration injection",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus/v6: Incus: Arbitrary code execution via configuration injection",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150315.json",
+      "cve": "CVE-2026-150315",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150316: incus: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Information disclosure via argument injection in virtual ma",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Information disclosure via argument injection in virtual machine configuration",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150316.json",
+      "cve": "CVE-2026-150316",
+      "cvss": 7.7
+    },
+    {
+      "title": "CVE-2026-150317: incus: Incus: Information disclosure via improper authorization on storage bucket endpoints",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: Incus: Information disclosure via improper authorization on storage bucket endpoints",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150317.json",
+      "cve": "CVE-2026-150317",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150318: incus: github.com/lxc/incus: Incus: Network traffic interception via MAC address spoofing",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: Incus: Network traffic interception via MAC address spoofing",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150318.json",
+      "cve": "CVE-2026-150318",
+      "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-150321: github.com/lxc/incus: incus: Incus: Data destruction via path traversal in snapshot backup import",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: Incus: Data destruction via path traversal in snapshot backup import",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150321.json",
+      "cve": "CVE-2026-150321",
+      "cvss": 8.2
+    },
+    {
+      "title": "CVE-2026-150322: github.com/lxc/incus: incus: Incus: Unauthorized file overwrite and deletion via path traversal in backup import",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: Incus: Unauthorized file overwrite and deletion via path traversal in backup import",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150322.json",
+      "cve": "CVE-2026-150322",
+      "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-150323: github.com/lxc/incus/v3: incus: Incus: Unauthorized access to virtual machine storage volumes via unauthenticated loopba",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus/v3: incus: Incus: Unauthorized access to virtual machine storage volumes via unauthenticated loopback NBD listener",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150323.json",
+      "cve": "CVE-2026-150323",
+      "cvss": 8.4
+    },
+    {
+      "title": "CVE-2026-150324: incus: github.com/lxc/incus: Incus: Unauthorized server control via command-line token exposure",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: Incus: Unauthorized server control via command-line token exposure",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150324.json",
+      "cve": "CVE-2026-150324",
+      "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-150325: incus: github.com/lxc/incus: Incus: Arbitrary file write via case-insensitive file system symlink tracking",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: Incus: Arbitrary file write via case-insensitive file system symlink tracking",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150325.json",
+      "cve": "CVE-2026-150325",
+      "cvss": 7.7
+    },
+    {
+      "title": "CVE-2026-150326: github.com/lxc/incus: Incus: Denial of Service via uncontrolled resource consumption",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: Incus: Denial of Service via uncontrolled resource consumption",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150326.json",
+      "cve": "CVE-2026-150326",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150327: incus: github.com/lxc/incus: Incus: Denial of Service via unbounded instance data handling",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: Incus: Denial of Service via unbounded instance data handling",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150327.json",
+      "cve": "CVE-2026-150327",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150328: incus: github.com/lxc/incus: github.com/lxc/incus/v6: Incus: Denial of Service via untrusted API input",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: github.com/lxc/incus/v6: Incus: Denial of Service via untrusted API input",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150328.json",
+      "cve": "CVE-2026-150328",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150329: github.com/lxc/incus: incus: Incus: Denial of Service via resource limit accounting bypass",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: Incus: Denial of Service via resource limit accounting bypass",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150329.json",
+      "cve": "CVE-2026-150329",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150331: incus: github.com/lxc/incus: Incus: Privilege escalation via sensitive credential exposure",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: Incus: Privilege escalation via sensitive credential exposure",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150331.json",
+      "cve": "CVE-2026-150331",
+      "cvss": 8.8
+    },
+    {
+      "title": "CVE-2026-150332: incus: github.com/lxc/incus/v7: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Unauthorized cross-project image a",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus/v7: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Unauthorized cross-project image access via fingerprint sharing",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150332.json",
+      "cve": "CVE-2026-150332",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150333: github.com/lxc/incus/v7: github.com/lxc/incus/v6: github.com/lxc/incus: incus: Incus: Privilege escalation via authoriza",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus/v7: github.com/lxc/incus/v6: github.com/lxc/incus: incus: Incus: Privilege escalation via authorization bypass",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150333.json",
+      "cve": "CVE-2026-150333",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150334: incus: github.com/lxc/incus: incus: Authorization bypass via improper project restriction checks in API endpoints",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: incus: Authorization bypass via improper project restriction checks in API endpoints",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150334.json",
+      "cve": "CVE-2026-150334",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150335: github.com/lxc/incus: incus: Incus: Security restriction bypass via project management operations",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: Incus: Security restriction bypass via project management operations",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150335.json",
+      "cve": "CVE-2026-150335",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150336: github.com/lxc/incus: github.com/lxc/incus/v6: Incus: Arbitrary code execution via unsafe file loading",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: github.com/lxc/incus/v6: Incus: Arbitrary code execution via unsafe file loading",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150336.json",
+      "cve": "CVE-2026-150336",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150337: github.com/lxc/incus: github.com/lxc/incus/v6: incus: Incus: Privilege escalation via improper validation of user-contro",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: github.com/lxc/incus/v6: incus: Incus: Privilege escalation via improper validation of user-controlled resources",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150337.json",
+      "cve": "CVE-2026-150337",
+      "cvss": 8.8
+    },
+    {
+      "title": "CVE-2026-150338: incus: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Privilege escalation to host root via container configurati",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Containers",
+      "description": "incus: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Privilege escalation to host root via container configuration injection",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150338.json",
+      "cve": "CVE-2026-150338",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150339: incus: github.com/lxc/incus: Incus: Privilege escalation via improper device path validation and user mapping controls",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: Incus: Privilege escalation via improper device path validation and user mapping controls",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150339.json",
+      "cve": "CVE-2026-150339",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150340: incus: github.com/lxc/incus: incus: Arbitrary host file read and write via path traversal",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: incus: Arbitrary host file read and write via path traversal",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150340.json",
+      "cve": "CVE-2026-150340",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150341: incus: github.com/lxc/incus: Incus: Authentication bypass via unvalidated OIDC tokens",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: Incus: Authentication bypass via unvalidated OIDC tokens",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150341.json",
+      "cve": "CVE-2026-150341",
+      "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-150342: github.com/lxc/incus: incus: Incus: Privilege escalation via improper TLS certificate trust handling",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: Incus: Privilege escalation via improper TLS certificate trust handling",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150342.json",
+      "cve": "CVE-2026-150342",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150343: github.com/lxc/incus: Incus: Network traffic interception via insufficient bridged NIC route validation",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: Incus: Network traffic interception via insufficient bridged NIC route validation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150343.json",
+      "cve": "CVE-2026-150343",
+      "cvss": 6.4
+    },
+    {
+      "title": "CVE-2026-150344: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Container isolation bypass via TPM device number miscalculation",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Containers",
+      "description": "github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Container isolation bypass via TPM device number miscalculation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150344.json",
+      "cve": "CVE-2026-150344",
+      "cvss": 8.4
+    },
+    {
+      "title": "CVE-2026-150345: github.com/lxc/incus: incus: incus: Denial of Service via unbounded memory allocation in migration protocol",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: incus: Denial of Service via unbounded memory allocation in migration protocol",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150345.json",
+      "cve": "CVE-2026-150345",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150347: github.com/lxc/incus: incus: Incus: Security restriction bypass via QEMU configuration injection",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: Incus: Security restriction bypass via QEMU configuration injection",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150347.json",
+      "cve": "CVE-2026-150347",
+      "cvss": 7.4
+    },
+    {
+      "title": "CVE-2026-150348: github.com/lxc/incus: incus: Incus: Denial of service via memory exhaustion in S3 server",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: Incus: Denial of service via memory exhaustion in S3 server",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150348.json",
+      "cve": "CVE-2026-150348",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150349: incus: github.com/lxc/incus: github.com/lxc/incus/v7: Incus: Information disclosure via Server-Side Request Forgery",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: github.com/lxc/incus/v7: Incus: Information disclosure via Server-Side Request Forgery",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150349.json",
+      "cve": "CVE-2026-150349",
+      "cvss": 4.3
+    },
+    {
+      "title": "CVE-2026-150350: github.com/lxc/incus/v6: github.com/lxc/incus: incus: Incus: Authorization bypass via instance backup import",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus/v6: github.com/lxc/incus: incus: Incus: Authorization bypass via instance backup import",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150350.json",
+      "cve": "CVE-2026-150350",
+      "cvss": 8.5
+    },
+    {
+      "title": "CVE-2026-150351: github.com/lxc/incus: incus: Incus: Information disclosure via exposed live migration connection secrets",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: incus: Incus: Information disclosure via exposed live migration connection secrets",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150351.json",
+      "cve": "CVE-2026-150351",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150352: github.com/lxc/incus: Incus: Denial of service via unbounded upload request bodies",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: Incus: Denial of service via unbounded upload request bodies",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150352.json",
+      "cve": "CVE-2026-150352",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150353: incus: github.com/lxc/incus: github.com/lxc/incus/v6: Incus: Unauthorized modification of trust store descriptions via m",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "incus: github.com/lxc/incus: github.com/lxc/incus/v6: Incus: Unauthorized modification of trust store descriptions via missing ownership checks",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150353.json",
+      "cve": "CVE-2026-150353",
+      "cvss": 4.3
+    },
+    {
+      "title": "CVE-2026-150354: github.com/lxc/incus: github.com/lxc/incus/v6: github.com/lxc/incus/v7: Incus: Information disclosure via authorization ",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "github.com/lxc/incus: github.com/lxc/incus/v6: github.com/lxc/incus/v7: Incus: Information disclosure via authorization bypass in project listings",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150354.json",
+      "cve": "CVE-2026-150354",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150135: sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150135.json",
+      "cve": "CVE-2026-150135",
+      "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-150136: libnetconf2: libnetconf2: Denial of service via uninitialized pointer handling during session setup",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "libnetconf2: libnetconf2: Denial of service via uninitialized pointer handling during session setup",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150136.json",
+      "cve": "CVE-2026-150136",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-150137: libnetconf2: libnetconf2: Denial of Service via improper handling of hello messages",
+      "date": "2026-12-11",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "libnetconf2: libnetconf2: Denial of Service via improper handling of hello messages",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150137.json",
+      "cve": "CVE-2026-150137",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-151693: kiali-operator: Kiali Operator: potential cross-namespace privilege escalation through OLM-delegated Kiali CRs and tenan",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "kiali-operator: Kiali Operator: potential cross-namespace privilege escalation through OLM-delegated Kiali CRs and tenant-local ServiceAccounts",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151693.json",
+      "cve": "CVE-2026-151693",
+      "cvss": null
+    },
+    {
+      "title": "CVE-2026-151461: keycloak-services: keycloak-services: Forced logout of arbitrary users via an unsigned SAML request carrying a signed as",
+      "date": "2026-12-11",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "keycloak-services: keycloak-services: Forced logout of arbitrary users via an unsigned SAML request carrying a signed assertion",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151461.json",
+      "cve": "CVE-2026-151461",
+      "cvss": 3.1
+    },
+    {
+      "title": "CVE-2026-145195: gstreamer1: gstreamer: NULL pointer dereference when parsing RTSP authentication challenges without parameters",
+      "date": "2026-12-11",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "gstreamer1: gstreamer: NULL pointer dereference when parsing RTSP authentication challenges without parameters",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145195.json",
+      "cve": "CVE-2026-145195",
+      "cvss": 7.5
     },
     {
       "title": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
@@ -4099,6 +5591,127 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-150139.json",
       "cve": "CVE-2026-150139",
       "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-86057: btrfs-backup-ng: btrfs-backup-ng: Information disclosure via unencrypted backup creation",
+      "date": "2026-12-10",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "btrfs-backup-ng: btrfs-backup-ng: Information disclosure via unencrypted backup creation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-86057.json",
+      "cve": "CVE-2026-86057",
+      "cvss": 4.4
+    },
+    {
+      "title": "CVE-2026-145795: pgadmin4: pgAdmin 4: Arbitrary code execution via character encoding manipulation in Import/Export Data tool",
+      "date": "2026-12-10",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "pgadmin4: pgAdmin 4: Arbitrary code execution via character encoding manipulation in Import/Export Data tool",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145795.json",
+      "cve": "CVE-2026-145795",
+      "cvss": 7.1
+    },
+    {
+      "title": "CVE-2026-145791: pgadmin4: pgAdmin: Arbitrary code execution via malicious database backup file restoration",
+      "date": "2026-12-10",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "pgadmin4: pgAdmin: Arbitrary code execution via malicious database backup file restoration",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145791.json",
+      "cve": "CVE-2026-145791",
+      "cvss": 8.8
+    },
+    {
+      "title": "CVE-2026-145787: pgadmin4: pgadmin4: Information disclosure via improper storage directory validation",
+      "date": "2026-12-10",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "pgadmin4: pgadmin4: Information disclosure via improper storage directory validation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145787.json",
+      "cve": "CVE-2026-145787",
+      "cvss": 3.1
+    },
+    {
+      "title": "CVE-2026-145786: pgadmin4: pgAdmin: Information disclosure via improper directory ownership validation during user storage migration",
+      "date": "2026-12-10",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "pgadmin4: pgAdmin: Information disclosure via improper directory ownership validation during user storage migration",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145786.json",
+      "cve": "CVE-2026-145786",
+      "cvss": 6.4
+    },
+    {
+      "title": "CVE-2026-145782: pgadmin4: pgAdmin: Arbitrary code execution via path traversal in user storage path",
+      "date": "2026-12-10",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "pgadmin4: pgAdmin: Arbitrary code execution via path traversal in user storage path",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-145782.json",
+      "cve": "CVE-2026-145782",
+      "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-149681: transmission: Transmission: Denial of Service via out-of-bounds read in block handling",
+      "date": "2026-12-10",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "transmission: Transmission: Denial of Service via out-of-bounds read in block handling",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-149681.json",
+      "cve": "CVE-2026-149681",
+      "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-149691: radare2: radare2: Unauthorized file access and modification via improper symbolic link resolution",
+      "date": "2026-12-10",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "radare2: radare2: Unauthorized file access and modification via improper symbolic link resolution",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-149691.json",
+      "cve": "CVE-2026-149691",
+      "cvss": 4.4
+    },
+    {
+      "title": "CVE-2026-111182: orjson: orjson: Access control bypass via JSON key cache poisoning",
+      "date": "2026-12-10",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "orjson: orjson: Access control bypass via JSON key cache poisoning",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111182.json",
+      "cve": "CVE-2026-111182",
+      "cvss": 7.4
+    },
+    {
+      "title": "CVE-2026-111186: orjson: orjson: Arbitrary code execution via heap buffer overflow during container serialization",
+      "date": "2026-12-10",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Containers",
+      "description": "orjson: orjson: Arbitrary code execution via heap buffer overflow during container serialization",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111186.json",
+      "cve": "CVE-2026-111186",
+      "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-151658: rsyslog: rsyslog: Denial of Service via wildcard symlink handling in imfile module",
+      "date": "2026-12-10",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rsyslog: rsyslog: Denial of Service via wildcard symlink handling in imfile module",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151658.json",
+      "cve": "CVE-2026-151658",
+      "cvss": 4.7
     },
     {
       "title": "Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
@@ -9639,6 +11252,237 @@
       "cvss": 9.9
     },
     {
+      "title": "CVE-2026-151681: ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggr",
+      "date": "2026-12-09",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Ansible",
+      "description": "ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151681.json",
+      "cve": "CVE-2026-151681",
+      "cvss": 9.9
+    },
+    {
+      "title": "CVE-2026-151682: ansible-automation-platform/automation-orchestrator-rhel9-operator: potential privilege escalation due to OLMv0 RBAC rol",
+      "date": "2026-12-09",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Ansible",
+      "description": "ansible-automation-platform/automation-orchestrator-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151682.json",
+      "cve": "CVE-2026-151682",
+      "cvss": 9.1
+    },
+    {
+      "title": "CVE-2026-111480: curl: curl_easy_pause UAF from within callback - #653",
+      "date": "2026-12-09",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: curl_easy_pause UAF from within callback - #653",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111480.json",
+      "cve": "CVE-2026-111480",
+      "cvss": 6.2
+    },
+    {
+      "title": "CVE-2026-111481: curl: server-set cookie still aborts cookie jar load - #654",
+      "date": "2026-12-09",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: server-set cookie still aborts cookie jar load - #654",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111481.json",
+      "cve": "CVE-2026-111481",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-111482: curl: libssh2 known hosts prefix match",
+      "date": "2026-12-09",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: libssh2 known hosts prefix match",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111482.json",
+      "cve": "CVE-2026-111482",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-111483: curl: GnuTLS accepts non-successful OCSP staples",
+      "date": "2026-12-09",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: GnuTLS accepts non-successful OCSP staples",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111483.json",
+      "cve": "CVE-2026-111483",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-111484: curl: OpenSSL with SecTrust accepts bad OCSP staples",
+      "date": "2026-12-09",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: OpenSSL with SecTrust accepts bad OCSP staples",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111484.json",
+      "cve": "CVE-2026-111484",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-111878: curl: OpenSSL provider UAF on TLS shutdown",
+      "date": "2026-12-09",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: OpenSSL provider UAF on TLS shutdown",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111878.json",
+      "cve": "CVE-2026-111878",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-111950: curl: TLS session cache diff scheme reuse",
+      "date": "2026-12-09",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: TLS session cache diff scheme reuse",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111950.json",
+      "cve": "CVE-2026-111950",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-111951: curl: curl -OJ truncate without filename",
+      "date": "2026-12-09",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: curl -OJ truncate without filename",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111951.json",
+      "cve": "CVE-2026-111951",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-111952: curl: OpenSSL provider use-after-free again",
+      "date": "2026-12-09",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: OpenSSL provider use-after-free again",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111952.json",
+      "cve": "CVE-2026-111952",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-111953: curl: GnuTLS SecTrust OCSP staple bypass",
+      "date": "2026-12-09",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: GnuTLS SecTrust OCSP staple bypass",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111953.json",
+      "cve": "CVE-2026-111953",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-111954: curl: upload reader failed redirect UAF",
+      "date": "2026-12-09",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: upload reader failed redirect UAF",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-111954.json",
+      "cve": "CVE-2026-111954",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-115528: curl: wolfSSL TLS connect without cert",
+      "date": "2026-12-09",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: wolfSSL TLS connect without cert",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-115528.json",
+      "cve": "CVE-2026-115528",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-115529: curl: Schannel TLS auto client session resumption",
+      "date": "2026-12-09",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: Schannel TLS auto client session resumption",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-115529.json",
+      "cve": "CVE-2026-115529",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-124332: curl: Schannel user-specified TLS 1.3 is ignored in old Windows",
+      "date": "2026-12-09",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: Schannel user-specified TLS 1.3 is ignored in old Windows",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-124332.json",
+      "cve": "CVE-2026-124332",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-124333: curl: pinning bypass with TLS early data",
+      "date": "2026-12-09",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: pinning bypass with TLS early data",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-124333.json",
+      "cve": "CVE-2026-124333",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-124334: curl: SCP upload failure ignored",
+      "date": "2026-12-09",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: SCP upload failure ignored",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-124334.json",
+      "cve": "CVE-2026-124334",
+      "cvss": 3.7
+    },
+    {
+      "title": "CVE-2026-124335: curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin - #683",
+      "date": "2026-12-09",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin - #683",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-124335.json",
+      "cve": "CVE-2026-124335",
+      "cvss": 3.7
+    },
+    {
+      "title": "CVE-2026-125700: curl: borrowed header list duphandle UAF",
+      "date": "2026-12-09",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: borrowed header list duphandle UAF",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-125700.json",
+      "cve": "CVE-2026-125700",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-125701: curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin",
+      "date": "2026-12-09",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-125701.json",
+      "cve": "CVE-2026-125701",
+      "cvss": 5.9
+    },
+    {
       "title": "django-cms privilege escalation via global page permissions",
       "date": "2026-12-09",
       "severity": "MEDIUM",
@@ -9723,6 +11567,1139 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-15T09:53:43.891Z",
+      "logs": [
+        "[SUCCESS] apple - 5 patches (5 new)",
+        "[SUCCESS] aws - 6 patches (2 new)",
+        "[INFO] chrome - 2 patches, no changes",
+        "[SUCCESS] cisco - 5 patches (1 new)",
+        "[SUCCESS] cloudflare - 3 patches (1 new)",
+        "[SUCCESS] crowdstrike - 2 patches (1 new)",
+        "[SUCCESS] debian - 20 patches (2 new)",
+        "[SUCCESS] edge - 2 patches (1 new)",
+        "[SUCCESS] fortinet - 18 patches (1 new)",
+        "[INFO] gcp - 2 patches, no changes",
+        "[SUCCESS] github - 130 patches (9 new)",
+        "[INFO] gitlab - 1 patches, no changes",
+        "[SUCCESS] microsoft - 350 patches (50 new)",
+        "[INFO] nodejs - 1 patches, no changes",
+        "[INFO] paloalto - 19 patches, no changes",
+        "[SUCCESS] postgresql - 6 patches (2 new)",
+        "[SUCCESS] redhat - 507 patches (95 new)",
+        "[INFO] signal - 8 patches, no changes",
+        "[INFO] slack - 1 patches, no changes",
+        "[SUCCESS] ubuntu - 37 patches (10 new)"
+      ],
+      "newPatchCount": 180,
+      "totalPatches": 1125,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 20,
+      "vendors": [
+        "microsoft",
+        "apple",
+        "aws",
+        "cisco",
+        "cloudflare",
+        "crowdstrike",
+        "debian",
+        "edge",
+        "fortinet",
+        "github",
+        "paloalto",
+        "postgresql",
+        "redhat",
+        "ubuntu",
+        "gcp",
+        "signal",
+        "chrome",
+        "gitlab",
+        "nodejs",
+        "slack"
+      ],
+      "newPatches": [
+        {
+          "vendor": "apple",
+          "title": "macOS 27.3",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "apple",
+          "title": "macOS 26.7.4",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "apple",
+          "title": "macOS 15.8.4",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "apple",
+          "title": "iOS and iPadOS 27.3",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "apple",
+          "title": "iOS and iPadOS 26.7.4",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "aws",
+          "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
+          "date": "2026-12-14",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "aws",
+          "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
+          "date": "2026-12-14",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "cisco",
+          "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+          "date": "2026-12-14",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "cloudflare",
+          "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+          "date": "2026-12-14",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "crowdstrike",
+          "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "debian",
+          "title": "DSA-6713-1 gst-plugins-bad1.0 - security update",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "debian",
+          "title": "DSA-6712-1 network-manager-sstp - security update",
+          "date": "2026-12-14",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "edge",
+          "title": "Microsoft Edge Security Update - December 14, 2026",
+          "date": "2026-12-14",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "fortinet",
+          "title": "SSHole password authentication bypass (CVE-2026-123158)",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "github",
+          "title": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+          "date": "2026-12-14",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "parse-nested-form-data vulnerable to denial of service via large array indices",
+          "date": "2026-12-14",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Convex Auth v1: Account takeover with phone sign-in",
+          "date": "2026-12-14",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "github",
+          "title": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+          "date": "2026-12-14",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "github",
+          "title": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+          "date": "2026-12-14",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Convex CLI improperly validates local deployment backend versions",
+          "date": "2026-12-14",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+          "date": "2026-12-14",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-101291: Qemu-kvm: websocket server input can grow rawinput without bound, enabling remote dos under backpressure",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-103657: Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-103945: Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-10728: Incorrect Validation of X.509 Certificates in Mbed TLS",
+          "date": "2026-12-15",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-110538: Samba: samba ad low-privilege authenticated ldap access allows modification to internal ldb special dns, which permits a domain takeover",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-110783: SIPGO: Unauthenticated remote DoS: ackSend dereferences a nil Call-ID header on an ACK for a completed INVITE transaction",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-111361: Container-libs: digest and signature validation bypass",
+          "date": "2026-12-15",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-113747: Grub2: use-after-free write in grub2 ipv4 fragment reassembly due to dangling predecessor pointer after free_old_fragments()",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-115423: Freeipa: ipa: freeipa: unrestricted secret-attribute search grant permits authenticated value reconstruction",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-115488: TLS 1.2 renegotiation can disclose memory during output buffer resize",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-115489: Non-null-terminated output from `mbedtls_x509_dn_gets()`",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-115490: TLS client completes a TLS 1.3 handshake without secret keying material",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-115491: TLS 1.3 session ticket rejection resource leak",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-115492: AES timing side channel through flash reads to ROM table",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-115493: Spectre-PHT bypass of hardware AES and GCM",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-115520: Github.com/containers/crun: crun: container image can bypass the read-only rootfs remount via a volume over /proc/1",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-115838: Sequoia-openpgp: sequoia-openpgp: ed25519 identity and other low-order public keys are accepted for signature verification",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-115868: Potential cross-site scripting vulnerability in truncatechars_html",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-115872: Grub2: grub2: heap out-of-bounds in luks1 af split-key decrypt when keysize*stripes is not sector-aligned",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-116375: TLS 1.3 HRR can bypass SNI-based client authentication",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-116462: Strict name matching in certificate revocation",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-116963: SFTP Root Confinement Bypass via Symlinked Path Components",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118469: 389-ds-base: 389-ds-base: vlv byindex request with negative beforecount triggers integer underflow and oversized memory allocation",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118472: 389-ds-base: 389-ds-base: vlv byvalue request with incompatible sort ordering rule triggers null pointer dereference",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118474: 389-ds-base: 389-ds-base: simple paged results control estimate discloses access-controlled and out-of-scope entry counts",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119101: Runc: github.com/opencontainers/runc: runc: criu external mount key delimiter injection via symlink allows host path bind-mount on restore",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119150: Uncontrolled Recursion in Elasticsearch Leading to Denial of Service",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119327: uv: Removal of emSign root certificate",
+          "date": "2026-12-15",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119584: 389-ds-base: 389-ds-base: memory leaks in get_substring_filter() substring-filter parsing lead to unauthenticated remote denial of service",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119614: Criu: criu: external mount key delimiter injection allows host path bind-mount on restore",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119642: Information leakage in admin changelist via \"pk\" alias for OneToOneField",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-120378: Samba: a domain controller can crash winbindd with an invalid domain index in a group member lookup",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-120666: AES-SIV Silently Ignores Additional Authenticated Data Supplied After Plaintext",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-120667: Heap Buffer Overflow When Re-Encoding Cached ASN.1 Items Above INT_MAX",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-120972: Samba: smb reauthentication can change the user of an existing session",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-120973: Security Issue CVE-2026-120973: NULL pointer dereference vulnerability in QNdefRecord of Qt NFC impacts Qt Framework",
+          "date": "2026-12-15",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-121476: Openpgp-cert-d: following symbolic links when updating certificates enables arbitrary file modification",
+          "date": "2026-12-15",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-121477: Openpgp-cert-d: following symbolic links when reading certificates enables information disclosure",
+          "date": "2026-12-15",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-121847: 389-ds-base: 389-ds-base: replication session grants unauthorized cn=config access",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-121991: Apache HTTP Server: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122155: cloud-init: Administrator password disclosure in instance data on OpenStack config drive instances",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-123873: Node.js is vulnerable to a Permission Model bypass via v8.setHeapSnapshotNearHeapLimit() writing heap snapshots outside --allow-fs-write",
+          "date": "2026-12-15",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-124275: kube-apiserver remote code execution via data race",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-124827: Server-side file-write via RasterField assignment",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-125130: OFFIS DCMTK (DICOM Toolkit) Missing Authorization",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-125415: x86-64 JIT: variable-size binary skip with a huge size moves the match position backwards",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-125673: Potential cache poisoning via dot segments in request paths",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-12603: DoS vulnerability in JAXB-RI - unbounded recursion",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-126500: OFFIS DCMTK (DICOM Toolkit) Partial String Comparison",
+          "date": "2026-12-15",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-126533: crafted owner references can disclose the garbage collector's service account token",
+          "date": "2026-12-15",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "postgresql",
+          "title": "Announcing pgEdge ColdFront 1.0: Keep Postgres Data Writable and Searchable in Open Iceberg Format",
+          "date": "2026-12-14",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "postgresql",
+          "title": "Billing Watchdog 2.4.3 released for PostgreSQL billing migration and Row-Level Security auditing",
+          "date": "2026-12-14",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-145352: grafana: grafana: package script follows symlinks when setting database file permissions",
+          "date": "2026-12-14",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2021-48029: libcddb: libcddb: Arbitrary code execution via stack-based buffer overflow in cddb_write_data()",
+          "date": "2026-12-14",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-125944: valkey: Valkey: Credential disclosure via spoofed Sentinel configuration messages",
+          "date": "2026-12-14",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-151512: axios: axios: Response size limit bypass via crafted data URLs",
+          "date": "2026-12-14",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-151514: axios: axios: Information disclosure via prototype pollution gadget in request routing",
+          "date": "2026-12-14",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-151515: axios: Axios: Denial of service via large numeric array indices in FormData JSON conversion",
+          "date": "2026-12-14",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-142094: openvpn: OpenVPN: Denial of Service via crafted UDP packet with improper source address",
+          "date": "2026-12-14",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-151407: observatorium-api: observatorium-api: LokiStack gateway authorization bypass",
+          "date": "2026-12-14",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-101124: stackrox: stackrox: any secured cluster sensor certificate can delete or modify other clusters in Central",
+          "date": "2026-12-14",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150395: 389-ds-base: Out-of-bounds read in slapi_sdn_issuffix() via NUL in normalised DN",
+          "date": "2026-12-14",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-151442: keycloak-services: keycloak-services: Approving or denying a device code makes its actionTokens entry never expire",
+          "date": "2026-12-14",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150727: ssldump: ssldump: sensitive credential disclosure via command-line process arguments",
+          "date": "2026-12-12",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150672: github.com/lxc/incus: incus: Incus: Denial of Service via missing authorization check",
+          "date": "2026-12-12",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150681: github.com/lxc/incus: incus: Incus: Arbitrary code execution via profile renaming race condition",
+          "date": "2026-12-12",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150682: github.com/lxc/incus/v7: incus: Incus: Privilege escalation via TLS certificate renewal race condition",
+          "date": "2026-12-12",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150683: incus: Incus: Privilege escalation via spoofed cluster forwarding headers",
+          "date": "2026-12-12",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150684: incus: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Privilege escalation via certificate authority trust restri",
+          "date": "2026-12-12",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150685: github.com/lxc/incus: incus: Incus: Unauthorized access via improper certificate revocation handling",
+          "date": "2026-12-12",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-148716: glibc: glibc: Denial of Service via malformed DNS response handling",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150313: github.com/lxc/incus: Incus: Information disclosure via guest API process ID reuse",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150314: github.com/lxc/incus: Incus: Privilege escalation via environment variable injection in container start helper",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150315: incus: github.com/lxc/incus/v6: Incus: Arbitrary code execution via configuration injection",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150316: incus: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Information disclosure via argument injection in virtual ma",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150317: incus: Incus: Information disclosure via improper authorization on storage bucket endpoints",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150318: incus: github.com/lxc/incus: Incus: Network traffic interception via MAC address spoofing",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150321: github.com/lxc/incus: incus: Incus: Data destruction via path traversal in snapshot backup import",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150322: github.com/lxc/incus: incus: Incus: Unauthorized file overwrite and deletion via path traversal in backup import",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150323: github.com/lxc/incus/v3: incus: Incus: Unauthorized access to virtual machine storage volumes via unauthenticated loopba",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150324: incus: github.com/lxc/incus: Incus: Unauthorized server control via command-line token exposure",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150325: incus: github.com/lxc/incus: Incus: Arbitrary file write via case-insensitive file system symlink tracking",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150326: github.com/lxc/incus: Incus: Denial of Service via uncontrolled resource consumption",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150327: incus: github.com/lxc/incus: Incus: Denial of Service via unbounded instance data handling",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150328: incus: github.com/lxc/incus: github.com/lxc/incus/v6: Incus: Denial of Service via untrusted API input",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150329: github.com/lxc/incus: incus: Incus: Denial of Service via resource limit accounting bypass",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150331: incus: github.com/lxc/incus: Incus: Privilege escalation via sensitive credential exposure",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150332: incus: github.com/lxc/incus/v7: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Unauthorized cross-project image a",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150333: github.com/lxc/incus/v7: github.com/lxc/incus/v6: github.com/lxc/incus: incus: Incus: Privilege escalation via authoriza",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150334: incus: github.com/lxc/incus: incus: Authorization bypass via improper project restriction checks in API endpoints",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150335: github.com/lxc/incus: incus: Incus: Security restriction bypass via project management operations",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150336: github.com/lxc/incus: github.com/lxc/incus/v6: Incus: Arbitrary code execution via unsafe file loading",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150337: github.com/lxc/incus: github.com/lxc/incus/v6: incus: Incus: Privilege escalation via improper validation of user-contro",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150338: incus: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Privilege escalation to host root via container configurati",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150339: incus: github.com/lxc/incus: Incus: Privilege escalation via improper device path validation and user mapping controls",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150340: incus: github.com/lxc/incus: incus: Arbitrary host file read and write via path traversal",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150341: incus: github.com/lxc/incus: Incus: Authentication bypass via unvalidated OIDC tokens",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150342: github.com/lxc/incus: incus: Incus: Privilege escalation via improper TLS certificate trust handling",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150343: github.com/lxc/incus: Incus: Network traffic interception via insufficient bridged NIC route validation",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150344: github.com/lxc/incus/v6: github.com/lxc/incus: Incus: Container isolation bypass via TPM device number miscalculation",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150345: github.com/lxc/incus: incus: incus: Denial of Service via unbounded memory allocation in migration protocol",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150347: github.com/lxc/incus: incus: Incus: Security restriction bypass via QEMU configuration injection",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150348: github.com/lxc/incus: incus: Incus: Denial of service via memory exhaustion in S3 server",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150349: incus: github.com/lxc/incus: github.com/lxc/incus/v7: Incus: Information disclosure via Server-Side Request Forgery",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150350: github.com/lxc/incus/v6: github.com/lxc/incus: incus: Incus: Authorization bypass via instance backup import",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150351: github.com/lxc/incus: incus: Incus: Information disclosure via exposed live migration connection secrets",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150352: github.com/lxc/incus: Incus: Denial of service via unbounded upload request bodies",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150353: incus: github.com/lxc/incus: github.com/lxc/incus/v6: Incus: Unauthorized modification of trust store descriptions via m",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150354: github.com/lxc/incus: github.com/lxc/incus/v6: github.com/lxc/incus/v7: Incus: Information disclosure via authorization ",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150135: sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150136: libnetconf2: libnetconf2: Denial of service via uninitialized pointer handling during session setup",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-150137: libnetconf2: libnetconf2: Denial of Service via improper handling of hello messages",
+          "date": "2026-12-11",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-151693: kiali-operator: Kiali Operator: potential cross-namespace privilege escalation through OLM-delegated Kiali CRs and tenan",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-151461: keycloak-services: keycloak-services: Forced logout of arbitrary users via an unsigned SAML request carrying a signed as",
+          "date": "2026-12-11",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-145195: gstreamer1: gstreamer: NULL pointer dereference when parsing RTSP authentication challenges without parameters",
+          "date": "2026-12-11",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-86057: btrfs-backup-ng: btrfs-backup-ng: Information disclosure via unencrypted backup creation",
+          "date": "2026-12-10",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-145795: pgadmin4: pgAdmin 4: Arbitrary code execution via character encoding manipulation in Import/Export Data tool",
+          "date": "2026-12-10",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-145791: pgadmin4: pgAdmin: Arbitrary code execution via malicious database backup file restoration",
+          "date": "2026-12-10",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-145787: pgadmin4: pgadmin4: Information disclosure via improper storage directory validation",
+          "date": "2026-12-10",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-145786: pgadmin4: pgAdmin: Information disclosure via improper directory ownership validation during user storage migration",
+          "date": "2026-12-10",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-145782: pgadmin4: pgAdmin: Arbitrary code execution via path traversal in user storage path",
+          "date": "2026-12-10",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-149681: transmission: Transmission: Denial of Service via out-of-bounds read in block handling",
+          "date": "2026-12-10",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-149691: radare2: radare2: Unauthorized file access and modification via improper symbolic link resolution",
+          "date": "2026-12-10",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111182: orjson: orjson: Access control bypass via JSON key cache poisoning",
+          "date": "2026-12-10",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111186: orjson: orjson: Arbitrary code execution via heap buffer overflow during container serialization",
+          "date": "2026-12-10",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-151658: rsyslog: rsyslog: Denial of Service via wildcard symlink handling in imfile module",
+          "date": "2026-12-10",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-151681: ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggr",
+          "date": "2026-12-09",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-151682: ansible-automation-platform/automation-orchestrator-rhel9-operator: potential privilege escalation due to OLMv0 RBAC rol",
+          "date": "2026-12-09",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111480: curl: curl_easy_pause UAF from within callback - #653",
+          "date": "2026-12-09",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111481: curl: server-set cookie still aborts cookie jar load - #654",
+          "date": "2026-12-09",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111482: curl: libssh2 known hosts prefix match",
+          "date": "2026-12-09",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111483: curl: GnuTLS accepts non-successful OCSP staples",
+          "date": "2026-12-09",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111484: curl: OpenSSL with SecTrust accepts bad OCSP staples",
+          "date": "2026-12-09",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111878: curl: OpenSSL provider UAF on TLS shutdown",
+          "date": "2026-12-09",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111950: curl: TLS session cache diff scheme reuse",
+          "date": "2026-12-09",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111951: curl: curl -OJ truncate without filename",
+          "date": "2026-12-09",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111952: curl: OpenSSL provider use-after-free again",
+          "date": "2026-12-09",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111953: curl: GnuTLS SecTrust OCSP staple bypass",
+          "date": "2026-12-09",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-111954: curl: upload reader failed redirect UAF",
+          "date": "2026-12-09",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-115528: curl: wolfSSL TLS connect without cert",
+          "date": "2026-12-09",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-115529: curl: Schannel TLS auto client session resumption",
+          "date": "2026-12-09",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-124332: curl: Schannel user-specified TLS 1.3 is ignored in old Windows",
+          "date": "2026-12-09",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-124333: curl: pinning bypass with TLS early data",
+          "date": "2026-12-09",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-124334: curl: SCP upload failure ignored",
+          "date": "2026-12-09",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-124335: curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin - #683",
+          "date": "2026-12-09",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-125700: curl: borrowed header list duphandle UAF",
+          "date": "2026-12-09",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-125701: curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin",
+          "date": "2026-12-09",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9800-1: uutils coreutils vulnerabilities",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9799-1: OpenCV vulnerabilities",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9792-1: Pango vulnerabilities",
+          "date": "2026-12-14",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9798-1: WavPack vulnerabilities",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9796-1: nginx vulnerabilities",
+          "date": "2026-12-14",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9797-1: Puppet vulnerabilities",
+          "date": "2026-12-14",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9794-1: GNU binutils vulnerability",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9795-1: Mbed TLS vulnerabilities",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9793-1: GCC vulnerability",
+          "date": "2026-12-14",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9791-1: Samba vulnerability",
+          "date": "2026-12-14",
+          "severity": "UNKNOWN"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-15T04:40:55.084Z",
       "logs": [
@@ -40254,357 +43231,6 @@
         "postgresql"
       ],
       "newPatches": []
-    },
-    {
-      "timestamp": "2026-11-29T20:15:12.516Z",
-      "logs": [
-        "[INFO] aws - 8 patches, no changes",
-        "[INFO] chrome - 4 patches, no changes",
-        "[INFO] cisco - 12 patches, no changes",
-        "[SUCCESS] debian - 17 patches (2 new)",
-        "[INFO] edge - 2 patches, no changes",
-        "[INFO] github - 25 patches, no changes",
-        "[INFO] gitlab - 1 patches, no changes",
-        "[INFO] jetbrains - 2 patches, no changes",
-        "[SUCCESS] microsoft - 400 patches (50 new)",
-        "[INFO] paloalto - 3 patches, no changes",
-        "[INFO] postgresql - 1 patches, no changes",
-        "[INFO] redhat - 209 patches, no changes",
-        "[INFO] ubuntu - 35 patches, no changes"
-      ],
-      "newPatchCount": 52,
-      "totalPatches": 719,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 13,
-      "vendors": [
-        "debian",
-        "microsoft",
-        "cisco",
-        "jetbrains",
-        "redhat",
-        "ubuntu",
-        "aws",
-        "edge",
-        "github",
-        "gitlab",
-        "chrome",
-        "paloalto",
-        "postgresql"
-      ],
-      "newPatches": [
-        {
-          "vendor": "debian",
-          "title": "DSA-6669-1 rails - security update",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "debian",
-          "title": "DSA-6668-1 symfony - security update",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2024-38445: CVE-2024-38445",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2024-58407: Microsoft jxrlib through 1.1 Global Buffer Over-read via DecodeSignificantRun",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2024-58408: Microsoft jxrlib through 1.1 Global Buffer Over-Read via initLookupTables",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-65586: CVE-2025-65586",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71450: inih before r63 Stack Buffer Under-Read in ini_parse_stream Discard Loop",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-100080: xen-netback: Fix UAF when reading statistics data",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-100081: xen-netback: defer xenvif_mcast_addr_list_free()",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-100082: xen-blkback: Avoid UAF when reading I/O statistics",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-100290: Double free after allocation failure in regcomp and regexec",
-          "date": "2026-11-29",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-103022: Urwid: handle_short_request() crashes on non-ASCII POST body (UnicodeEncodeError DoS)",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-103645: Integer overflow vulnerability in QTextCodec fromUnicode() and toUnicode() impacts Qt",
-          "date": "2026-11-29",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-104357: Libtirpc: libtirpc: sunrpc udp datagram-boundary violation (stale buffer bytes decoded as current request)",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-105437: Heap-based Buffer Overflow in Git",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-105802: Git LFS may execute arbitrary commands via crafted Git configurations",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-105803: Git LFS may execute arbitrary commands via crafted Git LFS configurations",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-105929: Ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-106023: Apache HTTP Server: mod_md NULL pointer dereference leads to child process crash",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-107493: Use-After-Free in PEM_X509_INFO_read_bio_ex() when appending to a caller-supplied stack fails",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-107494: The QUIC stack queues a RETIRE_CONNECTION_ID frame also for retransmitted NEW_CONNECTION_ID frames. This allows a remote malicious QUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames.",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-107496: Infinite Loop in CMS_encrypt() With an EC Group Order of 1",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-107784: tarfile extraction filters accept drive-relative paths on Windows",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-108147: Potential memory exhaustion in MultiPartParser via base64-encoded file upload",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-108472: Xfsprogs: xfsprogs: local privilege escalation via command injection in xfs_admin",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109091: X.Org Server EDID DS_RANGES Out-Of-Bounds Write",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109092: X.Org Server XvShmPutImage Shared-Memory Bounds Overflow",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109093: X.Org Server XTestFakeInput Valuator Stack Out-Of-Bounds Write",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109094: X.Org Server XRes QueryResourceBytes Swap Path Size Overflow",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109095: X.Org Server glamor Xv Image Size Integer Overflow",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109096: X.Org Server XvPutImage Negative Image Size Length Bypass",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109518: APT RCE via hard link reuse",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109903: X.Org Server XvQueryImageAttributes Negative Size Reply",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109904: X.Org Server XRes QueryClientIds Request Size Overflow",
-          "date": "2026-11-29",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109908: X.Org libfontenc File Parsing Validation Failure",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109909: libXfont2 PCF Font Parsing Negative Skip Out-Of-Bounds Read",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-109920: libXfont2 FreeType backend uninitialised strike_index out-of-bounds read",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-110339: x509 NULL pointer dereference on empty PKCS#7 payload",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111211: Potential log injection via unescaped geometry form values",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111253: Dnf5daemon-server: dnf5: dnf5daemon-server: missing session-owner check allows foreign d-bus callers to replace another client's resolved transaction",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111362: Server-side request forgery via crs member of GeoJSON geometries",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111760: Git: Recursive clones are susceptible to Remote Code Execution",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112314: Krb5: mit krb5 gss-rpc client memory leak on xid mismatch retries",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112315: Krb5: mit krb5 kadmind unauthenticated memory leak dos in rpcsec_gss buffer decode failure",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112316: Krb5: mit krb5 kadmind authenticated memory leak dos in xdr_krb5_tl_data() decode failure",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112317: Krb5: mit krb5 kdc unauthenticated memory leak dos in kdb keytab key decryption error path",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112318: Krb5: mit krb5 kadmind authenticated dos exploiting dereference of null policy name pointers",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112319: Krb5: mit krb5 kadmind authenticated memory exhaustion dos via unbounded rpc xdr allocation",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112320: Krb5: mit krb5 kadmind unauthenticated memory leak dos via gss-rpc auth flavor switching",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112321: Krb5: mit krb5 kadmind unauthenticated memory leak dos via auth_gssapi_init error paths",
-          "date": "2026-11-29",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112322: Krb5: mit krb5 kadmind unauthenticated cpu dos via auth_gssapi client states cleanup",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-112323: Krb5: mit krb5 kadmind unauthenticated memory exhaustion via failed auth_gssapi_init requests",
-          "date": "2026-11-29",
-          "severity": "MEDIUM"
-        }
-      ]
     }
   ]
 }
