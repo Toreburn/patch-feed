@@ -1,16 +1,71 @@
 {
   "vendor": "github",
-  "lastUpdated": "2026-12-16T16:55:38.631Z",
+  "lastUpdated": "2026-12-16T23:53:33.231Z",
   "health": {
-    "lastFetchAttempt": "2026-12-16T16:55:38.631Z",
+    "lastFetchAttempt": "2026-12-16T23:53:33.231Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 50,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-12-16T16:55:38.631Z",
+    "lastFetchNewPatches": 5,
+    "lastSuccessWithData": "2026-12-16T23:53:33.231Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+      "date": "2026-12-16",
+      "severity": "CRITICAL",
+      "vendor": "github",
+      "component": "monailabel",
+      "description": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+      "link": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+      "cve": "CVE-2026-133968",
+      "cvss": null
+    },
+    {
+      "title": "vllm: Oversized images can exhaust server memory and disrupt service",
+      "date": "2026-12-16",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "vllm",
+      "description": "vllm: Oversized images can exhaust server memory and disrupt service",
+      "link": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+      "cve": "CVE-2026-59719",
+      "cvss": null
+    },
+    {
+      "title": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+      "date": "2026-12-16",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "vllm",
+      "description": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+      "link": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+      "cve": "CVE-2026-59718",
+      "cvss": 6.5
+    },
+    {
+      "title": "http4s: Unbounded WebSocket message buffering enables denial of service",
+      "date": "2026-12-16",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "org.http4s:http4s-ember-core_2.12, org.http4s:http4s-ember-core_2.13, org.http4s:http4s-ember-core_3",
+      "description": "http4s: Unbounded WebSocket message buffering enables denial of service",
+      "link": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
+      "cve": "CVE-2026-69209",
+      "cvss": 7.5
+    },
+    {
+      "title": "Vite: Network-exposed development server permits remote code execution",
+      "date": "2026-12-16",
+      "severity": "CRITICAL",
+      "vendor": "github",
+      "component": "vite, vite, vite",
+      "description": "Vite: Network-exposed development server permits remote code execution",
+      "link": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+      "cve": "CVE-2026-140097",
+      "cvss": null
+    },
     {
       "title": "go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
       "date": "2026-12-15",
