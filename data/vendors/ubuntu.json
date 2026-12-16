@@ -1,16 +1,106 @@
 {
   "vendor": "ubuntu",
-  "lastUpdated": "2026-12-15T09:52:44.164Z",
+  "lastUpdated": "2026-12-16T05:46:49.097Z",
   "health": {
-    "lastFetchAttempt": "2026-12-15T09:52:44.164Z",
+    "lastFetchAttempt": "2026-12-16T05:46:49.097Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 10,
     "lastFetchNewPatches": 10,
-    "lastSuccessWithData": "2026-12-15T09:52:44.164Z",
+    "lastSuccessWithData": "2026-12-16T05:46:49.097Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "USN-9812-1: GDCM vulnerabilities",
+      "date": "2026-12-16",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "GDCM vulnerabilities",
+      "description": "Emmanuel Tacheau discovered that GDCM did not correctly handle parsing\ncertain DICOM files. If a user or automated system were tricked into\nopening a specially crafted file, an attacker could possibly...",
+      "link": "https://ubuntu.com/security/notices/USN-9812-1"
+    },
+    {
+      "title": "USN-9811-1: Wget vulnerabilities",
+      "date": "2026-12-16",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Wget vulnerabilities",
+      "description": "It was discovered that Wget did not remove credential headers, such as\nthe Authorization header, when following a redirect to a different\norigin. A remote attacker could possibly use this issue to obt...",
+      "link": "https://ubuntu.com/security/notices/USN-9811-1"
+    },
+    {
+      "title": "USN-8685-2: bzip2 vulnerability",
+      "date": "2026-12-15",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "bzip2",
+      "description": "USN-8685-1 fixed a vulnerability in bzip2. This update provides the\ncorresponding fix for Ubuntu 26.10.\n\nOriginal advisory details:\n\n It was discovered that bzip2 did not properly manage memory under ...",
+      "link": "https://ubuntu.com/security/notices/USN-8685-2"
+    },
+    {
+      "title": "USN-9810-1: GNU patch vulnerability",
+      "date": "2026-12-15",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "GNU patch",
+      "description": "It was discovered that GNU patch did not properly check file names when\nreverse-applying a patch that deletes a file. If a user or automated\nsystem were tricked into applying a specially crafted patch...",
+      "link": "https://ubuntu.com/security/notices/USN-9810-1"
+    },
+    {
+      "title": "USN-9709-2: Varnish regression",
+      "date": "2026-12-15",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Varnish regression",
+      "description": "USN-9709-1 fixed vulnerabilities in Varnish. Unfortunately, on Ubuntu\n24.04 LTS the update shipped the Varnish systemd service file in both\n/lib/systemd/system and /usr/lib/systemd/system, which cause...",
+      "link": "https://ubuntu.com/security/notices/USN-9709-2"
+    },
+    {
+      "title": "USN-9809-1: Certbot update",
+      "date": "2026-12-15",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Certbot",
+      "description": "The Certbot tool generated P-256 keys by default. As P-256 keys are no\nlonger recommended and will be distrusted in the near future, this update\nchanges the default to P-384....",
+      "link": "https://ubuntu.com/security/notices/USN-9809-1"
+    },
+    {
+      "title": "USN-9808-1: LibBPF vulnerability",
+      "date": "2026-12-15",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "LibBPF",
+      "description": "It was discovered that LibBPF incorrectly handled certain malformed BPF\nobject files. An attacker could possibly use this issue to cause LibBPF to\ncrash, resulting in a denial of service, or possibly ...",
+      "link": "https://ubuntu.com/security/notices/USN-9808-1"
+    },
+    {
+      "title": "USN-9807-1: xdg-dbus-proxy vulnerabilities",
+      "date": "2026-12-15",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "xdg-dbus-proxy vulnerabilities",
+      "description": "It was discovered that xdg-dbus-proxy incorrectly filtered D-Bus broadcast\nmessages, bypassing configured path, interface, and member restrictions. A\nlocal attacker could possibly use this issue to in...",
+      "link": "https://ubuntu.com/security/notices/USN-9807-1"
+    },
+    {
+      "title": "USN-9806-1: Perl vulnerabilities",
+      "date": "2026-12-15",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Perl vulnerabilities",
+      "description": "It was discovered that Perl did not correctly handle malformed dates in ZIP\narchives. If a user or automated system were tricked into processing a\nspecially crafted ZIP file, an attacker could possibl...",
+      "link": "https://ubuntu.com/security/notices/USN-9806-1"
+    },
+    {
+      "title": "USN-9805-1: UnRAR vulnerabilities",
+      "date": "2026-12-15",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "UnRAR vulnerabilities",
+      "description": "It was discovered that UnRAR incorrectly handled symbolic links when\nextracting archives. If a user or automated system were tricked into\nextracting a specially crafted RAR archive, an attacker could ...",
+      "link": "https://ubuntu.com/security/notices/USN-9805-1"
+    },
     {
       "title": "USN-9800-1: uutils coreutils vulnerabilities",
       "date": "2026-12-14",
