@@ -1,16 +1,31 @@
 {
   "vendor": "signal",
-  "lastUpdated": "2026-12-16T05:46:39.143Z",
+  "lastUpdated": "2026-12-16T16:56:25.809Z",
   "health": {
-    "lastFetchAttempt": "2026-12-16T05:46:39.143Z",
-    "lastFetchResult": "empty",
-    "lastFetchParsedItems": 0,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-12-15T09:52:31.967Z",
-    "consecutiveEmptyFetches": 1,
+    "lastFetchAttempt": "2026-12-16T16:56:25.808Z",
+    "lastFetchResult": "ok",
+    "lastFetchParsedItems": 4,
+    "lastFetchNewPatches": 1,
+    "lastSuccessWithData": "2026-12-16T16:56:25.808Z",
+    "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "vendor": "signal",
+      "component": "Signal",
+      "description": "### Summary\n\n`hpax`, the Elixir HPACK (HTTP/2 header compression) decoder used by the Mint/Bandit ecosystem, decodes HPACK variable-length integers with no cap on the decoded value or the number of co",
+      "link": "https://github.com/advisories/GHSA-jj2p-32j7-whj2",
+      "cves": [
+        "CVE-2026-58226"
+      ],
+      "platform": [
+        "All Platforms"
+      ]
+    },
     {
       "title": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
       "date": "2026-12-11",
