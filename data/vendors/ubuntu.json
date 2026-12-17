@@ -1,16 +1,61 @@
 {
   "vendor": "ubuntu",
-  "lastUpdated": "2026-12-16T23:54:32.019Z",
+  "lastUpdated": "2026-12-17T05:21:51.774Z",
   "health": {
-    "lastFetchAttempt": "2026-12-16T23:54:32.019Z",
+    "lastFetchAttempt": "2026-12-17T05:21:51.774Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 10,
-    "lastFetchNewPatches": 2,
-    "lastSuccessWithData": "2026-12-16T23:54:32.019Z",
+    "lastFetchNewPatches": 10,
+    "lastSuccessWithData": "2026-12-17T05:21:51.774Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "USN-9877-1: kdcproxy vulnerabilities",
+      "date": "2026-12-17",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "kdcproxy vulnerabilities",
+      "description": "It was discovered that kdcproxy looked up DNS SRV records to find the KDC\nservers of any requested realm, including realms that were not declared\nin its configuration. A remote attacker could possibly...",
+      "link": "https://ubuntu.com/security/notices/USN-9877-1"
+    },
+    {
+      "title": "USN-9876-1: Keystone Middleware vulnerabilities",
+      "date": "2026-12-17",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Keystone Middleware vulnerabilities",
+      "description": "Nassim Abbaoui discovered that Keystone Middleware did not check that a\nservice token supplied in the X-Service-Token header was valid before\nskipping application credential access rules and token bin...",
+      "link": "https://ubuntu.com/security/notices/USN-9876-1"
+    },
+    {
+      "title": "USN-9875-1: GNU Chess vulnerabilities",
+      "date": "2026-12-17",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "GNU Chess vulnerabilities",
+      "description": "It was discovered that GNU Chess did not properly check the length of\nmoves it received as input. An attacker could possibly use this issue to\ncause GNU Chess to crash, resulting in a denial of servic...",
+      "link": "https://ubuntu.com/security/notices/USN-9875-1"
+    },
+    {
+      "title": "USN-9874-1: Murano Client vulnerability",
+      "date": "2026-12-17",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Murano Client",
+      "description": "Kirill Zaitsev discovered that Murano Client used an unsafe YAML loader\nwhen parsing application packages and UI definitions. An attacker could\npossibly use this issue to execute arbitrary code....",
+      "link": "https://ubuntu.com/security/notices/USN-9874-1"
+    },
+    {
+      "title": "USN-9873-1: pylxd vulnerability",
+      "date": "2026-12-17",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "pylxd",
+      "description": "It was discovered that pylxd did not verify server certificates when\nusing websocket connections to run commands and receive events. A remote\nattacker could possibly use this issue to perform a machin...",
+      "link": "https://ubuntu.com/security/notices/USN-9873-1"
+    },
     {
       "title": "USN-9812-1: GDCM vulnerabilities",
       "date": "2026-12-16",
@@ -136,6 +181,51 @@
       "component": "Neat VNC vulnerabilities",
       "description": "It was discovered that Neat VNC did not properly validate the security\ntype selected by a client. A remote attacker could possibly use this\nissue to bypass authentication. This issue only affected Ubu...",
       "link": "https://ubuntu.com/security/notices/USN-9853-1"
+    },
+    {
+      "title": "USN-9870-1: cookie-signature vulnerability",
+      "date": "2026-12-16",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "cookie-signature",
+      "description": "It was discovered that cookie-signature did not compare signatures in\nconstant time when verifying signed cookies. A remote attacker could\npossibly use this issue to conduct a timing attack and forge ...",
+      "link": "https://ubuntu.com/security/notices/USN-9870-1"
+    },
+    {
+      "title": "USN-9869-1: nvi vulnerability",
+      "date": "2026-12-16",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "nvi",
+      "description": "It was discovered that nvi incorrectly handled compiling certain large\nregular expressions on 32-bit systems. An attacker could possibly use this\nissue to cause nvi to crash, resulting in a denial of ...",
+      "link": "https://ubuntu.com/security/notices/USN-9869-1"
+    },
+    {
+      "title": "USN-9865-1: game-music-emu vulnerabilities",
+      "date": "2026-12-16",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "game-music-emu vulnerabilities",
+      "description": "It was discovered that game-music-emu incorrectly handled AY files with an\noversized track table. An attacker could possibly use this issue to cause\ngame-music-emu to crash, resulting in a denial of s...",
+      "link": "https://ubuntu.com/security/notices/USN-9865-1"
+    },
+    {
+      "title": "USN-9867-1: shadow vulnerability",
+      "date": "2026-12-16",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "shadow",
+      "description": "Matko Zlatić discovered that the account management utilities in shadow\nincorrectly handled the --prefix and --root options. If a privileged\nprocess passed an attacker-controlled argument to one of th...",
+      "link": "https://ubuntu.com/security/notices/USN-9867-1"
+    },
+    {
+      "title": "USN-9872-1: kafka-python vulnerabilities",
+      "date": "2026-12-16",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "kafka-python vulnerabilities",
+      "description": "It was discovered that kafka-python did not properly validate the length of\nprotocol frames received from a broker. A malicious Kafka broker could\npossibly use this issue to cause kafka-python to cons...",
+      "link": "https://ubuntu.com/security/notices/USN-9872-1"
     },
     {
       "title": "USN-8685-2: bzip2 vulnerability",
