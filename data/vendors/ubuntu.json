@@ -1,12 +1,12 @@
 {
   "vendor": "ubuntu",
-  "lastUpdated": "2026-12-17T12:43:19.404Z",
+  "lastUpdated": "2026-12-17T21:56:37.978Z",
   "health": {
-    "lastFetchAttempt": "2026-12-17T12:43:19.404Z",
+    "lastFetchAttempt": "2026-12-17T21:56:37.978Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 10,
-    "lastFetchNewPatches": 1,
-    "lastSuccessWithData": "2026-12-17T12:43:19.404Z",
+    "lastFetchNewPatches": 3,
+    "lastSuccessWithData": "2026-12-17T21:56:37.978Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
@@ -64,6 +64,33 @@
       "component": "GStreamer",
       "description": "It was discovered that GStreamer did not limit recursion when parsing\ndeeply nested media capability strings. A remote attacker could\npossibly use this issue to cause an application to crash if it\npro...",
       "link": "https://ubuntu.com/security/notices/USN-9878-1"
+    },
+    {
+      "title": "USN-9881-1: talloc vulnerability",
+      "date": "2026-12-17",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "talloc",
+      "description": "Andrew Bartlett discovered that talloc incorrectly handled large element\ncounts in its array allocation functions, which could result in a\nsmaller buffer being allocated than requested. An attacker co...",
+      "link": "https://ubuntu.com/security/notices/USN-9881-1"
+    },
+    {
+      "title": "USN-9879-1: Qt vulnerabilities",
+      "date": "2026-12-17",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Qt vulnerabilities",
+      "description": "It was discovered that Qt inefficiently encoded text when serializing XML\ndocuments. An attacker could possibly use this issue to cause Qt to consume\nexcessive resources, leading to a denial of servic...",
+      "link": "https://ubuntu.com/security/notices/USN-9879-1"
+    },
+    {
+      "title": "USN-9880-1: Qt vulnerabilities",
+      "date": "2026-12-17",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Qt vulnerabilities",
+      "description": "It was discovered that Qt did not correctly handle certain integer\narithmetic when processing HTTP/2 headers. A remote attacker could possibly\nuse this issue to cause a denial of service. This issue o...",
+      "link": "https://ubuntu.com/security/notices/USN-9880-1"
     },
     {
       "title": "USN-9812-1: GDCM vulnerabilities",
