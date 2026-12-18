@@ -1,16 +1,43 @@
 {
   "vendor": "ubuntu",
-  "lastUpdated": "2026-12-17T21:56:37.978Z",
+  "lastUpdated": "2026-12-18T04:48:12.198Z",
   "health": {
-    "lastFetchAttempt": "2026-12-17T21:56:37.978Z",
+    "lastFetchAttempt": "2026-12-18T04:48:12.198Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 10,
-    "lastFetchNewPatches": 3,
-    "lastSuccessWithData": "2026-12-17T21:56:37.978Z",
+    "lastFetchNewPatches": 4,
+    "lastSuccessWithData": "2026-12-18T04:48:12.198Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "USN-9886-1: curl vulnerabilities",
+      "date": "2026-12-18",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "curl vulnerabilities",
+      "description": "Joshua Rogers discovered that curl could send a password from a .netrc file\nfor the wrong account when a URL specified a username without a password. A\nremote attacker could possibly use this issue to...",
+      "link": "https://ubuntu.com/security/notices/USN-9886-1"
+    },
+    {
+      "title": "USN-9885-1: Samba vulnerabilities",
+      "date": "2026-12-18",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Samba vulnerabilities",
+      "description": "Stefan Metzmacher discovered that Samba incorrectly handled SMB1 client\nconnections. A remote attacker could possibly use this issue to downgrade\nconnections to plaintext authentication. This issue on...",
+      "link": "https://ubuntu.com/security/notices/USN-9885-1"
+    },
+    {
+      "title": "USN-9884-1: Perl vulnerabilities",
+      "date": "2026-12-18",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Perl vulnerabilities",
+      "description": "It was discovered that Perl's Storable module did not validate the length\nof a class name when reading serialized data. An attacker could possibly\nuse this issue to crash an application that read spec...",
+      "link": "https://ubuntu.com/security/notices/USN-9884-1"
+    },
     {
       "title": "USN-9877-1: kdcproxy vulnerabilities",
       "date": "2026-12-17",
@@ -91,6 +118,15 @@
       "component": "Qt vulnerabilities",
       "description": "It was discovered that Qt did not correctly handle certain integer\narithmetic when processing HTTP/2 headers. A remote attacker could possibly\nuse this issue to cause a denial of service. This issue o...",
       "link": "https://ubuntu.com/security/notices/USN-9880-1"
+    },
+    {
+      "title": "USN-9882-1: ldb vulnerability",
+      "date": "2026-12-17",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "ldb",
+      "description": "It was discovered that ldb did not check whether a request had timed out\nwhile evaluating search filters, which could result in Samba not\nenforcing MaxQueryDuration in AD DC configurations. An attacke...",
+      "link": "https://ubuntu.com/security/notices/USN-9882-1"
     },
     {
       "title": "USN-9812-1: GDCM vulnerabilities",
