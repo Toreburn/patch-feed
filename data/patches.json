@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-19T16:43:00.138Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-19T16:50:57.989Z",
+  "newPatches": 1,
   "patches": [
+    {
+      "title": "",
+      "date": "2026-12-19",
+      "severity": "HIGH",
+      "vendor": "kubernetes",
+      "component": "Kubernetes",
+      "description": "Two flaws were discovered in Cluster API Provider Azure (CAPZ) versions 1.19.0 and later affecting `AzureClusterIdentity` objects of type `UserAssignedIdentityCredential`: (1) `spec.userAssignedIdenti...",
+      "link": "https://github.com/kubernetes/kubernetes/issues/145137",
+      "cve": "CVE-2026-153061",
+      "cves": [
+        "CVE-2026-153061"
+      ]
+    },
     {
       "title": "CVE-2023-54428: Graphviz before 16.1.1 Use-After-Free via flat_reorder in makeflatedge",
       "date": "2026-12-19",
@@ -12753,6 +12766,65 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-19T16:50:57.989Z",
+      "logs": [
+        "[INFO] apple - 5 patches, no changes",
+        "[INFO] aws - 21 patches, no changes",
+        "[INFO] chrome - 6 patches, no changes",
+        "[INFO] cisco - 7 patches, no changes",
+        "[INFO] cloudflare - 3 patches, no changes",
+        "[INFO] crowdstrike - 2 patches, no changes",
+        "[INFO] debian - 15 patches, no changes",
+        "[INFO] edge - 4 patches, no changes",
+        "[INFO] fortinet - 1 patches, no changes",
+        "[INFO] github - 35 patches, no changes",
+        "[INFO] gitlab - 1 patches, no changes",
+        "[SUCCESS] kubernetes - 2 patches (1 new)",
+        "[INFO] microsoft - 500 patches, no changes",
+        "[INFO] nodejs - 1 patches, no changes",
+        "[INFO] oracle-db - 1 patches, no changes",
+        "[INFO] paloalto - 7 patches, no changes",
+        "[INFO] postgresql - 5 patches, no changes",
+        "[INFO] redhat - 589 patches, no changes",
+        "[INFO] signal - 9 patches, no changes",
+        "[INFO] ubuntu - 51 patches, no changes"
+      ],
+      "newPatchCount": 1,
+      "totalPatches": 1265,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 20,
+      "vendors": [
+        "kubernetes",
+        "microsoft",
+        "paloalto",
+        "aws",
+        "chrome",
+        "crowdstrike",
+        "edge",
+        "github",
+        "postgresql",
+        "redhat",
+        "signal",
+        "ubuntu",
+        "cisco",
+        "debian",
+        "nodejs",
+        "cloudflare",
+        "gitlab",
+        "oracle-db",
+        "apple",
+        "fortinet"
+      ],
+      "newPatches": [
+        {
+          "vendor": "kubernetes",
+          "title": "",
+          "date": "2026-12-19",
+          "severity": "HIGH"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-19T16:43:00.138Z",
       "logs": [
@@ -36168,55 +36240,6 @@
         "paloalto"
       ],
       "newPatches": []
-    },
-    {
-      "timestamp": "2026-12-07T07:23:07.061Z",
-      "logs": [
-        "[INFO] aws - 7 patches, no changes",
-        "[INFO] chrome - 4 patches, no changes",
-        "[INFO] cisco - 8 patches, no changes",
-        "[INFO] cloudflare - 2 patches, no changes",
-        "[INFO] crowdstrike - 1 patches, no changes",
-        "[INFO] debian - 12 patches, no changes",
-        "[INFO] edge - 2 patches, no changes",
-        "[INFO] github - 160 patches, no changes",
-        "[INFO] microsoft - 167 patches, no changes",
-        "[INFO] nodejs - 1 patches, no changes",
-        "[INFO] paloalto - 1 patches, no changes",
-        "[INFO] postgresql - 6 patches, no changes",
-        "[INFO] redhat - 835 patches, no changes",
-        "[INFO] signal - 4 patches, no changes",
-        "[SUCCESS] ubuntu - 37 patches (1 new)"
-      ],
-      "newPatchCount": 1,
-      "totalPatches": 1247,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 15,
-      "vendors": [
-        "ubuntu",
-        "debian",
-        "microsoft",
-        "github",
-        "postgresql",
-        "redhat",
-        "signal",
-        "cisco",
-        "crowdstrike",
-        "aws",
-        "cloudflare",
-        "edge",
-        "chrome",
-        "nodejs",
-        "paloalto"
-      ],
-      "newPatches": [
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9528-1: Redis vulnerabilities",
-          "date": "2026-12-07",
-          "severity": "UNKNOWN"
-        }
-      ]
     }
   ]
 }
