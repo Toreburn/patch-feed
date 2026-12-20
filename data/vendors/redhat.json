@@ -1,16 +1,126 @@
 {
   "vendor": "redhat",
-  "lastUpdated": "2026-12-19T21:03:43.499Z",
+  "lastUpdated": "2026-12-20T04:28:34.141Z",
   "health": {
-    "lastFetchAttempt": "2026-12-19T21:03:43.499Z",
+    "lastFetchAttempt": "2026-12-20T04:28:34.141Z",
     "lastFetchResult": "ok",
-    "lastFetchParsedItems": 599,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-12-19T21:03:43.499Z",
+    "lastFetchParsedItems": 597,
+    "lastFetchNewPatches": 10,
+    "lastSuccessWithData": "2026-12-20T04:28:34.141Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "CVE-2026-85463: quay-operator: quay-operator: routes/custom-host confused-deputy allows tenant-controlled hostname created with operator",
+      "date": "2026-12-19",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quay-operator: quay-operator: routes/custom-host confused-deputy allows tenant-controlled hostname created with operator's cluster privilege",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-85463.json",
+      "cve": "CVE-2026-85463",
+      "cvss": 7.6
+    },
+    {
+      "title": "CVE-2026-85461: quay-builder: quay-builder: Registration JWT logged at INFO level",
+      "date": "2026-12-19",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quay-builder: quay-builder: Registration JWT logged at INFO level",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-85461.json",
+      "cve": "CVE-2026-85461",
+      "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-85462: quay-operator: quay-operator: Cluster-wide wildcard verbs on Secrets, Pods, ServiceAccounts, Roles/RoleBindings via OLM ",
+      "date": "2026-12-19",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quay-operator: quay-operator: Cluster-wide wildcard verbs on Secrets, Pods, ServiceAccounts, Roles/RoleBindings via OLM AllNamespaces install",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-85462.json",
+      "cve": "CVE-2026-85462",
+      "cvss": 8.7
+    },
+    {
+      "title": "CVE-2026-85470: quay-builder-qemu: quay-builder-qemu: start.sh enables set -x and echoes USERDATA, leaking Ignition secrets to container",
+      "date": "2026-12-19",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Containers",
+      "description": "quay-builder-qemu: quay-builder-qemu: start.sh enables set -x and echoes USERDATA, leaking Ignition secrets to container logs",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-85470.json",
+      "cve": "CVE-2026-85470",
+      "cvss": 7.1
+    },
+    {
+      "title": "CVE-2026-85472: quay: quay: Second-order SSRF and credential disclosure via WWW-Authenticate realm follow",
+      "date": "2026-12-19",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quay: quay: Second-order SSRF and credential disclosure via WWW-Authenticate realm follow",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-85472.json",
+      "cve": "CVE-2026-85472",
+      "cvss": 8.6
+    },
+    {
+      "title": "CVE-2026-125928: quay: Red Hat Quay: v1 image IDs resolved without a repository check allow cross-repository tag writes",
+      "date": "2026-12-19",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quay: Red Hat Quay: v1 image IDs resolved without a repository check allow cross-repository tag writes",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-125928.json",
+      "cve": "CVE-2026-125928",
+      "cvss": 7.1
+    },
+    {
+      "title": "CVE-2026-125929: quay: Red Hat Quay: upstream proxy forwards the browser session and returns upstream headers on the registry origin",
+      "date": "2026-12-19",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quay: Red Hat Quay: upstream proxy forwards the browser session and returns upstream headers on the registry origin",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-125929.json",
+      "cve": "CVE-2026-125929",
+      "cvss": 7.3
+    },
+    {
+      "title": "CVE-2026-125930: quay: Red Hat Quay: scoped credentials gain full account rights over /v1 through a signed grant",
+      "date": "2026-12-19",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quay: Red Hat Quay: scoped credentials gain full account rights over /v1 through a signed grant",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-125930.json",
+      "cve": "CVE-2026-125930",
+      "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-125931: quay: Red Hat Quay: scoped credentials can authorise an OAuth application for any scope",
+      "date": "2026-12-19",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quay: Red Hat Quay: scoped credentials can authorise an OAuth application for any scope",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-125931.json",
+      "cve": "CVE-2026-125931",
+      "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-125962: quay: Red Hat Quay: AngularJS template injection in the OAuth consent page allows session compromise",
+      "date": "2026-12-19",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quay: Red Hat Quay: AngularJS template injection in the OAuth consent page allows session compromise",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-125962.json",
+      "cve": "CVE-2026-125962",
+      "cvss": 7.3
+    },
     {
       "title": "CVE-2026-155333: vim: vim: Arbitrary code execution via crafted directory names during filetype detection",
       "date": "2026-12-18",
