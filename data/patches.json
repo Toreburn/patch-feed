@@ -1,7 +1,36 @@
 {
-  "lastUpdated": "2026-12-22T20:16:10.161Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-22T22:54:43.914Z",
+  "newPatches": 107,
   "patches": [
+    {
+      "title": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
+      "date": "2026-12-22",
+      "severity": "LOW",
+      "vendor": "aws",
+      "component": "CVE-2026-158040",
+      "description": "<p><b>Bulletin ID:</b> 2026-238-AWS<br> <b>Publication Date:</b> 12/22/2026 12:00 PM PST</p> \n<p><b>Description:</b></p> \n<p>Deep Java Library (DJL) is an open-source Java framework from AWS for loadi...",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/"
+    },
+    {
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "cloudflare",
+      "component": "WAF",
+      "description": "Web Application Firewalls (WAFs) are very good at answering one question: does this request look like an attack? A SQL injection payload, a path traversal, or an exploit for a known vulnerability each...",
+      "link": "https://blog.cloudflare.com/autonomous-waf/",
+      "cve": ""
+    },
+    {
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "cloudflare",
+      "component": "WAF",
+      "description": "In the month since we published our blog post on ARTEX , AI-enabled cyber attacks have surged. By early December, we observed that multiple threat actors were using agentic offensive frameworks (AOFs)...",
+      "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "cve": ""
+    },
     {
       "title": "DSA-6729-1 mediawiki - security update",
       "date": "2026-12-22",
@@ -12,6 +41,37 @@
       "link": "https://lists.debian.org/debian-security-announce/2026/msg00652.html",
       "cve": "",
       "cves": []
+    },
+    {
+      "title": "DSA-6730-1 lemonldap-ng - security update",
+      "date": "2026-12-22",
+      "severity": "LOW",
+      "vendor": "debian",
+      "component": "lemonldap-ng",
+      "description": "Multiple vulnerabilities were discovered in LemonLDAP::NG, a Web-SSO system, which may result in authentication bypass, privilege escalation, information disclosure, cross-site scripting, server-side ...",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00653.html",
+      "cve": "CVE-2026-129497",
+      "cves": [
+        "CVE-2026-129497",
+        "CVE-2026-129498",
+        "CVE-2026-129499",
+        "CVE-2026-135672",
+        "CVE-2026-135680",
+        "CVE-2026-156971",
+        "CVE-2026-156972",
+        "CVE-2026-156973",
+        "CVE-2026-156974",
+        "CVE-2026-156975",
+        "CVE-2026-156976",
+        "CVE-2026-156977",
+        "CVE-2026-156978",
+        "CVE-2026-156979",
+        "CVE-2026-156980",
+        "CVE-2026-156981",
+        "CVE-2026-156982",
+        "CVE-2026-156983",
+        "CVE-2026-95811"
+      ]
     },
     {
       "title": "Vaadin Flow allows Content-Disposition parameter injection through download filenames",
@@ -67,6 +127,556 @@
       "link": "https://github.com/advisories/GHSA-q4r3-45q2-2846",
       "cve": "CVE-2026-149639",
       "cvss": null
+    },
+    {
+      "title": "OpenClaw : Workspace dotenv files could override provider credentials",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "openclaw",
+      "description": "OpenClaw : Workspace dotenv files could override provider credentials",
+      "link": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
+      "cve": "CVE-2026-59261",
+      "cvss": 7.1
+    },
+    {
+      "title": "OpenClaw : OpenShell filesystem mutations could race path validation",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "openclaw",
+      "description": "OpenClaw : OpenShell filesystem mutations could race path validation",
+      "link": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
+      "cve": "CVE-2026-100597",
+      "cvss": 7.8
+    },
+    {
+      "title": "OpenClaw: Group activation changes could omit owner authorization",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "openclaw",
+      "description": "OpenClaw: Group activation changes could omit owner authorization",
+      "link": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
+      "cve": "CVE-2026-100593",
+      "cvss": 5.4
+    },
+    {
+      "title": "OpenClaw : Cron tool could accept mixed-case command payloads",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "openclaw",
+      "description": "OpenClaw : Cron tool could accept mixed-case command payloads",
+      "link": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+      "cve": "CVE-2026-100580",
+      "cvss": 8.8
+    },
+    {
+      "title": "OpenClaw : message.action could trust spoofed requester provenance",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "openclaw",
+      "description": "OpenClaw : message.action could trust spoofed requester provenance",
+      "link": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
+      "cve": "CVE-2026-100579",
+      "cvss": 7.6
+    },
+    {
+      "title": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "openclaw",
+      "description": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+      "link": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
+      "cve": "CVE-2026-100574",
+      "cvss": 5.9
+    },
+    {
+      "title": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "openclaw",
+      "description": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+      "link": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
+      "cve": "CVE-2026-100570",
+      "cvss": 7.8
+    },
+    {
+      "title": "zeep: XML Signature Wrapping in WS-Security signature verification",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "zeep",
+      "description": "zeep: XML Signature Wrapping in WS-Security signature verification",
+      "link": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
+      "cve": "CVE-2026-150361",
+      "cvss": null
+    },
+    {
+      "title": "domutils: Nested feed items multiply media objects in getFeed()",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "domutils",
+      "description": "domutils: Nested feed items multiply media objects in getFeed()",
+      "link": "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
+      "cve": "CVE-2026-145164",
+      "cvss": 7.5
+    },
+    {
+      "title": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@enclave-vm/core",
+      "description": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+      "link": "https://github.com/advisories/GHSA-5hp9-7522-fv96",
+      "cve": "CVE-2026-129313",
+      "cvss": null
+    },
+    {
+      "title": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "sanitize-html",
+      "description": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+      "link": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
+      "cve": "CVE-2026-145156",
+      "cvss": 4.7
+    },
+    {
+      "title": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "org.openidentityplatform.opendj:opendj-dsml-servlet",
+      "description": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+      "link": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7",
+      "cve": "CVE-2026-102648",
+      "cvss": 6.3
+    },
+    {
+      "title": "OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-shared, org.openidentityplatform.openam:openam-oauth2",
+      "description": "OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
+      "link": "https://github.com/advisories/GHSA-xq25-2x9w-94w9",
+      "cve": "CVE-2026-102689",
+      "cvss": 4.8
+    },
+    {
+      "title": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-federation-library",
+      "description": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
+      "link": "https://github.com/advisories/GHSA-qcqm-7432-wg7r",
+      "cve": "CVE-2026-104878",
+      "cvss": 7
+    },
+    {
+      "title": "OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-entitlements",
+      "description": "OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
+      "link": "https://github.com/advisories/GHSA-6jpj-522x-53vv",
+      "cve": "CVE-2026-104197",
+      "cvss": 6
+    },
+    {
+      "title": "Snowflake drivers: Workload identity attestation generated before login host validation",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "snowflake-sdk, snowflake-connector-python, net.snowflake:snowflake-jdbc",
+      "description": "Snowflake drivers: Workload identity attestation generated before login host validation",
+      "link": "https://github.com/advisories/GHSA-q57w-g8rw-8595",
+      "cve": "CVE-2026-86600",
+      "cvss": 8.2
+    },
+    {
+      "title": "NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "github.com/netbirdio/netbird",
+      "description": "NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
+      "link": "https://github.com/advisories/GHSA-28q5-j9qm-gx35",
+      "cve": "CVE-2026-149154",
+      "cvss": 5.5
+    },
+    {
+      "title": "DevGuard may allow adding arbitrary users to an organization without their consent",
+      "date": "2026-12-22",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "github.com/l3montree-dev/devguard",
+      "description": "DevGuard may allow adding arbitrary users to an organization without their consent",
+      "link": "https://github.com/advisories/GHSA-m62h-gqp7-9jrw",
+      "cve": "CVE-2026-77565",
+      "cvss": null
+    },
+    {
+      "title": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "chrome-devtools-axi",
+      "description": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+      "link": "https://github.com/advisories/GHSA-x439-jhfh-v9x2",
+      "cve": "CVE-2026-102343",
+      "cvss": 8.3
+    },
+    {
+      "title": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "crw-server",
+      "description": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
+      "link": "https://github.com/advisories/GHSA-qq8c-fch4-cxq7",
+      "cve": "CVE-2026-102288",
+      "cvss": 7.3
+    },
+    {
+      "title": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "github",
+      "component": "AbstractIntegratedModule",
+      "description": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+      "link": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4",
+      "cve": "CVE-2026-97386",
+      "cvss": null
+    },
+    {
+      "title": "AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "AbstractIntegratedModule",
+      "description": "AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
+      "link": "https://github.com/advisories/GHSA-38q3-4r84-crr8",
+      "cve": "CVE-2026-97385",
+      "cvss": null
+    },
+    {
+      "title": "AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
+      "date": "2026-12-22",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "AbstractIntegratedModule",
+      "description": "AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
+      "link": "https://github.com/advisories/GHSA-qmjv-pqjf-57mh",
+      "cve": "CVE-2026-97384",
+      "cvss": null
+    },
+    {
+      "title": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "mcp-shell-server",
+      "description": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+      "link": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr",
+      "cve": "CVE-2026-85735",
+      "cvss": null
+    },
+    {
+      "title": "OpenAM: Pre-authentication LDAP injection (certificate authentication)",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-core",
+      "description": "OpenAM: Pre-authentication LDAP injection (certificate authentication)",
+      "link": "https://github.com/advisories/GHSA-q49f-qmq2-hgc9",
+      "cve": "CVE-2026-63488",
+      "cvss": 8.6
+    },
+    {
+      "title": "OpenAM: LDAP injection in entitlement REST API",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-entitlements",
+      "description": "OpenAM: LDAP injection in entitlement REST API",
+      "link": "https://github.com/advisories/GHSA-vm58-h4v3-qw6w",
+      "cve": "CVE-2026-63487",
+      "cvss": 7.1
+    },
+    {
+      "title": "OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-certs",
+      "description": "OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
+      "link": "https://github.com/advisories/GHSA-4cw7-9wf6-5536",
+      "cve": "CVE-2026-63485",
+      "cvss": 6.5
+    },
+    {
+      "title": "OpenAM has stored SSRF via entitlement listener registration",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-rest",
+      "description": "OpenAM has stored SSRF via entitlement listener registration",
+      "link": "https://github.com/advisories/GHSA-g499-5qm8-4grm",
+      "cve": "CVE-2026-63484",
+      "cvss": 5.4
+    },
+    {
+      "title": "OpenAM has remote code execution via XACML policy import",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-entitlements",
+      "description": "OpenAM has remote code execution via XACML policy import",
+      "link": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx",
+      "cve": "CVE-2026-63468",
+      "cvss": 9.1
+    },
+    {
+      "title": "OpenAM has SSRF in OIDC dynamic client registration",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-oauth2",
+      "description": "OpenAM has SSRF in OIDC dynamic client registration",
+      "link": "https://github.com/advisories/GHSA-7c7p-4mff-c9vg",
+      "cve": "CVE-2026-63467",
+      "cvss": 4.8
+    },
+    {
+      "title": "OpenAM has unauthenticated stored SSRF (JAXRPC notification registration)",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-core",
+      "description": "OpenAM has unauthenticated stored SSRF (JAXRPC notification registration)",
+      "link": "https://github.com/advisories/GHSA-w858-46wv-v45w",
+      "cve": "CVE-2026-63463",
+      "cvss": 7.3
+    },
+    {
+      "title": "suricata-update: rule archive path traversal allows arbitrary file write",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "suricata-update",
+      "description": "suricata-update: rule archive path traversal allows arbitrary file write",
+      "link": "https://github.com/advisories/GHSA-6v4p-4w5x-9fp2",
+      "cve": "CVE-2026-63347",
+      "cvss": 8.1
+    },
+    {
+      "title": "KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "keyguard-express",
+      "description": "KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens",
+      "link": "https://github.com/advisories/GHSA-f3h5-h6ch-chp2",
+      "cve": "CVE-2026-81874",
+      "cvss": null
+    },
+    {
+      "title": "OpenDJ has unauthenticated stack exhaustion when decoding an LDAP search filter (DoS)",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "org.openidentityplatform.opendj:opendj-core",
+      "description": "OpenDJ has unauthenticated stack exhaustion when decoding an LDAP search filter (DoS)",
+      "link": "https://github.com/advisories/GHSA-rv4q-c6mr-wxp7",
+      "cve": "CVE-2026-62366",
+      "cvss": 7.5
+    },
+    {
+      "title": "DevGuard: Broken Object-Level Authorization on GET endpoints leaks dependency-vulnerability details and release SBOMs/VEX across tenants (including private assets)",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "github.com/l3montree-dev/devguard",
+      "description": "DevGuard: Broken Object-Level Authorization on GET endpoints leaks dependency-vulnerability details and release SBOMs/VEX across tenants (including private assets)",
+      "link": "https://github.com/advisories/GHSA-rc2h-3q45-5h55",
+      "cve": "CVE-2026-63479",
+      "cvss": 6.5
+    },
+    {
+      "title": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-scripting",
+      "description": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+      "link": "https://github.com/advisories/GHSA-5hgj-6j53-p729",
+      "cve": "CVE-2026-62261",
+      "cvss": 9.9
+    },
+    {
+      "title": "OpenAM has Open Redirect in SAML2/IDFF IDP Discovery Endpoints",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "org.openidentityplatform.openam:openam-idpdiscovery",
+      "description": "OpenAM has Open Redirect in SAML2/IDFF IDP Discovery Endpoints",
+      "link": "https://github.com/advisories/GHSA-2pf8-52jh-5x3m",
+      "cve": "CVE-2026-61787",
+      "cvss": 6.1
+    },
+    {
+      "title": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "domutils",
+      "description": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+      "link": "https://github.com/advisories/GHSA-42h4-gpjh-8xhf",
+      "cve": "CVE-2026-145165",
+      "cvss": 7.5
+    },
+    {
+      "title": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "domutils",
+      "description": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+      "link": "https://github.com/advisories/GHSA-qx47-vpjg-465w",
+      "cve": "CVE-2026-145168",
+      "cvss": 5.3
+    },
+    {
+      "title": "domutils: Deeply nested documents overflow the call stack during text extraction",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "domutils",
+      "description": "domutils: Deeply nested documents overflow the call stack during text extraction",
+      "link": "https://github.com/advisories/GHSA-f3vc-4w2g-4762",
+      "cve": "CVE-2026-145167",
+      "cvss": 5.3
+    },
+    {
+      "title": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "domutils",
+      "description": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+      "link": "https://github.com/advisories/GHSA-5pwf-qwq7-cwxj",
+      "cve": "CVE-2026-145166",
+      "cvss": 5.3
+    },
+    {
+      "title": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "domutils",
+      "description": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+      "link": "https://github.com/advisories/GHSA-pvqx-4ghw-x6gp",
+      "cve": "CVE-2026-145158",
+      "cvss": 5.3
+    },
+    {
+      "title": "Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
+      "date": "2026-12-22",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "@hono/aws-lambda, @hono/lambda-edge, hono",
+      "description": "Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
+      "link": "https://github.com/advisories/GHSA-fchq-xxfc-3c5m",
+      "cve": "CVE-2026-154431",
+      "cvss": 3.7
+    },
+    {
+      "title": "Contao: Stored cross-site scripting via the CSV import",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "contao/core-bundle, contao/core-bundle, contao/core-bundle",
+      "description": "Contao: Stored cross-site scripting via the CSV import",
+      "link": "https://github.com/advisories/GHSA-mrxc-hhfq-r2qm",
+      "cve": "CVE-2026-152641",
+      "cvss": 5.4
+    },
+    {
+      "title": " pypdf allows excessive memory use through crafted CMap entries",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "pypdf",
+      "description": " pypdf allows excessive memory use through crafted CMap entries",
+      "link": "https://github.com/advisories/GHSA-vxwm-8m4v-3m2w",
+      "cve": "CVE-2026-150312",
+      "cvss": 7.5
+    },
+    {
+      "title": "Guzzle: Reparsed URI string can bypass host-based checks",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "guzzlehttp/guzzle",
+      "description": "Guzzle: Reparsed URI string can bypass host-based checks",
+      "link": "https://github.com/advisories/GHSA-2g6w-c7gx-fxj8",
+      "cve": "CVE-2026-147643",
+      "cvss": 5.4
+    },
+    {
+      "title": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "github",
+      "component": "pnpm",
+      "description": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+      "link": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph",
+      "cve": "CVE-2026-145650",
+      "cvss": 10
+    },
+    {
+      "title": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "es-toolkit",
+      "description": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+      "link": "https://github.com/advisories/GHSA-mc5p-3gj7-h877",
+      "cve": "CVE-2026-144776",
+      "cvss": 8.1
+    },
+    {
+      "title": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "postcss-selector-parser, postcss-selector-parser",
+      "description": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
+      "link": "https://github.com/advisories/GHSA-67xj-gfww-g738",
+      "cve": "CVE-2026-144684",
+      "cvss": 5.9
+    },
+    {
+      "title": "Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "wcmatch",
+      "description": "Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
+      "link": "https://github.com/advisories/GHSA-5fhc-4v76-7q52",
+      "cve": "CVE-2026-141598",
+      "cvss": 5.9
     },
     {
       "title": "CVE-2023-54428: Graphviz before 16.1.1 Use-After-Free via flat_reorder in makeflatedge",
@@ -519,6 +1129,456 @@
       "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-115488"
     },
     {
+      "title": "ADV260002: Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+      "date": "2026-12-22",
+      "severity": "UNKNOWN",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for ADV260002",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/ADV260002"
+    },
+    {
+      "title": "CVE-2026-103566: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-103566",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-103566"
+    },
+    {
+      "title": "CVE-2026-105019: Microsoft Windows Codecs Library Information Disclosure Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-105019",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-105019"
+    },
+    {
+      "title": "CVE-2026-105519: Microsoft Internet Information Services Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-105519",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-105519"
+    },
+    {
+      "title": "CVE-2026-105550: Windows Maps Information Disclosure Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-105550",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-105550"
+    },
+    {
+      "title": "CVE-2026-105555: Windows Maps Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-105555",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-105555"
+    },
+    {
+      "title": "CVE-2026-105576: Windows CNG Key Isolation Service Information Disclosure Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-105576",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-105576"
+    },
+    {
+      "title": "CVE-2026-105730: Windows Subsystem for Linux Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-105730",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-105730"
+    },
+    {
+      "title": "CVE-2026-109458: Windows Parental Controls Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-109458",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-109458"
+    },
+    {
+      "title": "CVE-2026-109470: Remote Desktop Client Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-109470",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-109470"
+    },
+    {
+      "title": "CVE-2026-109489: Microsoft Entra ID Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-109489",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-109489"
+    },
+    {
+      "title": "CVE-2026-116709: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-116709",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116709"
+    },
+    {
+      "title": "CVE-2026-116711: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-116711",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116711"
+    },
+    {
+      "title": "CVE-2026-116713: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-116713",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116713"
+    },
+    {
+      "title": "CVE-2026-116716: Azure AI Foundry Information Disclosure Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-116716",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116716"
+    },
+    {
+      "title": "CVE-2026-118121: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118121",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118121"
+    },
+    {
+      "title": "CVE-2026-118155: Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118155",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118155"
+    },
+    {
+      "title": "CVE-2026-118158: Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118158",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118158"
+    },
+    {
+      "title": "CVE-2026-118281: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118281",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118281"
+    },
+    {
+      "title": "CVE-2026-118284: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118284",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118284"
+    },
+    {
+      "title": "CVE-2026-118738: .NET Spoofing Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118738",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118738"
+    },
+    {
+      "title": "CVE-2026-118743: Microsoft Copilot Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-118743",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118743"
+    },
+    {
+      "title": "CVE-2026-119915: Windows Input System Information Disclosure Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119915",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119915"
+    },
+    {
+      "title": "CVE-2026-119926: Windows Kerberos Denial of Service Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119926",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119926"
+    },
+    {
+      "title": "CVE-2026-119973: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-119973",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119973"
+    },
+    {
+      "title": "CVE-2026-120781: Azure CycleCloud Information Disclosure Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-120781",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-120781"
+    },
+    {
+      "title": "CVE-2026-121666: Azure CycleCloud Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-121666",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-121666"
+    },
+    {
+      "title": "CVE-2026-122184: Desktop Window Manager Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122184",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122184"
+    },
+    {
+      "title": "CVE-2026-122185: Microsoft QUIC Spoofing Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122185",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122185"
+    },
+    {
+      "title": "CVE-2026-122186: Microsoft Dataverse Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122186",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122186"
+    },
+    {
+      "title": "CVE-2026-122187: Microsoft QUIC Spoofing Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122187",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122187"
+    },
+    {
+      "title": "CVE-2026-122195: Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122195",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122195"
+    },
+    {
+      "title": "CVE-2026-122199: Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122199",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122199"
+    },
+    {
+      "title": "CVE-2026-122200: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122200",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122200"
+    },
+    {
+      "title": "CVE-2026-122201: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122201",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122201"
+    },
+    {
+      "title": "CVE-2026-122202: Windows Local Security Authority (LSA) Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122202",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122202"
+    },
+    {
+      "title": "CVE-2026-122203: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122203",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122203"
+    },
+    {
+      "title": "CVE-2026-122205: Microsoft Windows Codecs Library Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122205",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122205"
+    },
+    {
+      "title": "CVE-2026-122206: Windows DNS Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122206",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122206"
+    },
+    {
+      "title": "CVE-2026-122207: Windows DNS Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122207",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122207"
+    },
+    {
+      "title": "CVE-2026-122208: Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122208",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122208"
+    },
+    {
+      "title": "CVE-2026-122209: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122209",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122209"
+    },
+    {
+      "title": "CVE-2026-122212: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122212",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122212"
+    },
+    {
+      "title": "CVE-2026-122213: Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122213",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122213"
+    },
+    {
+      "title": "CVE-2026-122214: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122214",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122214"
+    },
+    {
+      "title": "CVE-2026-122215: Windows Cryptographic Services Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122215",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122215"
+    },
+    {
+      "title": "CVE-2026-122216: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122216",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122216"
+    },
+    {
+      "title": "CVE-2026-122217: Windows Hyper-V Elevation of Privilege Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122217",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122217"
+    },
+    {
+      "title": "CVE-2026-122218: Windows Hyper-V Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122218",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122218"
+    },
+    {
+      "title": "CVE-2026-122219: Windows GDI+ Remote Code Execution Vulnerability",
+      "date": "2026-12-22",
+      "severity": "CRITICAL",
+      "vendor": "microsoft",
+      "component": "Multiple Microsoft Products",
+      "description": "Security update for CVE-2026-122219",
+      "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122219"
+    },
+    {
       "title": "CVE-2026-116077: ai-gateway-payload-processing: ai-gateway-payload-processing: Cluster-wide secrets get/list/watch granted by default (mu",
       "date": "2026-12-22",
       "severity": "HIGH",
@@ -592,6 +1652,33 @@
       "component": "Error.pm",
       "description": "It was discovered that Error used an inefficient regular expression to\nprocess certain exception messages. An attacker who could influence an\nexception message could possibly use this issue to cause a...",
       "link": "https://ubuntu.com/security/notices/USN-9889-1"
+    },
+    {
+      "title": "USN-9892-1: Linux kernel (NVIDIA BaseOS) vulnerabilities",
+      "date": "2026-12-22",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Linux kernel (NVIDIA BaseOS) vulnerabilities",
+      "description": "Several security issues were discovered in the Linux kernel.\nAn attacker could possibly use these to compromise the system.\nThis update corrects flaws in the following subsystems:\n  - USB Gadget drive...",
+      "link": "https://ubuntu.com/security/notices/USN-9892-1"
+    },
+    {
+      "title": "USN-9890-1: libcaca vulnerabilities",
+      "date": "2026-12-22",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "libcaca vulnerabilities",
+      "description": "It was discovered that libcaca contained multiple integer overflow and\nout-of-bounds read vulnerabilities in the native .caca importer. An\nattacker could use these issues to cause a denial of service ...",
+      "link": "https://ubuntu.com/security/notices/USN-9890-1"
+    },
+    {
+      "title": "USN-9888-2: PHP vulnerabilities",
+      "date": "2026-12-22",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "PHP vulnerabilities",
+      "description": "USN-9888-1 fixed vulnerabilities in PHP. This update provides the\ncorresponding fix for PHP on Ubuntu 14.04 LTS, Ubuntu 16.04 LTS,\nUbuntu 18.04 LTS and Ubuntu 20.04 LTS.\n\nOriginal advisory details:\n\n ...",
+      "link": "https://ubuntu.com/security/notices/USN-9888-2"
     },
     {
       "title": "macOS 27.3.1",
@@ -11660,6 +12747,695 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-22T22:54:43.913Z",
+      "logs": [
+        "[INFO] apple - 7 patches, no changes",
+        "[SUCCESS] aws - 17 patches (1 new)",
+        "[INFO] chrome - 3 patches, no changes",
+        "[INFO] cisco - 7 patches, no changes",
+        "[SUCCESS] cloudflare - 5 patches (2 new)",
+        "[INFO] crowdstrike - 1 patches, no changes",
+        "[SUCCESS] debian - 15 patches (1 new)",
+        "[INFO] edge - 3 patches, no changes",
+        "[SUCCESS] github - 86 patches (50 new)",
+        "[INFO] kubernetes - 2 patches, no changes",
+        "[SUCCESS] microsoft - 550 patches (50 new)",
+        "[INFO] nodejs - 1 patches, no changes",
+        "[INFO] paloalto - 4 patches, no changes",
+        "[INFO] postgresql - 1 patches, no changes",
+        "[INFO] redhat - 515 patches, no changes",
+        "[INFO] signal - 8 patches, no changes",
+        "[SUCCESS] ubuntu - 41 patches (3 new)"
+      ],
+      "newPatchCount": 107,
+      "totalPatches": 1266,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 17,
+      "vendors": [
+        "aws",
+        "cloudflare",
+        "debian",
+        "github",
+        "microsoft",
+        "redhat",
+        "ubuntu",
+        "apple",
+        "cisco",
+        "edge",
+        "kubernetes",
+        "paloalto",
+        "chrome",
+        "crowdstrike",
+        "postgresql",
+        "signal",
+        "nodejs"
+      ],
+      "newPatches": [
+        {
+          "vendor": "aws",
+          "title": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
+          "date": "2026-12-22",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "cloudflare",
+          "title": "Introducing Autonomous WAF: The attack is in the pattern",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "cloudflare",
+          "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "debian",
+          "title": "DSA-6730-1 lemonldap-ng - security update",
+          "date": "2026-12-22",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenClaw : Workspace dotenv files could override provider credentials",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenClaw : OpenShell filesystem mutations could race path validation",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenClaw: Group activation changes could omit owner authorization",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenClaw : Cron tool could accept mixed-case command payloads",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenClaw : message.action could trust spoofed requester provenance",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "zeep: XML Signature Wrapping in WS-Security signature verification",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "domutils: Nested feed items multiply media objects in getFeed()",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Snowflake drivers: Workload identity attestation generated before login host validation",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "DevGuard may allow adding arbitrary users to an organization without their consent",
+          "date": "2026-12-22",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "github",
+          "title": "AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
+          "date": "2026-12-22",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM: Pre-authentication LDAP injection (certificate authentication)",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM: LDAP injection in entitlement REST API",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM has stored SSRF via entitlement listener registration",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM has remote code execution via XACML policy import",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM has SSRF in OIDC dynamic client registration",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM has unauthenticated stored SSRF (JAXRPC notification registration)",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "suricata-update: rule archive path traversal allows arbitrary file write",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenDJ has unauthenticated stack exhaustion when decoding an LDAP search filter (DoS)",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "DevGuard: Broken Object-Level Authorization on GET endpoints leaks dependency-vulnerability details and release SBOMs/VEX across tenants (including private assets)",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "github",
+          "title": "OpenAM has Open Redirect in SAML2/IDFF IDP Discovery Endpoints",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "domutils: Deeply nested documents overflow the call stack during text extraction",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
+          "date": "2026-12-22",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "Contao: Stored cross-site scripting via the CSV import",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": " pypdf allows excessive memory use through crafted CMap entries",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Guzzle: Reparsed URI string can bypass host-based checks",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "github",
+          "title": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "ADV260002: Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+          "date": "2026-12-22",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-103566: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-105019: Microsoft Windows Codecs Library Information Disclosure Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-105519: Microsoft Internet Information Services Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-105550: Windows Maps Information Disclosure Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-105555: Windows Maps Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-105576: Windows CNG Key Isolation Service Information Disclosure Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-105730: Windows Subsystem for Linux Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-109458: Windows Parental Controls Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-109470: Remote Desktop Client Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-109489: Microsoft Entra ID Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-116709: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-116711: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-116713: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-116716: Azure AI Foundry Information Disclosure Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118121: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118155: Microsoft Exchange Server Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118158: Microsoft Exchange Server Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118281: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118284: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118738: .NET Spoofing Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-118743: Microsoft Copilot Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119915: Windows Input System Information Disclosure Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119926: Windows Kerberos Denial of Service Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-119973: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-120781: Azure CycleCloud Information Disclosure Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-121666: Azure CycleCloud Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122184: Desktop Window Manager Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122185: Microsoft QUIC Spoofing Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122186: Microsoft Dataverse Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122187: Microsoft QUIC Spoofing Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122195: Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122199: Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122200: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122201: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122202: Windows Local Security Authority (LSA) Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122203: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122205: Microsoft Windows Codecs Library Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122206: Windows DNS Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122207: Windows DNS Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122208: Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122209: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122212: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122213: Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122214: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122215: Windows Cryptographic Services Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122216: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122217: Windows Hyper-V Elevation of Privilege Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122218: Windows Hyper-V Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "microsoft",
+          "title": "CVE-2026-122219: Windows GDI+ Remote Code Execution Vulnerability",
+          "date": "2026-12-22",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9892-1: Linux kernel (NVIDIA BaseOS) vulnerabilities",
+          "date": "2026-12-22",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9890-1: libcaca vulnerabilities",
+          "date": "2026-12-22",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9888-2: PHP vulnerabilities",
+          "date": "2026-12-22",
+          "severity": "UNKNOWN"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-22T20:16:10.161Z",
       "logs": [
@@ -23716,103 +25492,6 @@
         "slack"
       ],
       "newPatches": []
-    },
-    {
-      "timestamp": "2026-12-14T07:34:33.492Z",
-      "logs": [
-        "[INFO] aws - 5 patches, no changes",
-        "[INFO] chrome - 3 patches, no changes",
-        "[INFO] cisco - 5 patches, no changes",
-        "[INFO] cloudflare - 2 patches, no changes",
-        "[INFO] crowdstrike - 2 patches, no changes",
-        "[SUCCESS] debian - 21 patches (4 new)",
-        "[INFO] edge - 2 patches, no changes",
-        "[INFO] fortinet - 17 patches, no changes",
-        "[INFO] gcp - 3 patches, no changes",
-        "[INFO] github - 160 patches, no changes",
-        "[INFO] gitlab - 1 patches, no changes",
-        "[INFO] kubernetes - 1 patches, no changes",
-        "[INFO] microsoft - 399 patches, no changes",
-        "[INFO] mssql - 108 patches, no changes",
-        "[INFO] nodejs - 1 patches, no changes",
-        "[SUCCESS] paloalto - 19 patches (2 new)",
-        "[INFO] postgresql - 4 patches, no changes",
-        "[INFO] redhat - 927 patches, no changes",
-        "[INFO] signal - 8 patches, no changes",
-        "[INFO] slack - 1 patches, no changes",
-        "[SUCCESS] ubuntu - 41 patches (1 new)"
-      ],
-      "newPatchCount": 7,
-      "totalPatches": 1730,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 21,
-      "vendors": [
-        "paloalto",
-        "debian",
-        "microsoft",
-        "github",
-        "redhat",
-        "aws",
-        "cloudflare",
-        "gcp",
-        "postgresql",
-        "signal",
-        "ubuntu",
-        "cisco",
-        "edge",
-        "fortinet",
-        "chrome",
-        "crowdstrike",
-        "gitlab",
-        "nodejs",
-        "slack",
-        "kubernetes",
-        "mssql"
-      ],
-      "newPatches": [
-        {
-          "vendor": "debian",
-          "title": "DSA-6711-1 jcodings - security update",
-          "date": "2026-12-13",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "debian",
-          "title": "DSA-6710-1 openvpn - security update",
-          "date": "2026-12-13",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "debian",
-          "title": "DSA-6709-1 gst-plugins-good1.0 - security update",
-          "date": "2026-12-13",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "debian",
-          "title": "DSA-6708-1 gst-plugins-base1.0 - security update",
-          "date": "2026-12-13",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "paloalto",
-          "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-          "date": "2026-12-14",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "paloalto",
-          "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-          "date": "2026-12-14",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9764-1: libaec vulnerability",
-          "date": "2026-12-11",
-          "severity": "UNKNOWN"
-        }
-      ]
     }
   ]
 }
