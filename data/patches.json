@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T05:25:25.559Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-24T05:38:20.193Z",
+  "newPatches": 14,
   "patches": [
     {
       "title": "DSA-6727-2 sudo - regression update",
@@ -10,6 +10,17 @@
       "component": "sudo",
       "description": "The sudo update released as DSA 6727-1 introduced a regression caused by a bug in the libsss-sudo library from the sssd package (more details on the sssd issue can be found at https://github.com/SSSD/...",
       "link": "https://lists.debian.org/debian-security-announce/2026/msg00654.html",
+      "cve": "",
+      "cves": []
+    },
+    {
+      "title": "DSA-6731-1 spip - security update",
+      "date": "2026-12-23",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "spip",
+      "description": "Several vulnerabilities were discovered in SPIP, a website engine for publishing, which could result in cross-site scripting, server-side request forgery, cross-site request forgery, cache poisoning, ...",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00655.html",
       "cve": "",
       "cves": []
     },
@@ -1027,6 +1038,50 @@
       "cvss": 7.4
     },
     {
+      "title": "CVE-2026-158922: org.keycloak:keycloak-services: Managed organization member can bypass identity provider restriction through first broke",
+      "date": "2026-12-23",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "org.keycloak:keycloak-services: Managed organization member can bypass identity provider restriction through first broker login",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-158922.json",
+      "cve": "CVE-2026-158922",
+      "cvss": 5.4
+    },
+    {
+      "title": "CVE-2026-158641: insights-core: insights-core: Local privilege escalation in insights-core via insufficient validation of executables on ",
+      "date": "2026-12-23",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "insights-core: insights-core: Local privilege escalation in insights-core via insufficient validation of executables on FUSE file systems",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-158641.json",
+      "cve": "CVE-2026-158641",
+      "cvss": 7.8
+    },
+    {
+      "title": "CVE-2026-158778: cockpit: cockpit: Denial of Service via unbounded memory allocation in the outbound WebSocket queue",
+      "date": "2026-12-23",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "cockpit: cockpit: Denial of Service via unbounded memory allocation in the outbound WebSocket queue",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-158778.json",
+      "cve": "CVE-2026-158778",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-128861: spice: spice-server: spice: guest-controlled self_bitmap_area causes host-heap out-of-bounds read",
+      "date": "2026-12-23",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "spice: spice-server: spice: guest-controlled self_bitmap_area causes host-heap out-of-bounds read",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-128861.json",
+      "cve": "CVE-2026-128861",
+      "cvss": 6.7
+    },
+    {
       "title": "USN-9905-1: Linux kernel (Xilinx) vulnerabilities",
       "date": "2026-12-23",
       "severity": "LOW",
@@ -1115,6 +1170,24 @@
       "component": "Linux kernel vulnerabilities",
       "description": "Duoming Zhou discovered race conditions in the AX.25 amateur radio protocol\nimplementation in the Linux kernel, leading to use-after-free\nvulnerabilities. A local attacker could possibly use this to c...",
       "link": "https://ubuntu.com/security/notices/USN-9914-1"
+    },
+    {
+      "title": "USN-9923-1: GNU C Library vulnerabilities",
+      "date": "2026-12-23",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "GNU C Library vulnerabilities",
+      "description": "It was discovered that the GNU C Library catopen function incorrectly\nhandled the LANG environment variable. An attacker could possibly use\nthis issue to make an affected program load a specially craf...",
+      "link": "https://ubuntu.com/security/notices/USN-9923-1"
+    },
+    {
+      "title": "USN-9916-1: libheif regression",
+      "date": "2026-12-23",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "libheif regression",
+      "description": "USN-7952-1 fixed vulnerabilities in libheif. That fix was incomplete due\nto overlay copies that were not bounded to both image planes, resulting in\nout-of-bounds reads and writes. This update fixes th...",
+      "link": "https://ubuntu.com/security/notices/USN-9916-1"
     },
     {
       "title": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
@@ -4011,6 +4084,83 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-146299.json",
       "cve": "CVE-2026-146299",
       "cvss": 3.3
+    },
+    {
+      "title": "CVE-2026-157637: kernel: kernel: Denial of Service via TCP socket state race condition",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Kernel",
+      "description": "kernel: kernel: Denial of Service via TCP socket state race condition",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-157637.json",
+      "cve": "CVE-2026-157637",
+      "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-157535: kernel: kernel: Denial of service via memory pool corruption in mlx5e driver",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Kernel",
+      "description": "kernel: kernel: Denial of service via memory pool corruption in mlx5e driver",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-157535.json",
+      "cve": "CVE-2026-157535",
+      "cvss": 4.4
+    },
+    {
+      "title": "CVE-2026-146365: kernel: kernel: Denial of Service via improper error handling in Versal NET EDAC driver",
+      "date": "2026-12-22",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Kernel",
+      "description": "kernel: kernel: Denial of Service via improper error handling in Versal NET EDAC driver",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-146365.json",
+      "cve": "CVE-2026-146365",
+      "cvss": 1.9
+    },
+    {
+      "title": "CVE-2026-146364: kernel: kernel: Denial of Service via use-after-free in AMD Versal NET EDAC driver",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Kernel",
+      "description": "kernel: kernel: Denial of Service via use-after-free in AMD Versal NET EDAC driver",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-146364.json",
+      "cve": "CVE-2026-146364",
+      "cvss": 4.4
+    },
+    {
+      "title": "CVE-2026-146319: kernel: kernel: Denial of Service via race condition in virtiofs request queuing",
+      "date": "2026-12-22",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Kernel",
+      "description": "kernel: kernel: Denial of Service via race condition in virtiofs request queuing",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-146319.json",
+      "cve": "CVE-2026-146319",
+      "cvss": 4.7
+    },
+    {
+      "title": "CVE-2026-155801: emacs: emacs: arbitrary code execution via SES non-standard cell names",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "emacs: emacs: arbitrary code execution via SES non-standard cell names",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-155801.json",
+      "cve": "CVE-2026-155801",
+      "cvss": 7.8
+    },
+    {
+      "title": "CVE-2026-155802: emacs: emacs: arbitrary code execution via etags-regen unquoted file names",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "emacs: emacs: arbitrary code execution via etags-regen unquoted file names",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-155802.json",
+      "cve": "CVE-2026-155802",
+      "cvss": 7.8
     },
     {
       "title": "USN-9889-1: Error.pm vulnerability",
@@ -8104,6 +8254,137 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-24T05:38:20.193Z",
+      "logs": [
+        "[INFO] apple - 7 patches, no changes",
+        "[INFO] aws - 6 patches, no changes",
+        "[INFO] chrome - 2 patches, no changes",
+        "[INFO] cisco - 1 patches, no changes",
+        "[INFO] cloudflare - 3 patches, no changes",
+        "[INFO] crowdstrike - 1 patches, no changes",
+        "[SUCCESS] debian - 10 patches (1 new)",
+        "[INFO] edge - 2 patches, no changes",
+        "[INFO] gcp - 1 patches, no changes",
+        "[INFO] github - 79 patches, no changes",
+        "[INFO] kubernetes - 1 patches, no changes",
+        "[INFO] microsoft - 450 patches, no changes",
+        "[INFO] paloalto - 6 patches, no changes",
+        "[INFO] postgresql - 1 patches, no changes",
+        "[SUCCESS] redhat - 237 patches (11 new)",
+        "[INFO] signal - 5 patches, no changes",
+        "[SUCCESS] ubuntu - 23 patches (2 new)"
+      ],
+      "newPatchCount": 14,
+      "totalPatches": 835,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 17,
+      "vendors": [
+        "debian",
+        "gcp",
+        "github",
+        "microsoft",
+        "paloalto",
+        "redhat",
+        "ubuntu",
+        "aws",
+        "cloudflare",
+        "apple",
+        "cisco",
+        "edge",
+        "kubernetes",
+        "chrome",
+        "crowdstrike",
+        "postgresql",
+        "signal"
+      ],
+      "newPatches": [
+        {
+          "vendor": "debian",
+          "title": "DSA-6731-1 spip - security update",
+          "date": "2026-12-23",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-158922: org.keycloak:keycloak-services: Managed organization member can bypass identity provider restriction through first broke",
+          "date": "2026-12-23",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-158641: insights-core: insights-core: Local privilege escalation in insights-core via insufficient validation of executables on ",
+          "date": "2026-12-23",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-158778: cockpit: cockpit: Denial of Service via unbounded memory allocation in the outbound WebSocket queue",
+          "date": "2026-12-23",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-128861: spice: spice-server: spice: guest-controlled self_bitmap_area causes host-heap out-of-bounds read",
+          "date": "2026-12-23",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-157637: kernel: kernel: Denial of Service via TCP socket state race condition",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-157535: kernel: kernel: Denial of service via memory pool corruption in mlx5e driver",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-146365: kernel: kernel: Denial of Service via improper error handling in Versal NET EDAC driver",
+          "date": "2026-12-22",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-146364: kernel: kernel: Denial of Service via use-after-free in AMD Versal NET EDAC driver",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-146319: kernel: kernel: Denial of Service via race condition in virtiofs request queuing",
+          "date": "2026-12-22",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-155801: emacs: emacs: arbitrary code execution via SES non-standard cell names",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-155802: emacs: emacs: arbitrary code execution via etags-regen unquoted file names",
+          "date": "2026-12-22",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9923-1: GNU C Library vulnerabilities",
+          "date": "2026-12-23",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9916-1: libheif regression",
+          "date": "2026-12-23",
+          "severity": "UNKNOWN"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-24T05:25:25.558Z",
       "logs": [
@@ -18918,56 +19199,6 @@
           "severity": "UNKNOWN"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-17T05:07:29.684Z",
-      "logs": [
-        "[INFO] apple - 5 patches, no changes",
-        "[INFO] aws - 12 patches, no changes",
-        "[INFO] chrome - 3 patches, no changes",
-        "[INFO] cisco - 5 patches, no changes",
-        "[INFO] cloudflare - 4 patches, no changes",
-        "[INFO] crowdstrike - 1 patches, no changes",
-        "[INFO] debian - 13 patches, no changes",
-        "[INFO] edge - 2 patches, no changes",
-        "[INFO] fortinet - 1 patches, no changes",
-        "[INFO] gcp - 1 patches, no changes",
-        "[INFO] github - 72 patches, no changes",
-        "[INFO] gitlab - 1 patches, no changes",
-        "[INFO] microsoft - 400 patches, no changes",
-        "[INFO] oracle-db - 1 patches, no changes",
-        "[INFO] paloalto - 5 patches, no changes",
-        "[INFO] postgresql - 5 patches, no changes",
-        "[INFO] redhat - 226 patches, no changes",
-        "[INFO] signal - 3 patches, no changes",
-        "[INFO] ubuntu - 35 patches, no changes"
-      ],
-      "newPatchCount": 0,
-      "totalPatches": 795,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 19,
-      "vendors": [
-        "aws",
-        "cisco",
-        "cloudflare",
-        "debian",
-        "github",
-        "microsoft",
-        "redhat",
-        "ubuntu",
-        "chrome",
-        "edge",
-        "gitlab",
-        "oracle-db",
-        "paloalto",
-        "postgresql",
-        "signal",
-        "apple",
-        "crowdstrike",
-        "fortinet",
-        "gcp"
-      ],
-      "newPatches": []
     }
   ]
 }
