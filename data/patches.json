@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T13:35:52.070Z",
-  "newPatches": 56,
+  "lastUpdated": "2026-12-24T19:51:13.481Z",
+  "newPatches": 0,
   "patches": [
     {
       "title": "DSA-6732-1 haproxy - security update",
@@ -8767,6 +8767,52 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-24T19:51:13.481Z",
+      "logs": [
+        "[INFO] apple - 7 patches, no changes",
+        "[INFO] aws - 6 patches, no changes",
+        "[INFO] chrome - 2 patches, no changes",
+        "[INFO] cisco - 1 patches, no changes",
+        "[INFO] cloudflare - 3 patches, no changes",
+        "[INFO] crowdstrike - 1 patches, no changes",
+        "[INFO] debian - 11 patches, no changes",
+        "[INFO] edge - 2 patches, no changes",
+        "[INFO] gcp - 1 patches, no changes",
+        "[INFO] github - 79 patches, no changes",
+        "[INFO] kubernetes - 1 patches, no changes",
+        "[INFO] microsoft - 500 patches, no changes",
+        "[INFO] paloalto - 7 patches, no changes",
+        "[INFO] postgresql - 1 patches, no changes",
+        "[INFO] redhat - 240 patches, no changes",
+        "[INFO] signal - 5 patches, no changes",
+        "[INFO] ubuntu - 24 patches, no changes"
+      ],
+      "newPatchCount": 0,
+      "totalPatches": 891,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 17,
+      "vendors": [
+        "debian",
+        "microsoft",
+        "paloalto",
+        "ubuntu",
+        "gcp",
+        "github",
+        "redhat",
+        "aws",
+        "cloudflare",
+        "apple",
+        "cisco",
+        "edge",
+        "kubernetes",
+        "chrome",
+        "crowdstrike",
+        "postgresql",
+        "signal"
+      ],
+      "newPatches": []
+    },
     {
       "timestamp": "2026-12-24T13:35:52.070Z",
       "logs": [
@@ -17733,443 +17779,6 @@
         "gcp"
       ],
       "newPatches": []
-    },
-    {
-      "timestamp": "2026-12-17T12:44:28.115Z",
-      "logs": [
-        "[INFO] apple - 5 patches, no changes",
-        "[INFO] aws - 12 patches, no changes",
-        "[INFO] chrome - 3 patches, no changes",
-        "[INFO] cisco - 5 patches, no changes",
-        "[INFO] cloudflare - 4 patches, no changes",
-        "[INFO] crowdstrike - 1 patches, no changes",
-        "[INFO] debian - 13 patches, no changes",
-        "[INFO] edge - 2 patches, no changes",
-        "[INFO] fortinet - 1 patches, no changes",
-        "[INFO] gcp - 1 patches, no changes",
-        "[INFO] github - 72 patches, no changes",
-        "[INFO] gitlab - 1 patches, no changes",
-        "[INFO] kubernetes - 1 patches, no changes",
-        "[SUCCESS] microsoft - 450 patches (50 new)",
-        "[INFO] oracle-db - 1 patches, no changes",
-        "[INFO] paloalto - 5 patches, no changes",
-        "[INFO] postgresql - 5 patches, no changes",
-        "[SUCCESS] redhat - 539 patches (13 new)",
-        "[INFO] signal - 3 patches, no changes",
-        "[SUCCESS] ubuntu - 46 patches (1 new)"
-      ],
-      "newPatchCount": 64,
-      "totalPatches": 1170,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 20,
-      "vendors": [
-        "microsoft",
-        "redhat",
-        "ubuntu",
-        "aws",
-        "cisco",
-        "cloudflare",
-        "debian",
-        "github",
-        "kubernetes",
-        "chrome",
-        "edge",
-        "gitlab",
-        "oracle-db",
-        "paloalto",
-        "postgresql",
-        "signal",
-        "apple",
-        "crowdstrike",
-        "fortinet",
-        "gcp"
-      ],
-      "newPatches": [
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-101291: Qemu-kvm: websocket server input can grow rawinput without bound, enabling remote dos under backpressure",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-103657: Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-103945: Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-106165: Apache HTTP Server: mod_ssl HTTP/2 per-location authentication bypass",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-10728: Incorrect Validation of X.509 Certificates in Mbed TLS",
-          "date": "2026-12-17",
-          "severity": "CRITICAL"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-107364: In MIT krb5 (aka Kerberos 5) before 1.22.3, an unauthenticated attacker can cause a KDC crash via an out-of-bounds memory read.",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-107884: In MIT krb5 (aka Kerberos 5) 1.15 through 1.22.x before 1.22.3, a client with administrative privileges in kadmin can bypass the lockdown_keys attribute using the password change protocol.",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-110538: Samba: samba ad low-privilege authenticated ldap access allows modification to internal ldb special dns, which permits a domain takeover",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-110783: SIPGO: Unauthenticated remote DoS: ackSend dereferences a nil Call-ID header on an ACK for a completed INVITE transaction",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111182: JSON Key Substitution Through Hash Collisions",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111186: Heap Buffer Overflow When Serializing Mixed Arrays",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111189: Use-After-Free Read When Decoding a Released Memoryview",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111361: Container-libs: digest and signature validation bypass",
-          "date": "2026-12-17",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111423: MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-113747: Grub2: use-after-free write in grub2 ipv4 fragment reassembly due to dangling predecessor pointer after free_old_fragments()",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115423: Freeipa: ipa: freeipa: unrestricted secret-attribute search grant permits authenticated value reconstruction",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115488: TLS 1.2 renegotiation can disclose memory during output buffer resize",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115489: Non-null-terminated output from `mbedtls_x509_dn_gets()`",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115490: TLS client completes a TLS 1.3 handshake without secret keying material",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115491: TLS 1.3 session ticket rejection resource leak",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115492: AES timing side channel through flash reads to ROM table",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115493: Spectre-PHT bypass of hardware AES and GCM",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115520: Github.com/containers/crun: crun: container image can bypass the read-only rootfs remount via a volume over /proc/1",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115838: Sequoia-openpgp: sequoia-openpgp: ed25519 identity and other low-order public keys are accepted for signature verification",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115868: Potential cross-site scripting vulnerability in truncatechars_html",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115872: Grub2: grub2: heap out-of-bounds in luks1 af split-key decrypt when keysize*stripes is not sector-aligned",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-116375: TLS 1.3 HRR can bypass SNI-based client authentication",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-116462: Strict name matching in certificate revocation",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-116963: SFTP Root Confinement Bypass via Symlinked Path Components",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-118380: In MIT krb5 (aka Kerberos 5) 1.4 through 1.22.x before 1.22.3, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text. libgssrpc did not use the verified service type included in the RPC request to determine how to unwrap arguments and wrap return values, and instead used the unverified service type included during authentication.",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-118469: 389-ds-base: 389-ds-base: vlv byindex request with negative beforecount triggers integer underflow and oversized memory allocation",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-118472: 389-ds-base: 389-ds-base: vlv byvalue request with incompatible sort ordering rule triggers null pointer dereference",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-118474: 389-ds-base: 389-ds-base: simple paged results control estimate discloses access-controlled and out-of-scope entry counts",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-118866: Packagekit: packagekit: classic dnf backend allows unprivileged install-only kernel rollback via updatepackages",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-118978: Cups: denial of service through inadequate timeouts for stalled chunked http requests",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-119101: Runc: github.com/opencontainers/runc: runc: criu external mount key delimiter injection via symlink allows host path bind-mount on restore",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-119150: Uncontrolled Recursion in Elasticsearch Leading to Denial of Service",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-119327: uv: Removal of emSign root certificate",
-          "date": "2026-12-17",
-          "severity": "CRITICAL"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-119584: 389-ds-base: 389-ds-base: memory leaks in get_substring_filter() substring-filter parsing lead to unauthenticated remote denial of service",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-119614: Criu: criu: external mount key delimiter injection allows host path bind-mount on restore",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-119642: Information leakage in admin changelist via \"pk\" alias for OneToOneField",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-120378: Samba: a domain controller can crash winbindd with an invalid domain index in a group member lookup",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-120666: AES-SIV Silently Ignores Additional Authenticated Data Supplied After Plaintext",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-120667: Heap Buffer Overflow When Re-Encoding Cached ASN.1 Items Above INT_MAX",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-120972: Samba: smb reauthentication can change the user of an existing session",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-120973: Security Issue CVE-2026-120973: NULL pointer dereference vulnerability in QNdefRecord of Qt NFC impacts Qt Framework",
-          "date": "2026-12-17",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-121476: Openpgp-cert-d: following symbolic links when updating certificates enables arbitrary file modification",
-          "date": "2026-12-17",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-121477: Openpgp-cert-d: following symbolic links when reading certificates enables information disclosure",
-          "date": "2026-12-17",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-121847: 389-ds-base: 389-ds-base: replication session grants unauthorized cn=config access",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-121991: Apache HTTP Server: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-154890: odf-csi-addons-operator: odf-external-snapshotter-operator: rook-ceph-operator: odr-volsync-plugin-operator: openshift-d",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-154841: debezium-connector-mysql: unrestricted JDBC property pass-through allows a connector operator to exfiltrate Kafka Connec",
-          "date": "2026-12-17",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-127014: gstreamer: gstreamer: Memory corruption via crafted MOV/MP4 encryption metadata",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-145199: gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-145198: gstreamer1: gstreamer: denial of service through crafted MIKEY security policy data in SDP key management attributes",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-145197: gstreamer1: gstreamer: use-after-free in RTSP server request handling when a session is torn down concurrently",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-145196: gstreamer1: gstreamer: out-of-bounds read in H.264 NAL unit parser on undersized prefix and slice extension NAL units",
-          "date": "2026-12-17",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-154395: fastify: fastify: Denial of Service via HTTP/2 stream reset",
-          "date": "2026-12-16",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-154355: vllm: vllm: Denial of Service via inefficient regular expression in error message sanitizer",
-          "date": "2026-12-16",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-149802: moodle: moodle: CSRF risk in REST API write requests",
-          "date": "2026-12-14",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-149803: moodle: moodle: IDOR in quiz random question form allows viewing questions from other courses",
-          "date": "2026-12-14",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-149804: moodle: moodle: Missing capability check in question bank category selector",
-          "date": "2026-12-14",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-149805: moodle: moodle: Stored XSS risk in Moodle's TinyMCE media plugin",
-          "date": "2026-12-14",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9878-1: GStreamer vulnerability",
-          "date": "2026-12-17",
-          "severity": "UNKNOWN"
-        }
-      ]
     }
   ]
 }
