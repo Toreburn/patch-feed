@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T19:51:13.481Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-24T22:40:22.701Z",
+  "newPatches": 2,
   "patches": [
     {
       "title": "DSA-6732-1 haproxy - security update",
@@ -481,6 +481,24 @@
       "component": "PHP regression",
       "description": "USN-9888-2 fixed vulnerabilities in PHP. That fix was incomplete due\nto a missing hashtable initialization in the backported CVE-2026-151056\nfix, resulting in a regression (LP: #2193866) that caused t...",
       "link": "https://ubuntu.com/security/notices/USN-9888-3"
+    },
+    {
+      "title": "USN-9925-1: Expat vulnerability",
+      "date": "2026-12-24",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Expat",
+      "description": "It was discovered that Expat incorrectly shared element declaration\nstate between a parser and its external entity subparsers. An attacker\ncould use this issue to craft a malicious XML document that c...",
+      "link": "https://ubuntu.com/security/notices/USN-9925-1"
+    },
+    {
+      "title": "USN-9924-1: PHP vulnerability",
+      "date": "2026-12-24",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "PHP",
+      "description": "It was discovered that PHP did not properly discard unread HTTP request\nbody data before reusing persistent connections in PHP-FPM or LSAPI. An\nattacker could possibly use this issue to inject forged ...",
+      "link": "https://ubuntu.com/security/notices/USN-9924-1"
     },
     {
       "title": "DSA-6727-2 sudo - regression update",
@@ -8767,6 +8785,65 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-24T22:40:22.701Z",
+      "logs": [
+        "[INFO] apple - 7 patches, no changes",
+        "[INFO] aws - 6 patches, no changes",
+        "[INFO] chrome - 2 patches, no changes",
+        "[INFO] cisco - 1 patches, no changes",
+        "[INFO] cloudflare - 3 patches, no changes",
+        "[INFO] crowdstrike - 1 patches, no changes",
+        "[INFO] debian - 11 patches, no changes",
+        "[INFO] edge - 2 patches, no changes",
+        "[INFO] gcp - 1 patches, no changes",
+        "[INFO] github - 79 patches, no changes",
+        "[INFO] kubernetes - 1 patches, no changes",
+        "[INFO] microsoft - 500 patches, no changes",
+        "[INFO] paloalto - 7 patches, no changes",
+        "[INFO] postgresql - 1 patches, no changes",
+        "[INFO] redhat - 240 patches, no changes",
+        "[INFO] signal - 5 patches, no changes",
+        "[SUCCESS] ubuntu - 26 patches (2 new)"
+      ],
+      "newPatchCount": 2,
+      "totalPatches": 893,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 17,
+      "vendors": [
+        "debian",
+        "microsoft",
+        "paloalto",
+        "ubuntu",
+        "gcp",
+        "github",
+        "redhat",
+        "aws",
+        "cloudflare",
+        "apple",
+        "cisco",
+        "edge",
+        "kubernetes",
+        "chrome",
+        "crowdstrike",
+        "postgresql",
+        "signal"
+      ],
+      "newPatches": [
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9925-1: Expat vulnerability",
+          "date": "2026-12-24",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "ubuntu",
+          "title": "USN-9924-1: PHP vulnerability",
+          "date": "2026-12-24",
+          "severity": "UNKNOWN"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-24T19:51:13.481Z",
       "logs": [
@@ -17727,58 +17804,6 @@
           "severity": "UNKNOWN"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-17T18:52:05.365Z",
-      "logs": [
-        "[INFO] apple - 5 patches, no changes",
-        "[INFO] aws - 12 patches, no changes",
-        "[INFO] chrome - 3 patches, no changes",
-        "[INFO] cisco - 5 patches, no changes",
-        "[INFO] cloudflare - 4 patches, no changes",
-        "[INFO] crowdstrike - 1 patches, no changes",
-        "[INFO] debian - 13 patches, no changes",
-        "[INFO] edge - 2 patches, no changes",
-        "[INFO] fortinet - 1 patches, no changes",
-        "[INFO] gcp - 1 patches, no changes",
-        "[INFO] github - 72 patches, no changes",
-        "[INFO] gitlab - 1 patches, no changes",
-        "[INFO] kubernetes - 1 patches, no changes",
-        "[INFO] microsoft - 450 patches, no changes",
-        "[INFO] oracle-db - 1 patches, no changes",
-        "[INFO] paloalto - 5 patches, no changes",
-        "[INFO] postgresql - 5 patches, no changes",
-        "[INFO] redhat - 539 patches, no changes",
-        "[INFO] signal - 3 patches, no changes",
-        "[INFO] ubuntu - 46 patches, no changes"
-      ],
-      "newPatchCount": 0,
-      "totalPatches": 1170,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 20,
-      "vendors": [
-        "microsoft",
-        "redhat",
-        "ubuntu",
-        "aws",
-        "cisco",
-        "cloudflare",
-        "debian",
-        "github",
-        "kubernetes",
-        "chrome",
-        "edge",
-        "gitlab",
-        "oracle-db",
-        "paloalto",
-        "postgresql",
-        "signal",
-        "apple",
-        "crowdstrike",
-        "fortinet",
-        "gcp"
-      ],
-      "newPatches": []
     }
   ]
 }
