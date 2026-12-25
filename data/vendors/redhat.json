@@ -1,16 +1,49 @@
 {
   "vendor": "redhat",
-  "lastUpdated": "2026-12-24T22:38:49.018Z",
+  "lastUpdated": "2026-12-25T05:24:21.283Z",
   "health": {
-    "lastFetchAttempt": "2026-12-24T22:38:49.017Z",
+    "lastFetchAttempt": "2026-12-25T05:24:21.283Z",
     "lastFetchResult": "ok",
-    "lastFetchParsedItems": 321,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-12-24T22:38:49.017Z",
+    "lastFetchParsedItems": 251,
+    "lastFetchNewPatches": 11,
+    "lastSuccessWithData": "2026-12-25T05:24:21.283Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "CVE-2026-159548: ptp-operator: ptp-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+      "date": "2026-12-24",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "ptp-operator: ptp-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-159548.json",
+      "cve": "CVE-2026-159548",
+      "cvss": 8.8
+    },
+    {
+      "title": "CVE-2026-159594: bluez: BlueZ: Heap Buffer Overflow in `encode_pdu()` via integer overflow",
+      "date": "2026-12-24",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "bluez: BlueZ: Heap Buffer Overflow in `encode_pdu()` via integer overflow",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-159594.json",
+      "cve": "CVE-2026-159594",
+      "cvss": 7.4
+    },
+    {
+      "title": "CVE-2026-159595: bluez: BlueZ: sdp_gen_record_pdu()` two-pass SDP record serializer heap-based buffer overflow",
+      "date": "2026-12-24",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "bluez: BlueZ: sdp_gen_record_pdu()` two-pass SDP record serializer heap-based buffer overflow",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-159595.json",
+      "cve": "CVE-2026-159595",
+      "cvss": 5.8
+    },
     {
       "title": "CVE-2026-157696: kernel: kernel: Memory corruption via non-atomic page table updates in mremap",
       "date": "2026-12-23",
@@ -120,6 +153,61 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-14284.json",
       "cve": "CVE-2026-14284",
       "cvss": 9.8
+    },
+    {
+      "title": "CVE-2026-120759: hdf5: hdf5: Denial of Service via out-of-bounds read in binary export",
+      "date": "2026-12-23",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "hdf5: hdf5: Denial of Service via out-of-bounds read in binary export",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-120759.json",
+      "cve": "CVE-2026-120759",
+      "cvss": 6.1
+    },
+    {
+      "title": "CVE-2026-158904: rsyslog: Unauthenticated remote DoS in TCP input modules via malformed octet-counted frames",
+      "date": "2026-12-23",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rsyslog: Unauthenticated remote DoS in TCP input modules via malformed octet-counted frames",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-158904.json",
+      "cve": "CVE-2026-158904",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-158905: rsyslog: Overlong fractional seconds in a timestamp injects a raw character into log output and can stop rsyslog with om",
+      "date": "2026-12-23",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rsyslog: Overlong fractional seconds in a timestamp injects a raw character into log output and can stop rsyslog with ommongodb",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-158905.json",
+      "cve": "CVE-2026-158905",
+      "cvss": 4.8
+    },
+    {
+      "title": "CVE-2026-158906: rsyslog: imptcp ignores $AllowedSender TCP directive, allowing unauthorized log injection",
+      "date": "2026-12-23",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rsyslog: imptcp ignores $AllowedSender TCP directive, allowing unauthorized log injection",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-158906.json",
+      "cve": "CVE-2026-158906",
+      "cvss": 5.3
+    },
+    {
+      "title": "CVE-2026-158907: rsyslog: use-after-free in RainerScript `call` statement handling via config-load statement removal",
+      "date": "2026-12-23",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rsyslog: use-after-free in RainerScript `call` statement handling via config-load statement removal",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-158907.json",
+      "cve": "CVE-2026-158907",
+      "cvss": 5.9
     },
     {
       "title": "CVE-2026-116077: ai-gateway-payload-processing: ai-gateway-payload-processing: Cluster-wide secrets get/list/watch granted by default (mu",
@@ -1519,6 +1607,28 @@
       "cvss": 7.8
     },
     {
+      "title": "CVE-2026-157866: libvncserver: heap-based buffer overflow in tight encoder",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "libvncserver: heap-based buffer overflow in tight encoder",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-157866.json",
+      "cve": "CVE-2026-157866",
+      "cvss": 8.8
+    },
+    {
+      "title": "CVE-2026-157950: quarkus-mcp-server-http: quarkus-mcp-server-http: predictable IDs allow transient connection hijacking",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quarkus-mcp-server-http: quarkus-mcp-server-http: predictable IDs allow transient connection hijacking",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-157950.json",
+      "cve": "CVE-2026-157950",
+      "cvss": 8.8
+    },
+    {
       "title": "CVE-2026-156656: libcomps: libcomps: crash via use-after-free in radix-tree key deletion",
       "date": "2026-12-21",
       "severity": "LOW",
@@ -2650,6 +2760,17 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-132500.json",
       "cve": "CVE-2026-132500",
       "cvss": 8.8
+    },
+    {
+      "title": "CVE-2026-155336: vim: Vim: Denial of service via out-of-bounds memory read in spell file processing",
+      "date": "2026-12-18",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "vim: Vim: Denial of service via out-of-bounds memory read in spell file processing",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-155336.json",
+      "cve": "CVE-2026-155336",
+      "cvss": 5.5
     },
     {
       "title": "CVE-2026-154890: odf-csi-addons-operator: odf-external-snapshotter-operator: rook-ceph-operator: odr-volsync-plugin-operator: openshift-d",
