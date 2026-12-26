@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T05:06:51.922Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-26T05:22:24.057Z",
+  "newPatches": 1,
   "patches": [
     {
       "title": "CVE-2023-54428: Graphviz before 16.1.1 Use-After-Free via flat_reorder in makeflatedge",
@@ -462,6 +462,17 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-159686.json",
       "cve": "CVE-2026-159686",
       "cvss": 3.6
+    },
+    {
+      "title": "CVE-2026-159352: gdal: heap-based buffer overflow in NCDFGet1DVar()",
+      "date": "2026-12-25",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "gdal: heap-based buffer overflow in NCDFGet1DVar()",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-159352.json",
+      "cve": "CVE-2026-159352",
+      "cvss": 8.8
     },
     {
       "title": "USN-9926-1: Anacron vulnerability",
@@ -6963,6 +6974,49 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-26T05:22:24.057Z",
+      "logs": [
+        "[INFO] apple - 7 patches, no changes",
+        "[INFO] aws - 2 patches, no changes",
+        "[INFO] cisco - 1 patches, no changes",
+        "[INFO] cloudflare - 3 patches, no changes",
+        "[INFO] debian - 11 patches, no changes",
+        "[INFO] edge - 1 patches, no changes",
+        "[INFO] gcp - 1 patches, no changes",
+        "[INFO] github - 69 patches, no changes",
+        "[INFO] microsoft - 400 patches, no changes",
+        "[INFO] paloalto - 3 patches, no changes",
+        "[SUCCESS] redhat - 188 patches (1 new)",
+        "[INFO] ubuntu - 23 patches, no changes"
+      ],
+      "newPatchCount": 1,
+      "totalPatches": 709,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 12,
+      "vendors": [
+        "microsoft",
+        "redhat",
+        "ubuntu",
+        "debian",
+        "paloalto",
+        "gcp",
+        "github",
+        "aws",
+        "cloudflare",
+        "apple",
+        "cisco",
+        "edge"
+      ],
+      "newPatches": [
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-159352: gdal: heap-based buffer overflow in NCDFGet1DVar()",
+          "date": "2026-12-25",
+          "severity": "HIGH"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-26T05:06:51.922Z",
       "logs": [
@@ -14808,58 +14862,6 @@
           "severity": "HIGH"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-19T04:28:15.610Z",
-      "logs": [
-        "[INFO] apple - 5 patches, no changes",
-        "[INFO] aws - 17 patches, no changes",
-        "[INFO] chrome - 6 patches, no changes",
-        "[INFO] cisco - 7 patches, no changes",
-        "[INFO] cloudflare - 3 patches, no changes",
-        "[INFO] crowdstrike - 1 patches, no changes",
-        "[INFO] debian - 15 patches, no changes",
-        "[INFO] edge - 4 patches, no changes",
-        "[INFO] fortinet - 1 patches, no changes",
-        "[INFO] github - 31 patches, no changes",
-        "[INFO] gitlab - 1 patches, no changes",
-        "[INFO] kubernetes - 1 patches, no changes",
-        "[INFO] microsoft - 400 patches, no changes",
-        "[INFO] nodejs - 1 patches, no changes",
-        "[INFO] oracle-db - 1 patches, no changes",
-        "[INFO] paloalto - 4 patches, no changes",
-        "[INFO] postgresql - 5 patches, no changes",
-        "[INFO] redhat - 545 patches, no changes",
-        "[INFO] signal - 7 patches, no changes",
-        "[INFO] ubuntu - 51 patches, no changes"
-      ],
-      "newPatchCount": 0,
-      "totalPatches": 1106,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 20,
-      "vendors": [
-        "chrome",
-        "edge",
-        "github",
-        "microsoft",
-        "paloalto",
-        "postgresql",
-        "signal",
-        "ubuntu",
-        "aws",
-        "cisco",
-        "debian",
-        "nodejs",
-        "redhat",
-        "cloudflare",
-        "kubernetes",
-        "gitlab",
-        "oracle-db",
-        "apple",
-        "crowdstrike",
-        "fortinet"
-      ],
-      "newPatches": []
     }
   ]
 }
