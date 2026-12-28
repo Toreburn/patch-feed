@@ -1,16 +1,93 @@
 {
   "vendor": "redhat",
-  "lastUpdated": "2026-12-28T05:40:03.897Z",
+  "lastUpdated": "2026-12-28T16:00:25.425Z",
   "health": {
-    "lastFetchAttempt": "2026-12-28T05:40:03.897Z",
+    "lastFetchAttempt": "2026-12-28T16:00:25.425Z",
     "lastFetchResult": "ok",
-    "lastFetchParsedItems": 184,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-12-28T05:40:03.897Z",
+    "lastFetchParsedItems": 193,
+    "lastFetchNewPatches": 9,
+    "lastSuccessWithData": "2026-12-28T16:00:25.425Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "CVE-2026-48841: uriparser: uriparser: Unsafe memory allocation via query size calculation integer overflow",
+      "date": "2026-12-27",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "uriparser: uriparser: Unsafe memory allocation via query size calculation integer overflow",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-48841.json",
+      "cve": "CVE-2026-48841",
+      "cvss": 4.8
+    },
+    {
+      "title": "CVE-2026-160641: vim: Vim: Arbitrary command execution via unescaped import paths in filetype plugin",
+      "date": "2026-12-27",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "vim: Vim: Arbitrary command execution via unescaped import paths in filetype plugin",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-160641.json",
+      "cve": "CVE-2026-160641",
+      "cvss": 5.8
+    },
+    {
+      "title": "CVE-2026-160593: vim: Vim: Arbitrary command execution via unescaped file names in netrw",
+      "date": "2026-12-27",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "vim: Vim: Arbitrary command execution via unescaped file names in netrw",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-160593.json",
+      "cve": "CVE-2026-160593",
+      "cvss": 5.8
+    },
+    {
+      "title": "CVE-2026-160592: vim: Vim: arbitrary command execution via improper directory name handling",
+      "date": "2026-12-27",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "vim: Vim: arbitrary command execution via improper directory name handling",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-160592.json",
+      "cve": "CVE-2026-160592",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-160589: vim: vim: Arbitrary code execution via unescaped directory paths in Cucumber plugin",
+      "date": "2026-12-27",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "vim: vim: Arbitrary code execution via unescaped directory paths in Cucumber plugin",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-160589.json",
+      "cve": "CVE-2026-160589",
+      "cvss": 5.8
+    },
+    {
+      "title": "CVE-2026-160590: vim: Vim: Arbitrary command execution via unescaped directory paths in Ruby filetype plugin",
+      "date": "2026-12-27",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "vim: Vim: Arbitrary command execution via unescaped directory paths in Ruby filetype plugin",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-160590.json",
+      "cve": "CVE-2026-160590",
+      "cvss": 5.8
+    },
+    {
+      "title": "CVE-2026-160591: vim: Vim: Arbitrary command execution via key codes set from a modeline",
+      "date": "2026-12-27",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "vim: Vim: Arbitrary command execution via key codes set from a modeline",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-160591.json",
+      "cve": "CVE-2026-160591",
+      "cvss": 7.8
+    },
     {
       "title": "CVE-2026-159686: gcc: gcc: FPSCR register corruption and leakage across the TrustZone-M boundary (Armv8.0-M, Armv8.1-M)",
       "date": "2026-12-25",
@@ -1660,6 +1737,28 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-157950.json",
       "cve": "CVE-2026-157950",
       "cvss": 8.8
+    },
+    {
+      "title": "CVE-2026-146388: kernel: tun: clear the socket file pointer on release to fix a struct file UAF",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Kernel",
+      "description": "kernel: tun: clear the socket file pointer on release to fix a struct file UAF",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-146388.json",
+      "cve": "CVE-2026-146388",
+      "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-157425: kernel: scsi: target: iscsi: Queue login_work under sk_callback_lock",
+      "date": "2026-12-22",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Kernel",
+      "description": "kernel: scsi: target: iscsi: Queue login_work under sk_callback_lock",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-157425.json",
+      "cve": "CVE-2026-157425",
+      "cvss": 7.5
     },
     {
       "title": "CVE-2026-156656: libcomps: libcomps: crash via use-after-free in radix-tree key deletion",

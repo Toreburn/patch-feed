@@ -1,16 +1,61 @@
 {
   "vendor": "ubuntu",
-  "lastUpdated": "2026-12-28T05:40:43.440Z",
+  "lastUpdated": "2026-12-28T16:00:51.314Z",
   "health": {
-    "lastFetchAttempt": "2026-12-28T05:40:43.440Z",
+    "lastFetchAttempt": "2026-12-28T16:00:51.314Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 10,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-12-28T05:40:43.440Z",
+    "lastFetchNewPatches": 5,
+    "lastSuccessWithData": "2026-12-28T16:00:51.314Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "USN-9929-1: curl regression",
+      "date": "2026-12-28",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "curl regression",
+      "description": "USN-8670-2 and USN-8487-1 fixed vulnerabilities in curl. Those updates\ncontained incomplete fixes: the CVE-2026-8932 fix for Ubuntu 22.04 LTS\ndid not compare all client certificate settings when a con...",
+      "link": "https://ubuntu.com/security/notices/USN-9929-1"
+    },
+    {
+      "title": "USN-8171-2: Vim regression",
+      "date": "2026-12-28",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Vim regression",
+      "description": "USN-8171-1 fixed vulnerabilities in Vim. That fix was incomplete in\nUbuntu 22.04 LTS because the mapset() function was still allowed in\nsecure mode and in the sandbox, resulting in a regression. This ...",
+      "link": "https://ubuntu.com/security/notices/USN-8171-2"
+    },
+    {
+      "title": "USN-9064-3: Pillow regression",
+      "date": "2026-12-28",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "Pillow regression",
+      "description": "USN-9064-1 fixed vulnerabilities in Pillow. In Ubuntu 22.04 LTS, the fix\nfor CVE-2026-112901 was incomplete due to a missing patch hunk: the\nvulnerable XBM header parser remained, so opening a small c...",
+      "link": "https://ubuntu.com/security/notices/USN-9064-3"
+    },
+    {
+      "title": "USN-9888-4: PHP regression",
+      "date": "2026-12-28",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "PHP regression",
+      "description": "USN-9888-1 fixed vulnerabilities in PHP. That fix was incomplete due to\nthe CVE-2026-150728 backport missing the session ID validation in\next/session/mod_files.c, resulting in the files session handle...",
+      "link": "https://ubuntu.com/security/notices/USN-9888-4"
+    },
+    {
+      "title": "USN-9928-1: Sudo vulnerabilities",
+      "date": "2026-12-28",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "Sudo vulnerabilities",
+      "description": "It was discovered that Sudo incorrectly handled the cleanup of command\nintercept closures when intercept mode was enabled. A local attacker\ncould use this issue to cause Sudo to crash, leading to a de...",
+      "link": "https://ubuntu.com/security/notices/USN-9928-1"
+    },
     {
       "title": "USN-9926-1: Anacron vulnerability",
       "date": "2026-12-25",
