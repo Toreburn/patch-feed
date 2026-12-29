@@ -1,7 +1,216 @@
 {
-  "lastUpdated": "2026-12-29T00:31:31.095Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-29T01:40:17.843Z",
+  "newPatches": 24,
   "patches": [
+    {
+      "title": "DSA-6735-1 mariadb - security update",
+      "date": "2026-12-28",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "mariadb",
+      "description": "Several vulnerabilities have been discovered in the MariaDB database server, which could result in (post authentication) remote code execution, server takeover via replication component, or denial of ...",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00659.html",
+      "cve": "",
+      "cves": []
+    },
+    {
+      "title": "DSA-6734-1 condor - security update",
+      "date": "2026-12-28",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "condor",
+      "description": "Multiple security vulnerabilities were discovered in HTCondor, a distributed workload management system, which could result in impersonation attacks, denial of service or privilege escalation. https:/...",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00658.html",
+      "cve": "",
+      "cves": []
+    },
+    {
+      "title": "Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+      "date": "2026-12-28",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "node-forge",
+      "description": "Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+      "link": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
+      "cve": "CVE-2026-159116",
+      "cvss": 5.9
+    },
+    {
+      "title": "Forge: Host name check of forge.http ignores the names in subjectAltName",
+      "date": "2026-12-28",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "node-forge",
+      "description": "Forge: Host name check of forge.http ignores the names in subjectAltName",
+      "link": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+      "cve": "CVE-2026-159117",
+      "cvss": 7.4
+    },
+    {
+      "title": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+      "date": "2026-12-28",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "node-forge",
+      "description": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+      "link": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+      "cve": "CVE-2026-161164",
+      "cvss": 7.4
+    },
+    {
+      "title": "Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+      "date": "2026-12-28",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "node-forge",
+      "description": "Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+      "link": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw",
+      "cve": "CVE-2026-159118",
+      "cvss": 3.7
+    },
+    {
+      "title": "TYPO3 CMS: Information Disclosure in Form Framework",
+      "date": "2026-12-28",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "typo3/cms-form, typo3/cms-form, typo3/cms-form",
+      "description": "TYPO3 CMS: Information Disclosure in Form Framework",
+      "link": "https://github.com/advisories/GHSA-98gj-8653-gqjx",
+      "cve": "CVE-2026-125160",
+      "cvss": null
+    },
+    {
+      "title": "Validator has remote code execution in the checker service through request-supplied schemas",
+      "date": "2026-12-28",
+      "severity": "CRITICAL",
+      "vendor": "github",
+      "component": "nu.validator:validator, vnu-jar",
+      "description": "Validator has remote code execution in the checker service through request-supplied schemas",
+      "link": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+      "cve": "CVE-2026-161211",
+      "cvss": 9.8
+    },
+    {
+      "title": "Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+      "date": "2026-12-28",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "node-forge",
+      "description": "Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+      "link": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
+      "cve": "CVE-2026-159119",
+      "cvss": 5.9
+    },
+    {
+      "title": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+      "date": "2026-12-28",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "@tapflowio/relay, tapflow",
+      "description": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+      "link": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+      "cve": "CVE-2026-161183",
+      "cvss": 7.5
+    },
+    {
+      "title": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+      "date": "2026-12-28",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "python-arango-async",
+      "description": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+      "link": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+      "cve": "CVE-2026-161175",
+      "cvss": 8.8
+    },
+    {
+      "title": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+      "date": "2026-12-28",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "mantisbt/mantisbt",
+      "description": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+      "link": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9",
+      "cve": "CVE-2026-161173",
+      "cvss": 6.5
+    },
+    {
+      "title": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+      "date": "2026-12-28",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "mantisbt/mantisbt",
+      "description": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+      "link": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf",
+      "cve": "CVE-2026-161167",
+      "cvss": null
+    },
+    {
+      "title": "MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
+      "date": "2026-12-28",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "mantisbt/mantisbt",
+      "description": "MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
+      "link": "https://github.com/advisories/GHSA-9p8q-vwgp-hx32",
+      "cve": "CVE-2026-161172",
+      "cvss": null
+    },
+    {
+      "title": "MantisBT: Custom-field write-access control bypass via group actions",
+      "date": "2026-12-28",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "mantisbt/mantisbt",
+      "description": "MantisBT: Custom-field write-access control bypass via group actions",
+      "link": "https://github.com/advisories/GHSA-5xh9-366r-7965",
+      "cve": "CVE-2026-161168",
+      "cvss": null
+    },
+    {
+      "title": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+      "date": "2026-12-28",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "tapflow, @tapflowio/relay",
+      "description": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+      "link": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+      "cve": "CVE-2026-161176",
+      "cvss": 7.5
+    },
+    {
+      "title": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+      "date": "2026-12-28",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "@tapflowio/relay, tapflow",
+      "description": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+      "link": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
+      "cve": "CVE-2026-161177",
+      "cvss": 4.3
+    },
+    {
+      "title": "Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+      "date": "2026-12-28",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "node-forge",
+      "description": "Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+      "link": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq",
+      "cve": "CVE-2026-159084",
+      "cvss": 3.7
+    },
+    {
+      "title": "Forge: Certificates can be changed without invalidating their signature through another encoding",
+      "date": "2026-12-28",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "node-forge",
+      "description": "Forge: Certificates can be changed without invalidating their signature through another encoding",
+      "link": "https://github.com/advisories/GHSA-4f24-j528-49r3",
+      "cve": "CVE-2026-159115",
+      "cvss": 3.7
+    },
     {
       "title": "ADV260002: Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
       "date": "2026-12-28",
@@ -451,6 +660,61 @@
       "component": "Multiple Microsoft Products",
       "description": "Security update for CVE-2026-122218",
       "link": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122218"
+    },
+    {
+      "title": "CVE-2026-160825: pdf-reader: pdf-reader: Denial of Service via improper handling of compressed LZW data",
+      "date": "2026-12-28",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "pdf-reader: pdf-reader: Denial of Service via improper handling of compressed LZW data",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-160825.json",
+      "cve": "CVE-2026-160825",
+      "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-154398: mod_perl: Apache2::Status: arbitrary file overwrite through B::Xref option injection (noh_xref)",
+      "date": "2026-12-28",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "mod_perl: Apache2::Status: arbitrary file overwrite through B::Xref option injection (noh_xref)",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-154398.json",
+      "cve": "CVE-2026-154398",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-154397: mod_perl: Apache2::Status: shell command injection in the dot pipe (noh_b_graph)",
+      "date": "2026-12-28",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "mod_perl: Apache2::Status: shell command injection in the dot pipe (noh_b_graph)",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-154397.json",
+      "cve": "CVE-2026-154397",
+      "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-154396: mod_perl: Apache2::Status: Perl code execution through B::Concise option injection (noh_b_terse)",
+      "date": "2026-12-28",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "mod_perl: Apache2::Status: Perl code execution through B::Concise option injection (noh_b_terse)",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-154396.json",
+      "cve": "CVE-2026-154396",
+      "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-151086: mod_perl: heap buffer overflow in Apache2::RequestRec::read() with negative LENGTH",
+      "date": "2026-12-28",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "mod_perl: heap buffer overflow in Apache2::RequestRec::read() with negative LENGTH",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151086.json",
+      "cve": "CVE-2026-151086",
+      "cvss": 8.1
     },
     {
       "title": "USN-9929-1: curl regression",
@@ -3324,6 +3588,177 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-29T01:40:17.843Z",
+      "logs": [
+        "[SUCCESS] debian - 6 patches (2 new)",
+        "[INFO] gcp - 1 patches, no changes",
+        "[SUCCESS] github - 20 patches (17 new)",
+        "[INFO] microsoft - 300 patches, no changes",
+        "[INFO] paloalto - 3 patches, no changes",
+        "[SUCCESS] redhat - 33 patches (5 new)",
+        "[INFO] ubuntu - 21 patches, no changes"
+      ],
+      "newPatchCount": 24,
+      "totalPatches": 384,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 7,
+      "vendors": [
+        "debian",
+        "github",
+        "microsoft",
+        "redhat",
+        "ubuntu",
+        "paloalto",
+        "gcp"
+      ],
+      "newPatches": [
+        {
+          "vendor": "debian",
+          "title": "DSA-6735-1 mariadb - security update",
+          "date": "2026-12-28",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "debian",
+          "title": "DSA-6734-1 condor - security update",
+          "date": "2026-12-28",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "github",
+          "title": "Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+          "date": "2026-12-28",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Forge: Host name check of forge.http ignores the names in subjectAltName",
+          "date": "2026-12-28",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+          "date": "2026-12-28",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+          "date": "2026-12-28",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "TYPO3 CMS: Information Disclosure in Form Framework",
+          "date": "2026-12-28",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Validator has remote code execution in the checker service through request-supplied schemas",
+          "date": "2026-12-28",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "github",
+          "title": "Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+          "date": "2026-12-28",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+          "date": "2026-12-28",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+          "date": "2026-12-28",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+          "date": "2026-12-28",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+          "date": "2026-12-28",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
+          "date": "2026-12-28",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "MantisBT: Custom-field write-access control bypass via group actions",
+          "date": "2026-12-28",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+          "date": "2026-12-28",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+          "date": "2026-12-28",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+          "date": "2026-12-28",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "Forge: Certificates can be changed without invalidating their signature through another encoding",
+          "date": "2026-12-28",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-160825: pdf-reader: pdf-reader: Denial of Service via improper handling of compressed LZW data",
+          "date": "2026-12-28",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-154398: mod_perl: Apache2::Status: arbitrary file overwrite through B::Xref option injection (noh_xref)",
+          "date": "2026-12-28",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-154397: mod_perl: Apache2::Status: shell command injection in the dot pipe (noh_b_graph)",
+          "date": "2026-12-28",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-154396: mod_perl: Apache2::Status: Perl code execution through B::Concise option injection (noh_b_terse)",
+          "date": "2026-12-28",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-151086: mod_perl: heap buffer overflow in Apache2::RequestRec::read() with negative LENGTH",
+          "date": "2026-12-28",
+          "severity": "HIGH"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-29T00:31:31.095Z",
       "logs": [
@@ -10217,67 +10652,6 @@
         "oracle-db"
       ],
       "newPatches": []
-    },
-    {
-      "timestamp": "2026-12-21T04:56:26.885Z",
-      "logs": [
-        "[INFO] aws - 19 patches, no changes",
-        "[INFO] chrome - 6 patches, no changes",
-        "[INFO] cisco - 6 patches, no changes",
-        "[INFO] cloudflare - 2 patches, no changes",
-        "[INFO] crowdstrike - 1 patches, no changes",
-        "[INFO] debian - 10 patches, no changes",
-        "[SUCCESS] edge - 4 patches (1 new)",
-        "[INFO] github - 28 patches, no changes",
-        "[INFO] gitlab - 1 patches, no changes",
-        "[INFO] kubernetes - 2 patches, no changes",
-        "[INFO] microsoft - 500 patches, no changes",
-        "[INFO] nodejs - 1 patches, no changes",
-        "[INFO] oracle-db - 1 patches, no changes",
-        "[INFO] paloalto - 5 patches, no changes",
-        "[INFO] postgresql - 3 patches, no changes",
-        "[SUCCESS] redhat - 553 patches (1 new)",
-        "[INFO] signal - 9 patches, no changes",
-        "[INFO] ubuntu - 41 patches, no changes"
-      ],
-      "newPatchCount": 2,
-      "totalPatches": 1192,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 18,
-      "vendors": [
-        "edge",
-        "debian",
-        "microsoft",
-        "redhat",
-        "kubernetes",
-        "paloalto",
-        "aws",
-        "chrome",
-        "crowdstrike",
-        "github",
-        "postgresql",
-        "signal",
-        "ubuntu",
-        "cisco",
-        "nodejs",
-        "cloudflare",
-        "gitlab",
-        "oracle-db"
-      ],
-      "newPatches": [
-        {
-          "vendor": "edge",
-          "title": "Microsoft Edge Security Update - December 21, 2026",
-          "date": "2026-12-21",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-156220: httpd: httpd: Denial of Service via null pointer dereference in find_proto",
-          "date": "2026-12-20",
-          "severity": "MEDIUM"
-        }
-      ]
     }
   ]
 }
