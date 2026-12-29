@@ -1,16 +1,46 @@
 {
   "vendor": "signal",
-  "lastUpdated": "2026-12-29T14:48:29.442Z",
+  "lastUpdated": "2026-12-29T23:19:06.189Z",
   "health": {
-    "lastFetchAttempt": "2026-12-29T14:48:29.441Z",
-    "lastFetchResult": "empty",
-    "lastFetchParsedItems": 0,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-12-25T05:24:29.097Z",
-    "consecutiveEmptyFetches": 12,
+    "lastFetchAttempt": "2026-12-29T23:19:06.189Z",
+    "lastFetchResult": "ok",
+    "lastFetchParsedItems": 2,
+    "lastFetchNewPatches": 2,
+    "lastSuccessWithData": "2026-12-29T23:19:06.189Z",
+    "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "OpenTelemetry Go: Malformed OTLP exporter headers can disclose credentials in application logs",
+      "date": "2026-12-29",
+      "severity": "MEDIUM",
+      "vendor": "signal",
+      "component": "Signal",
+      "description": "## Summary\n\nDuring OTLP exporter configuration, malformed header settings can place credentials in diagnostic output. In `otlploggrpc` and `otlploghttp`, one malformed entry in `OTEL_EXPORTER_OTLP_HEA",
+      "link": "https://github.com/advisories/GHSA-g3pw-h497-xqr9",
+      "cves": [
+        "CVE-2026-162195"
+      ],
+      "platform": [
+        "All Platforms"
+      ]
+    },
+    {
+      "title": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
+      "date": "2026-12-29",
+      "severity": "LOW",
+      "vendor": "signal",
+      "component": "Signal",
+      "description": "### Summary\n\nAffected package: npm tar (node-tar). Runtime-tested: 4.4.19, 5.0.11, 6.1.15, 8.1.0 (HEAD d91968321ecaed7a2d014465a919a16898beb627). When an old-GNU sparse header (typeflag 'S') has isext",
+      "link": "https://github.com/advisories/GHSA-hjrx-998g-jwmr",
+      "cves": [
+        "CVE-2026-162095"
+      ],
+      "platform": [
+        "All Platforms"
+      ]
+    },
     {
       "title": "Signal Desktop v8.40.0-beta.3",
       "date": "2026-12-18",

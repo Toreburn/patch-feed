@@ -1,12 +1,12 @@
 {
   "vendor": "ubuntu",
-  "lastUpdated": "2026-12-29T14:48:39.946Z",
+  "lastUpdated": "2026-12-29T23:19:28.392Z",
   "health": {
-    "lastFetchAttempt": "2026-12-29T14:48:39.946Z",
+    "lastFetchAttempt": "2026-12-29T23:19:28.392Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 10,
-    "lastFetchNewPatches": 3,
-    "lastSuccessWithData": "2026-12-29T14:48:39.946Z",
+    "lastFetchNewPatches": 4,
+    "lastSuccessWithData": "2026-12-29T23:19:28.392Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
@@ -37,6 +37,42 @@
       "component": "rsyslog",
       "description": "It was discovered that rsyslog did not verify that a login session's\nterminal path referred to a terminal before writing messages to it.\nUnder certain circumstances, an authenticated local user could ...",
       "link": "https://ubuntu.com/security/notices/USN-9930-1"
+    },
+    {
+      "title": "USN-9935-1: UKUI Control Center vulnerability",
+      "date": "2026-12-29",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "UKUI Control Center",
+      "description": "It was discovered that UKUI Control Center did not properly validate the\nproxy host and port parameters of its setaptproxy D-Bus method. A local\nattacker could use this issue to inject arbitrary confi...",
+      "link": "https://ubuntu.com/security/notices/USN-9935-1"
+    },
+    {
+      "title": "USN-9934-1: cryptsetup vulnerabilities",
+      "date": "2026-12-29",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "cryptsetup vulnerabilities",
+      "description": "It was discovered that cryptsetup did not properly bound the length of\nvolume keys in its OPAL self-encrypting drive support. An attacker could\nuse this issue to cause a heap buffer overflow and execu...",
+      "link": "https://ubuntu.com/security/notices/USN-9934-1"
+    },
+    {
+      "title": "USN-9927-1: SQLite vulnerabilities",
+      "date": "2026-12-29",
+      "severity": "LOW",
+      "vendor": "ubuntu",
+      "component": "SQLite vulnerabilities",
+      "description": "It was discovered that SQLite incorrectly handled certain NEAR queries in\nthe FTS5 extension when a large page size was configured, leading to a\nheap buffer overflow. An attacker could possibly use th...",
+      "link": "https://ubuntu.com/security/notices/USN-9927-1"
+    },
+    {
+      "title": "USN-9933-1: HTCondor vulnerabilities",
+      "date": "2026-12-29",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "HTCondor vulnerabilities",
+      "description": "Several security issues were discovered in HTCondor. (LP: #2193503)\n\nIt was discovered that HTCondor did not properly enforce restricted\nIDToken authorizations. An authenticated attacker could possibl...",
+      "link": "https://ubuntu.com/security/notices/USN-9933-1"
     },
     {
       "title": "USN-9929-1: curl regression",
