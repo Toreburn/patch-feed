@@ -1,16 +1,43 @@
 {
   "vendor": "ubuntu",
-  "lastUpdated": "2026-12-29T01:39:19.812Z",
+  "lastUpdated": "2026-12-29T14:48:39.946Z",
   "health": {
-    "lastFetchAttempt": "2026-12-29T01:39:19.812Z",
+    "lastFetchAttempt": "2026-12-29T14:48:39.946Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 10,
-    "lastFetchNewPatches": 0,
-    "lastSuccessWithData": "2026-12-29T01:39:19.812Z",
+    "lastFetchNewPatches": 3,
+    "lastSuccessWithData": "2026-12-29T14:48:39.946Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "USN-9932-1: CharLS vulnerability",
+      "date": "2026-12-29",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "CharLS",
+      "description": "It was discovered that CharLS incorrectly handled custom coding\nparameters when processing JPEG-LS images. An attacker could possibly\nuse a specially crafted image to cause an application using CharLS...",
+      "link": "https://ubuntu.com/security/notices/USN-9932-1"
+    },
+    {
+      "title": "USN-9931-1: libjxl vulnerability",
+      "date": "2026-12-29",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "libjxl",
+      "description": "It was discovered that libjxl did not properly clear decoder output\nstate when processing multiple frames or reusing a decoder. If an\napplication processed a specially crafted JPEG XL image, an attack...",
+      "link": "https://ubuntu.com/security/notices/USN-9931-1"
+    },
+    {
+      "title": "USN-9930-1: rsyslog vulnerability",
+      "date": "2026-12-29",
+      "severity": "UNKNOWN",
+      "vendor": "ubuntu",
+      "component": "rsyslog",
+      "description": "It was discovered that rsyslog did not verify that a login session's\nterminal path referred to a terminal before writing messages to it.\nUnder certain circumstances, an authenticated local user could ...",
+      "link": "https://ubuntu.com/security/notices/USN-9930-1"
+    },
     {
       "title": "USN-9929-1: curl regression",
       "date": "2026-12-28",
