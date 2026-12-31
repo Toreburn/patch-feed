@@ -1,16 +1,93 @@
 {
   "vendor": "github",
-  "lastUpdated": "2026-12-30T23:26:39.951Z",
+  "lastUpdated": "2026-12-31T05:45:50.097Z",
   "health": {
-    "lastFetchAttempt": "2026-12-30T23:26:39.951Z",
+    "lastFetchAttempt": "2026-12-31T05:45:50.097Z",
     "lastFetchResult": "ok",
     "lastFetchParsedItems": 50,
-    "lastFetchNewPatches": 16,
-    "lastSuccessWithData": "2026-12-30T23:26:39.951Z",
+    "lastFetchNewPatches": 7,
+    "lastSuccessWithData": "2026-12-31T05:45:50.097Z",
     "consecutiveEmptyFetches": 0,
     "error": null
   },
   "patches": [
+    {
+      "title": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+      "date": "2026-12-31",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "glob",
+      "description": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+      "link": "https://github.com/advisories/GHSA-w4g8-mp59-hhc3",
+      "cve": "CVE-2026-162268",
+      "cvss": 3.7
+    },
+    {
+      "title": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+      "date": "2026-12-31",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "minimatch, @isaacs/nonrecursive-glob-match",
+      "description": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+      "link": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
+      "cve": "CVE-2026-162208",
+      "cvss": 5.9
+    },
+    {
+      "title": "ws: DoS via unaborted decompression after payload limit exceeded",
+      "date": "2026-12-31",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "ws, ws, ws",
+      "description": "ws: DoS via unaborted decompression after payload limit exceeded",
+      "link": "https://github.com/advisories/GHSA-8862-65x6-997w",
+      "cve": "CVE-2026-162250",
+      "cvss": 7.5
+    },
+    {
+      "title": "ws: DoS via event loop blocking when parsing WebSocket frames",
+      "date": "2026-12-31",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "ws, ws, ws",
+      "description": "ws: DoS via event loop blocking when parsing WebSocket frames",
+      "link": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+      "cve": "CVE-2026-162251",
+      "cvss": 7.5
+    },
+    {
+      "title": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+      "date": "2026-12-31",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "minimatch",
+      "description": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+      "link": "https://github.com/advisories/GHSA-x3pc-7mcg-p4r2",
+      "cve": "CVE-2026-162209",
+      "cvss": 5.9
+    },
+    {
+      "title": "Puma: Memory exhaustion with SSL connections",
+      "date": "2026-12-31",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "puma, puma, puma",
+      "description": "Puma: Memory exhaustion with SSL connections",
+      "link": "https://github.com/advisories/GHSA-4v6q-hvv7-49h9",
+      "cve": "CVE-2026-162783",
+      "cvss": null
+    },
+    {
+      "title": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+      "date": "2026-12-31",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "puma, puma",
+      "description": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+      "link": "https://github.com/advisories/GHSA-86xc-wrr9-xmmq",
+      "cve": "CVE-2026-162796",
+      "cvss": null
+    },
     {
       "title": "HTML Minifier: Template injection through escaped template delimiters that minification decodes",
       "date": "2026-12-30",

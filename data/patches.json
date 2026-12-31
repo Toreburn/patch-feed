@@ -1,7 +1,84 @@
 {
-  "lastUpdated": "2026-12-31T02:17:49.510Z",
-  "newPatches": 0,
+  "lastUpdated": "2026-12-31T05:47:56.905Z",
+  "newPatches": 24,
   "patches": [
+    {
+      "title": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+      "date": "2026-12-31",
+      "severity": "LOW",
+      "vendor": "github",
+      "component": "glob",
+      "description": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+      "link": "https://github.com/advisories/GHSA-w4g8-mp59-hhc3",
+      "cve": "CVE-2026-162268",
+      "cvss": 3.7
+    },
+    {
+      "title": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+      "date": "2026-12-31",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "minimatch, @isaacs/nonrecursive-glob-match",
+      "description": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+      "link": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
+      "cve": "CVE-2026-162208",
+      "cvss": 5.9
+    },
+    {
+      "title": "ws: DoS via unaborted decompression after payload limit exceeded",
+      "date": "2026-12-31",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "ws, ws, ws",
+      "description": "ws: DoS via unaborted decompression after payload limit exceeded",
+      "link": "https://github.com/advisories/GHSA-8862-65x6-997w",
+      "cve": "CVE-2026-162250",
+      "cvss": 7.5
+    },
+    {
+      "title": "ws: DoS via event loop blocking when parsing WebSocket frames",
+      "date": "2026-12-31",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "ws, ws, ws",
+      "description": "ws: DoS via event loop blocking when parsing WebSocket frames",
+      "link": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+      "cve": "CVE-2026-162251",
+      "cvss": 7.5
+    },
+    {
+      "title": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+      "date": "2026-12-31",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "minimatch",
+      "description": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+      "link": "https://github.com/advisories/GHSA-x3pc-7mcg-p4r2",
+      "cve": "CVE-2026-162209",
+      "cvss": 5.9
+    },
+    {
+      "title": "Puma: Memory exhaustion with SSL connections",
+      "date": "2026-12-31",
+      "severity": "MEDIUM",
+      "vendor": "github",
+      "component": "puma, puma, puma",
+      "description": "Puma: Memory exhaustion with SSL connections",
+      "link": "https://github.com/advisories/GHSA-4v6q-hvv7-49h9",
+      "cve": "CVE-2026-162783",
+      "cvss": null
+    },
+    {
+      "title": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+      "date": "2026-12-31",
+      "severity": "HIGH",
+      "vendor": "github",
+      "component": "puma, puma",
+      "description": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+      "link": "https://github.com/advisories/GHSA-86xc-wrr9-xmmq",
+      "cve": "CVE-2026-162796",
+      "cvss": null
+    },
     {
       "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
       "date": "2026-12-30",
@@ -47,6 +124,39 @@
       "component": "linux",
       "description": "Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks. https://security-tracker.debian.org/tracker/DSA-6739-1",
       "link": "https://lists.debian.org/debian-security-announce/2026/msg00663.html",
+      "cve": "",
+      "cves": []
+    },
+    {
+      "title": "DSA-6742-1 activemq - security update",
+      "date": "2026-12-30",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "activemq",
+      "description": "Multiple security vulnerabilities were discovered in Apache ActiveMQ, which could result in spoofing, denial of service or authorisation bypass. https://security-tracker.debian.org/tracker/DSA-6742-1",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00666.html",
+      "cve": "",
+      "cves": []
+    },
+    {
+      "title": "DSA-6741-1 imagemagick - security update",
+      "date": "2026-12-30",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "imagemagick",
+      "description": "Multiple security vulnerabilities were discovered in imagemagick, a software suite used for editing and manipulating digital images, which could lead to denial of service, information disclosure, bypa...",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00665.html",
+      "cve": "",
+      "cves": []
+    },
+    {
+      "title": "DSA-6740-1 collectd - security update",
+      "date": "2026-12-30",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "collectd",
+      "description": "Multiple security vulnerabilities were discovered in collectd, a statistics collection and monitoring daemon, which could result in denial of service. https://security-tracker.debian.org/tracker/DSA-6...",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00664.html",
       "cve": "",
       "cves": []
     },
@@ -1433,6 +1543,72 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162394.json",
       "cve": "CVE-2026-162394",
       "cvss": 8.2
+    },
+    {
+      "title": "CVE-2026-162737: cryostat: cryostat: stored credential disclosure via discovery plugin callback URI",
+      "date": "2026-12-30",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "cryostat: cryostat: stored credential disclosure via discovery plugin callback URI",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162737.json",
+      "cve": "CVE-2026-162737",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-162651: resteasy-core: resteasy: fail-open authorization bypass when SecurityContext is null in RoleBasedSecurityFilter",
+      "date": "2026-12-30",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "resteasy-core: resteasy: fail-open authorization bypass when SecurityContext is null in RoleBasedSecurityFilter",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162651.json",
+      "cve": "CVE-2026-162651",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-162588: pdm: pdm: Arbitrary code execution via malicious project configuration file",
+      "date": "2026-12-30",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "pdm: pdm: Arbitrary code execution via malicious project configuration file",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162588.json",
+      "cve": "CVE-2026-162588",
+      "cvss": 7.8
+    },
+    {
+      "title": "CVE-2026-161750: kernel: kernel: Denial of service via memory accounting leak in io_uring registered buffers",
+      "date": "2026-12-30",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Kernel",
+      "description": "kernel: kernel: Denial of service via memory accounting leak in io_uring registered buffers",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-161750.json",
+      "cve": "CVE-2026-161750",
+      "cvss": 3.3
+    },
+    {
+      "title": "CVE-2026-162501: openvswitch: openvswitch2.11: openvswitch2.12: openvswitch2.13: openvswitch2.15: openvswitch2.16: openvswitch2.17: openv",
+      "date": "2026-12-30",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "openvswitch: openvswitch2.11: openvswitch2.12: openvswitch2.13: openvswitch2.15: openvswitch2.16: openvswitch2.17: openvswitch3.0: openvswitch3.1: openvswitch3.2: openvswitch3.3: openvswitch3.4: openv...",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162501.json",
+      "cve": "CVE-2026-162501",
+      "cvss": 7.8
+    },
+    {
+      "title": "CVE-2026-162738: quay: Quay: SSRF via user-controlled robot federation OIDC issuer discovery and JWKS fetch",
+      "date": "2026-12-30",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quay: Quay: SSRF via user-controlled robot federation OIDC issuer discovery and JWKS fetch",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162738.json",
+      "cve": "CVE-2026-162738",
+      "cvss": 5
     },
     {
       "title": "USN-9939-1: Linux kernel (Real-time) vulnerabilities",
@@ -6216,6 +6392,83 @@
       "cvss": 5.5
     },
     {
+      "title": "CVE-2026-162101: tar: node-tar: Arbitrary file overwrite via improper PAX header handling",
+      "date": "2026-12-29",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "tar: node-tar: Arbitrary file overwrite via improper PAX header handling",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162101.json",
+      "cve": "CVE-2026-162101",
+      "cvss": 6.5
+    },
+    {
+      "title": "CVE-2026-162113: quay: Quay: SSRF via unvalidated foreign/nondistributable layer URLs forwarded to Clair",
+      "date": "2026-12-29",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "quay: Quay: SSRF via unvalidated foreign/nondistributable layer URLs forwarded to Clair",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162113.json",
+      "cve": "CVE-2026-162113",
+      "cvss": 5
+    },
+    {
+      "title": "CVE-2026-154266: rsyslog: rsyslog: imdtls closed sessions stay open causing CPU spin and session exhaustion",
+      "date": "2026-12-29",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rsyslog: rsyslog: imdtls closed sessions stay open causing CPU spin and session exhaustion",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-154266.json",
+      "cve": "CVE-2026-154266",
+      "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-162343: rsyslog: rsyslog: imdtls memory leak when checking client certificates",
+      "date": "2026-12-29",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rsyslog: rsyslog: imdtls memory leak when checking client certificates",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162343.json",
+      "cve": "CVE-2026-162343",
+      "cvss": 4.3
+    },
+    {
+      "title": "CVE-2026-162344: rsyslog: rsyslog: gtls PermitExpiredCerts accepts expired certs from unknown issuers",
+      "date": "2026-12-29",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rsyslog: rsyslog: gtls PermitExpiredCerts accepts expired certs from unknown issuers",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162344.json",
+      "cve": "CVE-2026-162344",
+      "cvss": 4.8
+    },
+    {
+      "title": "CVE-2026-162346: rsyslog: rsyslog: rate limiter memory leak on unparsable messages",
+      "date": "2026-12-29",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rsyslog: rsyslog: rate limiter memory leak on unparsable messages",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162346.json",
+      "cve": "CVE-2026-162346",
+      "cvss": 7.5
+    },
+    {
+      "title": "CVE-2026-162345: rsyslog: rsyslog: race in omhttp/omelasticsearch rate limiter with RepeatedMsgReduction",
+      "date": "2026-12-29",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "rsyslog: rsyslog: race in omhttp/omelasticsearch rate limiter with RepeatedMsgReduction",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162345.json",
+      "cve": "CVE-2026-162345",
+      "cvss": 5.9
+    },
+    {
       "title": "OpenTelemetry Go: Malformed OTLP exporter headers can disclose credentials in application logs",
       "date": "2026-12-29",
       "severity": "MEDIUM",
@@ -7021,6 +7274,17 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-151086.json",
       "cve": "CVE-2026-151086",
       "cvss": 8.1
+    },
+    {
+      "title": "CVE-2026-152834: wireshark: Out-of-bounds Write in Wireshark",
+      "date": "2026-12-28",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "wireshark: Out-of-bounds Write in Wireshark",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-152834.json",
+      "cve": "CVE-2026-152834",
+      "cvss": 5.5
     },
     {
       "title": "USN-9929-1: curl regression",
@@ -8110,6 +8374,181 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2026-12-31T05:47:56.905Z",
+      "logs": [
+        "[INFO] aws - 3 patches, no changes",
+        "[INFO] crowdstrike - 1 patches, no changes",
+        "[SUCCESS] debian - 10 patches (3 new)",
+        "[SUCCESS] github - 116 patches (7 new)",
+        "[INFO] microsoft - 350 patches, no changes",
+        "[INFO] postgresql - 3 patches, no changes",
+        "[SUCCESS] redhat - 325 patches (14 new)",
+        "[INFO] signal - 2 patches, no changes",
+        "[INFO] ubuntu - 18 patches, no changes"
+      ],
+      "newPatchCount": 24,
+      "totalPatches": 828,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 9,
+      "vendors": [
+        "github",
+        "aws",
+        "crowdstrike",
+        "debian",
+        "microsoft",
+        "redhat",
+        "ubuntu",
+        "postgresql",
+        "signal"
+      ],
+      "newPatches": [
+        {
+          "vendor": "debian",
+          "title": "DSA-6742-1 activemq - security update",
+          "date": "2026-12-30",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "debian",
+          "title": "DSA-6741-1 imagemagick - security update",
+          "date": "2026-12-30",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "debian",
+          "title": "DSA-6740-1 collectd - security update",
+          "date": "2026-12-30",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "github",
+          "title": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+          "date": "2026-12-31",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "github",
+          "title": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+          "date": "2026-12-31",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "ws: DoS via unaborted decompression after payload limit exceeded",
+          "date": "2026-12-31",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "ws: DoS via event loop blocking when parsing WebSocket frames",
+          "date": "2026-12-31",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "github",
+          "title": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+          "date": "2026-12-31",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Puma: Memory exhaustion with SSL connections",
+          "date": "2026-12-31",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "github",
+          "title": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+          "date": "2026-12-31",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162737: cryostat: cryostat: stored credential disclosure via discovery plugin callback URI",
+          "date": "2026-12-30",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162651: resteasy-core: resteasy: fail-open authorization bypass when SecurityContext is null in RoleBasedSecurityFilter",
+          "date": "2026-12-30",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162588: pdm: pdm: Arbitrary code execution via malicious project configuration file",
+          "date": "2026-12-30",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-161750: kernel: kernel: Denial of service via memory accounting leak in io_uring registered buffers",
+          "date": "2026-12-30",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162501: openvswitch: openvswitch2.11: openvswitch2.12: openvswitch2.13: openvswitch2.15: openvswitch2.16: openvswitch2.17: openv",
+          "date": "2026-12-30",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162738: quay: Quay: SSRF via user-controlled robot federation OIDC issuer discovery and JWKS fetch",
+          "date": "2026-12-30",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162101: tar: node-tar: Arbitrary file overwrite via improper PAX header handling",
+          "date": "2026-12-29",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162113: quay: Quay: SSRF via unvalidated foreign/nondistributable layer URLs forwarded to Clair",
+          "date": "2026-12-29",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-154266: rsyslog: rsyslog: imdtls closed sessions stay open causing CPU spin and session exhaustion",
+          "date": "2026-12-29",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162343: rsyslog: rsyslog: imdtls memory leak when checking client certificates",
+          "date": "2026-12-29",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162344: rsyslog: rsyslog: gtls PermitExpiredCerts accepts expired certs from unknown issuers",
+          "date": "2026-12-29",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162346: rsyslog: rsyslog: rate limiter memory leak on unparsable messages",
+          "date": "2026-12-29",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162345: rsyslog: rsyslog: race in omhttp/omelasticsearch rate limiter with RepeatedMsgReduction",
+          "date": "2026-12-29",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-152834: wireshark: Out-of-bounds Write in Wireshark",
+          "date": "2026-12-28",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-31T02:17:49.510Z",
       "logs": [
@@ -15709,635 +16148,6 @@
         "nodejs"
       ],
       "newPatches": []
-    },
-    {
-      "timestamp": "2026-12-23T13:29:17.355Z",
-      "logs": [
-        "[INFO] apple - 7 patches, no changes",
-        "[INFO] aws - 14 patches, no changes",
-        "[INFO] chrome - 3 patches, no changes",
-        "[INFO] cisco - 3 patches, no changes",
-        "[INFO] cloudflare - 3 patches, no changes",
-        "[INFO] crowdstrike - 1 patches, no changes",
-        "[INFO] debian - 12 patches, no changes",
-        "[INFO] edge - 3 patches, no changes",
-        "[INFO] github - 81 patches, no changes",
-        "[INFO] kubernetes - 1 patches, no changes",
-        "[SUCCESS] microsoft - 500 patches (50 new)",
-        "[INFO] nodejs - 1 patches, no changes",
-        "[INFO] paloalto - 6 patches, no changes",
-        "[INFO] postgresql - 1 patches, no changes",
-        "[SUCCESS] redhat - 308 patches (47 new)",
-        "[INFO] signal - 8 patches, no changes",
-        "[INFO] ubuntu - 22 patches, no changes"
-      ],
-      "newPatchCount": 97,
-      "totalPatches": 974,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 17,
-      "vendors": [
-        "microsoft",
-        "paloalto",
-        "redhat",
-        "aws",
-        "cloudflare",
-        "debian",
-        "github",
-        "ubuntu",
-        "apple",
-        "cisco",
-        "edge",
-        "kubernetes",
-        "chrome",
-        "crowdstrike",
-        "postgresql",
-        "signal",
-        "nodejs"
-      ],
-      "newPatches": [
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2023-54428: Graphviz before 16.1.1 Use-After-Free via flat_reorder in makeflatedge",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2024-8928: Temporary files left behind by aborted requests can fill the disk",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-2792: CVE-2025-2792",
-          "date": "2026-12-23",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71482: Graphviz before 14.1.3 Uncontrolled Recursion via dfs_cutval in ns.c",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71483: Graphviz before 14.1.3 Heap Out-of-Bounds Write via agstrcanon_bytes",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71484: Graphviz through 16.1.3 Heap Out-of-Bounds Write in TB_balance",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71485: Graphviz before 16.1.2 Heap Out-of-Bounds Read in reallyroutespline",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71486: Graphviz before 16.1.1 Heap Out-of-Bounds Read in checkpath via Degenerate Routing Boxes",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71488: Graphviz before 16.1.1 Use-After-Free via flat_limits in dot Flat Edge Processing",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71489: Graphviz before 16.1.3 NULL Pointer Dereference via flat_edges Rank 0 Loop",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71490: Graphviz before 14.1.4 Use-After-Free via dot_concentrate Failure in dot_position",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71491: Graphviz before 16.1.1 Integer Overflow via tree_adjust in Network Simplex",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71492: Graphviz before 16.1.1 NULL Pointer Dereference via set_ycoords Empty Rank",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71493: Graphviz through 16.1.3 Use-After-Free via collapse_sets in dotgen",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71494: Graphviz before 16.1.2 NULL Pointer Dereference via build_ranks",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71495: Graphviz before 16.1.1 NULL Pointer Dereference via straight_len",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71496: Graphviz before 16.1.1 Heap Buffer Overflow via deriveClusters in attachPos",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71497: Graphviz before 16.1.2 Heap-based Out-of-Bounds Read via init_bb_node",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71498: Graphviz before 16.1.2 NULL Pointer Dereference via conc_slope",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71499: Graphviz before 16.1.1 Heap-based Buffer Overflow via make_aux_edge",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71500: Graphviz before 16.1.1 Heap-based Buffer Overflow via make_new_monotone_poly",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2025-71501: Graphviz through 16.1.3 Heap-based Buffer Overflow via make_new_monotone_poly",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-101291: Qemu-kvm: websocket server input can grow rawinput without bound, enabling remote dos under backpressure",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-103657: Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-103945: Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-106165: Apache HTTP Server: mod_ssl HTTP/2 per-location authentication bypass",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-10728: Incorrect Validation of X.509 Certificates in Mbed TLS",
-          "date": "2026-12-23",
-          "severity": "CRITICAL"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-107364: In MIT krb5 (aka Kerberos 5) before 1.22.3, an unauthenticated attacker can cause a KDC crash via an out-of-bounds memory read.",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-107884: In MIT krb5 (aka Kerberos 5) 1.15 through 1.22.x before 1.22.3, a client with administrative privileges in kadmin can bypass the lockdown_keys attribute using the password change protocol.",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-110538: Samba: samba ad low-privilege authenticated ldap access allows modification to internal ldb special dns, which permits a domain takeover",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-110783: SIPGO: Unauthenticated remote DoS: ackSend dereferences a nil Call-ID header on an ACK for a completed INVITE transaction",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111182: JSON Key Substitution Through Hash Collisions",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111186: Heap Buffer Overflow When Serializing Mixed Arrays",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111189: Use-After-Free Read When Decoding a Released Memoryview",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111361: Container-libs: digest and signature validation bypass",
-          "date": "2026-12-23",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111423: MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111480: pause UAF from within callback",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111481: server-set cookie still aborts cookie jar load",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111482: libssh2 known hosts prefix match",
-          "date": "2026-12-23",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111483: GnuTLS accepts non-successful OCSP staples",
-          "date": "2026-12-23",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111484: OpenSSL with SecTrust accepts bad OCSP staples",
-          "date": "2026-12-23",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111878: OpenSSL provider UAF on TLS shutdown",
-          "date": "2026-12-23",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111950: TLS session cache diff scheme reuse",
-          "date": "2026-12-23",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111951: curl -OJ truncate without filename",
-          "date": "2026-12-23",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111952: OpenSSL provider use-after-free again",
-          "date": "2026-12-23",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111953: GnuTLS SecTrust OCSP staple bypass",
-          "date": "2026-12-23",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-111954: upload reader failed redirect UAF",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-113747: Grub2: use-after-free write in grub2 ipv4 fragment reassembly due to dangling predecessor pointer after free_old_fragments()",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115423: Freeipa: ipa: freeipa: unrestricted secret-attribute search grant permits authenticated value reconstruction",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "microsoft",
-          "title": "CVE-2026-115488: TLS 1.2 renegotiation can disclose memory during output buffer resize",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157696: kernel: kernel: Memory corruption via non-atomic page table updates in mremap",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157695: kernel: kernel: System instability via improper page table handling during memory remapping",
-          "date": "2026-12-23",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157694: kernel: kernel: Denial of service via race condition during memory remapping",
-          "date": "2026-12-23",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-158501: snappy-java: snappy-java: out-of-bounds write in BitShuffle.unshuffle(ByteBuffer)",
-          "date": "2026-12-23",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-158245: github.com/FiloSottile/mkcert: mkcert: mkcert: Information disclosure of private keys via insecure file permissions",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-158254: pdm: pdm: Security bypass via project-level TLS configuration override",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-158255: pdm: pdm: Arbitrary file deletion via unverified virtual environment symlink",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157689: kernel: kernel: Denial of service via use-after-free in Bluetooth HCI serial device driver",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157518: kernel: kernel: Denial of Service via unhandled allocation errors in execmem",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157517: kernel: kernel: Denial of Service via improper event scheduling in perf",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157514: kernel: kernel: ext4: Silent data corruption via unrecorded writeback errors",
-          "date": "2026-12-22",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157502: kernel: kernel: Denial of Service via improper block freeing during ext4 inode migration",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157501: kernel: kernel: ext4: Denial of Service via memory leak in block allocation error path",
-          "date": "2026-12-22",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157499: kernel: kernel: Denial of service via lock inversion in ext4",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157489: kernel: kernel: denial of service in ext4 filesystem via premature memory page invalidation",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157483: kernel: kernel: btrfs: Data loss after power failure via improper file synchronization logging",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157474: kernel: kernel: Denial of Service via incorrect Rust structure alignment",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157455: kernel: kernel: Denial of service via improper buffer reallocation while memory-mapped in ALSA PCM",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157454: kernel: kernel: Memory corruption via buffer reallocation during active memory mapping in ALSA",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157452: kernel: kernel: Denial of Service via race condition in ALSA sequencer",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157453: kernel: kernel: Memory corruption in ALSA PCM subsystem via improper buffer cleanup",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157451: kernel: kernel: Denial of service via use-after-free in ALSA system timer cleanup",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157391: kernel: kernel: Denial of service via use-after-free in amdgpu driver",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157387: kernel: kernel: System memory corruption via race condition in AMD GPU memory migration error handling",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157388: kernel: kernel: Denial of Service via unhandled GPU submissions during system suspend",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157382: kernel: kernel: Memory corruption via improper DMA unmapping during AMD GPU memory migration",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157379: kernel: kernel: Denial of Service via improper memory access handling in AMD GPU driver",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157352: kernel: kernel: Denial of Service via divide-by-zero in UVC gadget driver",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-156732: kernel: kernel: Denial of Service via xHCI USB driver log flooding",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146395: kernel: kernel: unauthorized message access via race condition in IPC subsystem",
-          "date": "2026-12-22",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-156708: kernel: kernel: information disclosure via permission revocation race in System V IPC message queues",
-          "date": "2026-12-22",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146343: kernel: kernel: Use-after-free in videobuf2 subsystem during buffer allocation",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146342: kernel: kernel: memory corruption via unvalidated format configuration in Intel IPU6 driver",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146341: kernel: kernel: Local privilege escalation via race condition in Intel IPU6 driver",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146339: kernel: kernel: Privilege escalation via race condition in Memory Stick block driver",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146340: kernel: kernel: System instability via race condition in Memory Stick block driver",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146330: kernel: kernel: Denial of service via use-after-free in NVMe-FC disconnect handling",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146326: kernel: kernel: Denial of Service via integer overflow in NVMe over TCP driver",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146327: kernel: kernel: Denial of service via use-after-free in NVMe multipath subsystem",
-          "date": "2026-12-22",
-          "severity": "MEDIUM"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146325: kernel: kernel: Denial of service via unbounded retry loop in NVMe reservation status processing",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146310: kernel: kernel: Denial of Service via out-of-bounds read in nxpwifi driver",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146307: kernel: kernel: Information disclosure and denial of service via buffer over-read in nxpwifi driver",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146304: kernel: kernel: Denial of Service via out-of-bounds array access in NXP Wi-Fi driver",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146305: kernel: kernel: Denial of Service via out-of-bounds array access in nxpwifi driver",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146303: kernel: kernel: Privilege escalation or denial of service via duplicate DMA mappings in FastRPC driver",
-          "date": "2026-12-22",
-          "severity": "HIGH"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-146299: kernel: Kernel: information disclosure via missing permission checks in performance trace event filters",
-          "date": "2026-12-22",
-          "severity": "LOW"
-        },
-        {
-          "vendor": "redhat",
-          "title": "CVE-2026-157697: kernel: ovl: check ownership before changing system.* xattrs",
-          "date": "2026-12-21",
-          "severity": "HIGH"
-        }
-      ]
     }
   ]
 }
