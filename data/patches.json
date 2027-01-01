@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2027-01-01T17:58:49.275Z",
-  "newPatches": 0,
+  "lastUpdated": "2027-01-01T19:41:07.385Z",
+  "newPatches": 5,
   "patches": [
+    {
+      "title": "DSA-6743-1 linux - security update",
+      "date": "2027-01-01",
+      "severity": "UNKNOWN",
+      "vendor": "debian",
+      "component": "linux",
+      "description": "Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks. https://security-tracker.debian.org/tracker/DSA-6743-1",
+      "link": "https://lists.debian.org/debian-security-announce/2027/msg00000.html",
+      "cve": "",
+      "cves": []
+    },
     {
       "title": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
       "date": "2026-12-31",
@@ -1055,6 +1066,28 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162742.json",
       "cve": "CVE-2026-162742",
       "cvss": 6.1
+    },
+    {
+      "title": "CVE-2026-163598: perl-cpanel-json-xs: perl-cpanel-json-xs: Memory corruption via crafted object deserialization",
+      "date": "2026-12-31",
+      "severity": "CRITICAL",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "perl-cpanel-json-xs: perl-cpanel-json-xs: Memory corruption via crafted object deserialization",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-163598.json",
+      "cve": "CVE-2026-163598",
+      "cvss": 9.8
+    },
+    {
+      "title": "CVE-2026-118862: perl-JSON-PP: JSON::PP: Denial of Service via memory exhaustion in nested tagged values",
+      "date": "2026-12-31",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "perl-JSON-PP: JSON::PP: Denial of Service via memory exhaustion in nested tagged values",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-118862.json",
+      "cve": "CVE-2026-118862",
+      "cvss": 7.5
     },
     {
       "title": "USN-9943-1: libbluray vulnerability",
@@ -7568,6 +7601,28 @@
       "cvss": 7.4
     },
     {
+      "title": "CVE-2026-72896: openssl: OpenSSL: Information disclosure via silent nonce truncation in CCM mode",
+      "date": "2026-12-29",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "openssl: OpenSSL: Information disclosure via silent nonce truncation in CCM mode",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-72896.json",
+      "cve": "CVE-2026-72896",
+      "cvss": 3.7
+    },
+    {
+      "title": "CVE-2026-136763: openssl: OpenSSL: Client authentication bypass via uncleared flag during TLS renegotiation",
+      "date": "2026-12-29",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "openssl: OpenSSL: Client authentication bypass via uncleared flag during TLS renegotiation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-136763.json",
+      "cve": "CVE-2026-136763",
+      "cvss": 5.9
+    },
+    {
       "title": "OpenTelemetry Go: Malformed OTLP exporter headers can disclose credentials in application logs",
       "date": "2026-12-29",
       "severity": "MEDIUM",
@@ -8992,6 +9047,67 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2027-01-01T19:41:07.385Z",
+      "logs": [
+        "[INFO] aws - 3 patches, no changes",
+        "[INFO] crowdstrike - 1 patches, no changes",
+        "[SUCCESS] debian - 11 patches (1 new)",
+        "[INFO] github - 116 patches, no changes",
+        "[INFO] microsoft - 400 patches, no changes",
+        "[INFO] postgresql - 3 patches, no changes",
+        "[SUCCESS] redhat - 341 patches (4 new)",
+        "[INFO] signal - 2 patches, no changes",
+        "[INFO] ubuntu - 22 patches, no changes"
+      ],
+      "newPatchCount": 5,
+      "totalPatches": 899,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 9,
+      "vendors": [
+        "debian",
+        "github",
+        "microsoft",
+        "redhat",
+        "ubuntu",
+        "aws",
+        "crowdstrike",
+        "postgresql",
+        "signal"
+      ],
+      "newPatches": [
+        {
+          "vendor": "debian",
+          "title": "DSA-6743-1 linux - security update",
+          "date": "2027-01-01",
+          "severity": "UNKNOWN"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-163598: perl-cpanel-json-xs: perl-cpanel-json-xs: Memory corruption via crafted object deserialization",
+          "date": "2026-12-31",
+          "severity": "CRITICAL"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-118862: perl-JSON-PP: JSON::PP: Denial of Service via memory exhaustion in nested tagged values",
+          "date": "2026-12-31",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-72896: openssl: OpenSSL: Information disclosure via silent nonce truncation in CCM mode",
+          "date": "2026-12-29",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-136763: openssl: OpenSSL: Client authentication bypass via uncleared flag during TLS renegotiation",
+          "date": "2026-12-29",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-01T17:58:49.275Z",
       "logs": [
@@ -16481,65 +16597,6 @@
         "signal"
       ],
       "newPatches": []
-    },
-    {
-      "timestamp": "2026-12-24T22:40:22.701Z",
-      "logs": [
-        "[INFO] apple - 7 patches, no changes",
-        "[INFO] aws - 6 patches, no changes",
-        "[INFO] chrome - 2 patches, no changes",
-        "[INFO] cisco - 1 patches, no changes",
-        "[INFO] cloudflare - 3 patches, no changes",
-        "[INFO] crowdstrike - 1 patches, no changes",
-        "[INFO] debian - 11 patches, no changes",
-        "[INFO] edge - 2 patches, no changes",
-        "[INFO] gcp - 1 patches, no changes",
-        "[INFO] github - 79 patches, no changes",
-        "[INFO] kubernetes - 1 patches, no changes",
-        "[INFO] microsoft - 500 patches, no changes",
-        "[INFO] paloalto - 7 patches, no changes",
-        "[INFO] postgresql - 1 patches, no changes",
-        "[INFO] redhat - 240 patches, no changes",
-        "[INFO] signal - 5 patches, no changes",
-        "[SUCCESS] ubuntu - 26 patches (2 new)"
-      ],
-      "newPatchCount": 2,
-      "totalPatches": 893,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 17,
-      "vendors": [
-        "debian",
-        "microsoft",
-        "paloalto",
-        "ubuntu",
-        "gcp",
-        "github",
-        "redhat",
-        "aws",
-        "cloudflare",
-        "apple",
-        "cisco",
-        "edge",
-        "kubernetes",
-        "chrome",
-        "crowdstrike",
-        "postgresql",
-        "signal"
-      ],
-      "newPatches": [
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9925-1: Expat vulnerability",
-          "date": "2026-12-24",
-          "severity": "UNKNOWN"
-        },
-        {
-          "vendor": "ubuntu",
-          "title": "USN-9924-1: PHP vulnerability",
-          "date": "2026-12-24",
-          "severity": "UNKNOWN"
-        }
-      ]
     }
   ]
 }
