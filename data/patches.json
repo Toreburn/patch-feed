@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T01:15:59.318Z",
-  "newPatches": 0,
+  "lastUpdated": "2027-01-01T06:07:31.573Z",
+  "newPatches": 6,
   "patches": [
     {
       "title": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
@@ -1033,6 +1033,28 @@
       "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162848.json",
       "cve": "CVE-2026-162848",
       "cvss": 3.5
+    },
+    {
+      "title": "CVE-2026-146619: galaxy-importer: arbitrary code execution during collection import documentation generation",
+      "date": "2026-12-31",
+      "severity": "HIGH",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "galaxy-importer: arbitrary code execution during collection import documentation generation",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-146619.json",
+      "cve": "CVE-2026-146619",
+      "cvss": 8.8
+    },
+    {
+      "title": "CVE-2026-162742: svelte: Svelte: Cross-Site Scripting via improper event attribute handling",
+      "date": "2026-12-31",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "svelte: Svelte: Cross-Site Scripting via improper event attribute handling",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162742.json",
+      "cve": "CVE-2026-162742",
+      "cvss": 6.1
     },
     {
       "title": "USN-9943-1: libbluray vulnerability",
@@ -7502,6 +7524,50 @@
       "cvss": 7.4
     },
     {
+      "title": "CVE-2026-162277: glob: glob: Information disclosure via improper handling of directory paths with brace characters",
+      "date": "2026-12-29",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "glob: glob: Information disclosure via improper handling of directory paths with brace characters",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-162277.json",
+      "cve": "CVE-2026-162277",
+      "cvss": 3.7
+    },
+    {
+      "title": "CVE-2026-107495: openssl: openssl: Message forgery via incomplete CCM cipher associated data authentication",
+      "date": "2026-12-29",
+      "severity": "LOW",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "openssl: openssl: Message forgery via incomplete CCM cipher associated data authentication",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-107495.json",
+      "cve": "CVE-2026-107495",
+      "cvss": 3.7
+    },
+    {
+      "title": "CVE-2026-133887: openssl: OpenSSL: Denial of Service via improper RSA signature verification",
+      "date": "2026-12-29",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "openssl: OpenSSL: Denial of Service via improper RSA signature verification",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-133887.json",
+      "cve": "CVE-2026-133887",
+      "cvss": 5.9
+    },
+    {
+      "title": "CVE-2026-163044: glib-networking: glib-networking: macOS OpenSSL backend ignores kSecTrustSettingsResultDeny for System keychain root CAs",
+      "date": "2026-12-29",
+      "severity": "MEDIUM",
+      "vendor": "redhat",
+      "component": "Red Hat Enterprise Linux",
+      "description": "glib-networking: glib-networking: macOS OpenSSL backend ignores kSecTrustSettingsResultDeny for System keychain root CAs",
+      "link": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-163044.json",
+      "cve": "CVE-2026-163044",
+      "cvss": 7.4
+    },
+    {
       "title": "OpenTelemetry Go: Malformed OTLP exporter headers can disclose credentials in application logs",
       "date": "2026-12-29",
       "severity": "MEDIUM",
@@ -8926,6 +8992,73 @@
     }
   ],
   "fetchLogs": [
+    {
+      "timestamp": "2027-01-01T06:07:31.573Z",
+      "logs": [
+        "[INFO] aws - 3 patches, no changes",
+        "[INFO] crowdstrike - 1 patches, no changes",
+        "[INFO] debian - 10 patches, no changes",
+        "[INFO] github - 116 patches, no changes",
+        "[INFO] microsoft - 400 patches, no changes",
+        "[INFO] postgresql - 3 patches, no changes",
+        "[SUCCESS] redhat - 337 patches (6 new)",
+        "[INFO] signal - 2 patches, no changes",
+        "[INFO] ubuntu - 22 patches, no changes"
+      ],
+      "newPatchCount": 6,
+      "totalPatches": 894,
+      "vendorsScanned": 56,
+      "vendorsWithPatches": 9,
+      "vendors": [
+        "github",
+        "microsoft",
+        "redhat",
+        "ubuntu",
+        "aws",
+        "crowdstrike",
+        "debian",
+        "postgresql",
+        "signal"
+      ],
+      "newPatches": [
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-146619: galaxy-importer: arbitrary code execution during collection import documentation generation",
+          "date": "2026-12-31",
+          "severity": "HIGH"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162742: svelte: Svelte: Cross-Site Scripting via improper event attribute handling",
+          "date": "2026-12-31",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-162277: glob: glob: Information disclosure via improper handling of directory paths with brace characters",
+          "date": "2026-12-29",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-107495: openssl: openssl: Message forgery via incomplete CCM cipher associated data authentication",
+          "date": "2026-12-29",
+          "severity": "LOW"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-133887: openssl: OpenSSL: Denial of Service via improper RSA signature verification",
+          "date": "2026-12-29",
+          "severity": "MEDIUM"
+        },
+        {
+          "vendor": "redhat",
+          "title": "CVE-2026-163044: glib-networking: glib-networking: macOS OpenSSL backend ignores kSecTrustSettingsResultDeny for System keychain root CAs",
+          "date": "2026-12-29",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-01T01:15:59.317Z",
       "logs": [
@@ -16776,52 +16909,6 @@
           "severity": "UNKNOWN"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-24T13:29:19.689Z",
-      "logs": [
-        "[INFO] apple - 7 patches, no changes",
-        "[INFO] aws - 6 patches, no changes",
-        "[INFO] chrome - 2 patches, no changes",
-        "[INFO] cisco - 1 patches, no changes",
-        "[INFO] cloudflare - 3 patches, no changes",
-        "[INFO] crowdstrike - 1 patches, no changes",
-        "[INFO] debian - 10 patches, no changes",
-        "[INFO] edge - 2 patches, no changes",
-        "[INFO] gcp - 1 patches, no changes",
-        "[INFO] github - 79 patches, no changes",
-        "[INFO] kubernetes - 1 patches, no changes",
-        "[INFO] microsoft - 450 patches, no changes",
-        "[INFO] paloalto - 6 patches, no changes",
-        "[INFO] postgresql - 1 patches, no changes",
-        "[INFO] redhat - 237 patches, no changes",
-        "[INFO] signal - 5 patches, no changes",
-        "[INFO] ubuntu - 23 patches, no changes"
-      ],
-      "newPatchCount": 0,
-      "totalPatches": 835,
-      "vendorsScanned": 56,
-      "vendorsWithPatches": 17,
-      "vendors": [
-        "debian",
-        "gcp",
-        "github",
-        "microsoft",
-        "paloalto",
-        "redhat",
-        "ubuntu",
-        "aws",
-        "cloudflare",
-        "apple",
-        "cisco",
-        "edge",
-        "kubernetes",
-        "chrome",
-        "crowdstrike",
-        "postgresql",
-        "signal"
-      ],
-      "newPatches": []
     }
   ]
 }
